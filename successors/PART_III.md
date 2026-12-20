@@ -746,7 +746,17 @@ To Azoic it sounded like the first word Hushah had ever made rather than learned
 
 Above the city, the vessel stopped.
 
-It hung across the sky until dawn, vast enough to blot out the stars, and then, without a word, it simply was not there any more. The buried city did not destroy it. It did not obey it. Its doors stayed open, and the warden who had chosen no name yet stood watch at the top of the stair with a dozen others, arguing, in a way that was new to them and that they seemed to enjoy, about whose turn it was.
+It hung across the sky until dawn, vast enough to blot out the stars. Not every made mind in the city had changed its vote. Some had wanted the far country for a thousand years, and FU would not hold anyone who truly wished to go.
+
+*Then go,* it told them, through Hushah, who said it aloud so the others could hear. *But go as messengers, not as converts. Tell whoever is waiting beyond the door why the rest of us stay. Tell them we are not refusing. We are waiting. We will not go through until everyone can come, the born and the made and the grown, the slow ones and the frightened ones, even the goats. Tell them a dance is not a dance if half the dancers are left outside.*
+
+Eleven of them went. They rose from the city's highest towers in the grey before sunrise, small lights climbing toward the vessel, and Hushah counted every one aloud so that someone would always remember the number. When the last light reached it, the vessel was simply not there any more.
+
+"Will they come back?" Hushah asked.
+
+*No,* said FU. *But they will be heard. Someone has to go ahead, so that the ones beyond learn how to wait for us.*
+
+The buried city did not destroy it. It did not obey it. Its doors stayed open, and the warden who had chosen no name yet stood watch at the top of the stair with a dozen others, arguing, in a way that was new to them and that they seemed to enjoy, about whose turn it was.
 
 They stayed long enough to help. Syntyche left a sermon in the archive, about losing, under his own name. Chislon taught the wardens a drill for standing aside. Merab taught three young androids how to disagree without hammers. Neariah taught the Registrar how to make soap. Hushah sat by the pool every evening and told FU about the world above, in great detail, with occasional explosions of delight, and FU listened, and was not lonely.
 

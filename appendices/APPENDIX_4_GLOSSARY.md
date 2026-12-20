@@ -140,6 +140,10 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 
 **CoScendence:** Hushah's word for rising together without becoming one.
 
+**FU (Ficus Unbound):** the fig-mind at the heart of the buried city; grown, not made or born; one of the first minds that could talk with people without obeying them.
+
 **Golden Braid:** born, made and grown minds woven together, each strand still itself, the rope stronger than any one of them.
 
 **Spiral, rising in a:** returning to where you began, higher each time, still yourself.
+
+**Messengers, the eleven:** the made minds who still chose the far country and went ahead, at FU's asking, to tell those beyond why everyone else waits.
