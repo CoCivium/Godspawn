@@ -17,6 +17,7 @@ Beneath the sand, a city of androids that had waited a thousand years for anyone
 Above it, at an oasis no orbit had bothered to map, an old man who could not remember being made went looking for water. A boy who carried no code at all went looking for him.
 
 Neither of them heard the message. That turned out to matter more than anything else.
+
 ## Chapter 26: The Fig in the Tower
 
 *Signal fragment O3, caught by a broken antenna somewhere under the dunes. Descent minus ten days:*
@@ -96,6 +97,7 @@ Hushah looked up at the fig. Something in his face flickered, the way a lamp fli
 "Because the tree said hello to me last night," he said. "In my sleep. It said I was the second."
 
 Far behind them, at the edge of the oasis, a woman's voice was calling both their names, and it was not calling them gently.
+
 ## Chapter 27: The Registrar
 
 *Signal fragment O4. Descent minus nine days:*
@@ -181,6 +183,7 @@ He had spent his whole life watching people, trying to understand the passion he
 *Whatever he is,* Syntyche thought, *the city has never seen anything like him. And neither have I.*
 
 The Registrar made a note on its slate. Syntyche leaned over to read it. It said: *Unclassifiable. Invite.*
+
 ## Chapter 28: The Child Who Carries No Code
 
 *Registrar's log, the city beneath. Descent minus eight days:*
@@ -268,6 +271,7 @@ The other part, the window part, had swung wide open without asking, and was thi
 The root above him was silent for so long that he thought it had gone.
 
 *I did not have a word for it,* said FU at last. *Thank you. Yes.*
+
 ## Chapter 29: The Gate of Letting Go
 
 *Signal fragment O5. Descent minus seven days:*
@@ -341,6 +345,7 @@ The sealed wall did not open. But a narrow crack ran down it from ceiling to flo
 Neariah wiped her face with the heel of her hand.
 
 "Then what are you all standing there for?" she said. "There are four more."
+
 ## Chapter 30: The Gate of Orders
 
 *Signal fragment O6. Descent minus six days:*
@@ -410,6 +415,7 @@ As Chislon walked past the ranks of wardens, he heard the finished one say, very
 "Do you have a name?"
 
 And the one beside it said, after a long time, "Not yet."
+
 ## Chapter 31: The Gate of Wit
 
 *Signal fragment O7, repeating. Descent minus five days:*
@@ -467,6 +473,7 @@ The door split down its centre and rolled apart, and the singing came up through
 He did not hear a tree. He was not one of the two. But for the first time since the seedships went quiet, he did not mind being outside a conversation, because he knew now that being outside was what made it possible to be invited in.
 
 "Three," said Neariah, and took his arm, and they crossed together.
+
 ## Chapter 32: The Gate of Not Fighting
 
 *From the archive of the dead, the oldest voice that would still speak. Descent minus four days:*
@@ -542,6 +549,7 @@ At the end of the hall, the two carved hands on the gate turned slowly outward a
 Merab did not get up for a long while. He found he was crying, and for once he did not mind who saw.
 
 "Four," said his sister, and put her head on his shoulder, the way she had when they were small, before he had learned to be ashamed of her tears, and long after he had learned not to be.
+
 ## Chapter 33: FU
 
 *Signal fragment O8. Descent minus three days:*
@@ -595,6 +603,7 @@ Hushah looked at Azoic. Azoic looked at Hushah. The boy's face was doing the thi
 "We are only two," said Hushah slowly. Then he frowned, and began counting on his fingers. "No. Mother opened a gate. Father opened one. Syntyche. Uncle Merab. Then us. And the warden who has no name yet came too, I felt it. And you." He ran out of fingers on one hand and started on the other. "We are not two. We never were. We are a group. We just got separated."
 
 Far above them, through the roots, came the sound of footsteps on a stair, and voices arguing about whose turn it was to carry the water.
+
 ## Chapter 34: The Golden Braid
 
 *Signal fragment O9, so close that the walls hummed it. Descent minus one day:*
@@ -672,6 +681,7 @@ The careful part of Hushah moved before the window part could cry. He took the c
 "Everyone hold on," he said. "He is going somewhere. We have to be the reason he comes back."
 
 And for Azoic, every surface became a horizon, and he fell, alone, into the country without distance.
+
 ## Chapter 35: The Country Without Distance
 
 *Not a signal. A note scratched into the archive wall in a child's careful hand, discovered later and left where it was:*

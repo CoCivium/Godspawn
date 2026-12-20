@@ -9,6 +9,11 @@ out = Path(sys.argv[2] if len(sys.argv) > 2 else "_book.md")
 rd = lambda p: (repo / p).read_text(encoding="utf-8").replace("\r\n", "\n")
 
 core = rd("manuscript/PARTS_I_II__FIXED.md")
+# Display-only fixes (the fixed file itself is never changed):
+# lines of tildes are the author's scene breaks, but Markdown reads them as code fences.
+core = re.sub(r"(?m)^~{3,}[ \t]*$", "* * *", core)
+# stray indentation would otherwise turn a line of dialogue into a code block
+core = re.sub(r"(?m)^(?=[ \t]*\t| {4})[ \t]+(?=\S)", "", core)
 first = core.index("## A: ANGEL FALLING")
 front, body = core[:first], core[first:]
 body = re.sub(r"(?m)^## A: ANGEL FALLING$", "# Part I: Angel Falling", body)
@@ -52,5 +57,8 @@ cover-image: cover/cover.jpg
 ---
 
 """
-out.write_text(meta + "\n\n".join(p.strip() + "\n" for p in parts), encoding="utf-8")
+book = "\n\n".join(p.strip() + "\n" for p in parts)
+# every heading needs a blank line before it, or it is read as ordinary text
+book = re.sub(r"([^\n])\n(#{1,6} )", r"\1\n\n\2", book)
+out.write_text(meta + book, encoding="utf-8")
 print(out, len(out.read_text(encoding="utf-8")), "chars")
