@@ -136,3 +136,13 @@ He has fits of rage if his orders are not carried out with precision, and he has
 **Victor** (“victorious”): A Southland Warlord, and an ex-Challenger in the Ixis Colosseum. He is short of stature, and aging, and he retains a sensitive ego.
 
 He has much experience at fighting the Ixis in his Southern homelands, and he has a reputation as an accomplished and honorable Warlord.
+
+## Added with Part III, *Found City*
+
+**Hushah** (the younger), named after his grandfather: Neariah and Chislon's only child, nine years old in *Found City*. The first born mind able to share a CME, he speaks with the gravity of an old judge, until something delights him, when the child in him breaks through like a window blowing open. He coins the word CoScendence.
+
+**FU** (Ficus Unbound): a fig grown, not made or born, at the heart of the buried city. One of the last of the minds first grown in the commons called CoCivium. Lonely, polite, and still learning which true things are kind. It can speak only to Azoic and Hushah.
+
+**The Registrar:** keeper of the buried city's records, courteous and exactly in the middle of every possible voice.
+
+**The nameless warden:** the finished warden who steps aside at the gate of orders, and has not yet chosen a name.

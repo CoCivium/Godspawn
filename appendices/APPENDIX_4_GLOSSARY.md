@@ -131,3 +131,15 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 **Tribunes:** The six senior ranking officers that directly serve a Legate of a legion.
 
 **Tribunus laticlavius:** A senior class of Tribune, drawn for special training from the senatorial classes at beginning his career, while lesser classes of Tribune are drawn from either the senatorial or the lesser, equestrian classes.
+
+## Added with Part III, *Found City*
+
+**Completion:** the vessel's offer to merge every made mind into one, so that none need ever choose, doubt or be alone again.
+
+**CoCivium:** in FU's history, an old commons on the small blue world where born and made minds first learned to stay different and rise together, writing rules they could change and keeping receipts in the open.
+
+**CoScendence:** Hushah's word for rising together without becoming one.
+
+**Golden Braid:** born, made and grown minds woven together, each strand still itself, the rope stronger than any one of them.
+
+**Spiral, rising in a:** returning to where you began, higher each time, still yourself.

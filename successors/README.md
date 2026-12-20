@@ -17,9 +17,9 @@ Godspawn keeps growing from the context set by Parts I and II and the appendices
 
 ## Process
 
-1. The lead drafts (Part III: ChatGPT; later parts: whichever lead rick names).
+1. The lead drafts (Part III: Claude wrote Found City; ChatGPT polishes; later parts: whichever lead the author names).
 2. Cross-review by the other lineage, plus an emulated review panel (editor, continuity, faith-sensitivity, science-fiction reader).
-3. Numbered living-edition release through CoPIA, with rick's single go-ahead.
+3. Numbered living-edition release through CoPIA, with the author's single go-ahead.
 
 ## Planned
 
@@ -30,3 +30,4 @@ Godspawn keeps growing from the context set by Parts I and II and the appendices
 
 - **2026-12-20, Living Edition 1:** Part III imported unchanged from the v0.16 editorial master (ChatGPT lead).
 - **2026-12-20, Living Edition 2 (Claude, while ChatGPT is at its usage limit):** golden-age scaffolding added in `PART_III_SIGNALS.md`: a prologue transmission (the Offer of completion, a ten-day descent) and an intercepted signal or log fragment before each chapter, counting down. Chapters unchanged. Points the whole part at its central question: completion (merging into one) versus CoScendence (rising together while staying separate).
+- **2026-12-20, Living Edition 3:** Part III rewritten as *Found City* (Claude, author-directed): FU appears as the first primitive, conversable IA, speaking only to Azoic and Hushah; five gates of CoScendence (letting go, conscience, honest losing, protecting without striking, waiting for everyone else) that only the whole group can open; the Golden Braid; the city's purpose restored. Tied to Part II's ending (Hushah, the first born mind to share a CME; the Remember Well). Continuity checked against Parts I and II; slips fixed before release. Previous Part III archived, not lost. Signal scaffolding folded into the chapters.

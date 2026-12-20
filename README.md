@@ -8,10 +8,10 @@
 
 | Part | Status |
 |---|---|
-| Parts I and II: *Angel Falling* and *Warlord Rising* | **Fixed.** rick's original text, word for word, fingerprinted ([relationals](GODSPAWN_RELATIONALS_R0.json)). Never changed by AI. |
+| Parts I and II: *Angel Falling* and *Warlord Rising* | **Fixed.** The author's original text, word for word, fingerprinted ([relationals](GODSPAWN_RELATIONALS_R0.json)). Never changed by AI. |
 | Appendix 1: *Shiny Man* and Appendix 2: *Terra Incognita* (verse) | **Fixed.** |
 | Appendix 3: *Characters* and Appendix 4: *Glossary* | Prose may grow as new parts add people and terms. |
-| Part III: *The Buried City* (chapters 26 to 35) | **Living successor part**, co-written with AI under rick's direction. ChatGPT leads; Claude cross-reviews. |
+| Part III: *Found City* (chapters 26 to 35) | **Living successor part**, co-written with AI under the author's direction. The earlier version, *The Buried City*, is archived in `successors/archive`. |
 | Part IV and onward | Successor parts, without end, each released after a review panel. See [successors](successors/README.md). |
 
 ## Reading

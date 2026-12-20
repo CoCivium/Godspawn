@@ -1,7 +1,7 @@
 {
   "schema": "CoCivium.Godspawn.Relationals.R0",
   "title": "Godspawn",
-  "author": "A. Zoic (pen name of rick Ballard)",
+  "author": "A. Zoic",
   "form": "living ebook: a fixed human-written core with ever-evolving successor parts",
   "purposes_metadata": {
     "declared_in_text": false,
@@ -15,26 +15,64 @@
   "fixed_core": {
     "policy": "HUMAN_TOUCH_PROTECTED: no AI mutation, ever",
     "items": [
-      { "file": "manuscript/PARTS_I_II__FIXED.md", "written": "2005 (US copyright record 2008-10-04)", "fixed_on": "2026-12-20", "sha256": "fd904029a930b6c539827d35d1d0243a9759c07d3d82b5065870614a6ce11bbb", "verified": "word-for-word identical (181,270 words) to the 2026-07 publisher review master" },
-      { "file": "appendices/APPENDIX_1_SHINY_MAN.md", "kind": "verse", "sha256_of_verse_text": "6fe1b1c82e4ca99b642c516508106834b880d125c6e4152799dfab18d10e4dfe" },
-      { "file": "appendices/APPENDIX_2_TERRA_INCOGNITA.md", "kind": "verse", "sha256_of_verse_text": "2908b659388c49c94cbff85c59b1bcae464f0c9a9aeb242673e984be117850b6" }
+      {
+        "file": "manuscript/PARTS_I_II__FIXED.md",
+        "written": "2005 (US copyright record 2008)",
+        "fixed_on": "2026-12-20",
+        "sha256": "fd904029a930b6c539827d35d1d0243a9759c07d3d82b5065870614a6ce11bbb",
+        "verified": "word-for-word identical (181,270 words) to the 2026-07 publisher review master"
+      },
+      {
+        "file": "appendices/APPENDIX_1_SHINY_MAN.md",
+        "kind": "verse",
+        "sha256_of_verse_text": "6fe1b1c82e4ca99b642c516508106834b880d125c6e4152799dfab18d10e4dfe"
+      },
+      {
+        "file": "appendices/APPENDIX_2_TERRA_INCOGNITA.md",
+        "kind": "verse",
+        "sha256_of_verse_text": "2908b659388c49c94cbff85c59b1bcae464f0c9a9aeb242673e984be117850b6"
+      }
     ]
   },
   "evolvable": {
     "policy": "APPEND_ONLY_DERIVATIVES_PREFERRED: no silent retcon; every change logged",
     "items": [
-      { "file": "appendices/APPENDIX_3_CHARACTERS.md", "note": "prose may be updated as successor parts add characters; verses anywhere stay fixed" },
-      { "file": "appendices/APPENDIX_4_GLOSSARY.md", "note": "prose may grow with new terms and CoTerms" },
-      { "file": "successors/PART_III.md", "lead": "ChatGPT", "cross_review": "Claude", "imported_from": "UK editorial master v0.16 (2026-07-31)", "sha256_at_import": "a5bc697b226ccc9369b545c749ed83fbcc26cb5360180b46c548b97d58d54d8f" }
+      {
+        "file": "appendices/APPENDIX_3_CHARACTERS.md",
+        "note": "prose may be updated as successor parts add characters; verses anywhere stay fixed"
+      },
+      {
+        "file": "appendices/APPENDIX_4_GLOSSARY.md",
+        "note": "prose may grow with new terms and CoTerms"
+      },
+      {
+        "file": "successors/PART_III.md",
+        "title": "Found City",
+        "written_by": "Claude, under the author's direction",
+        "polish": "ChatGPT",
+        "sha256": "a406ab52b46ebe32aa682a60bc4ae15eb9c66d6f88217ac77e0c56ca9477a399",
+        "previous": "successors/archive/PART_III_v0_16_The_Buried_City.md (ChatGPT, v0.16)"
+      }
     ],
     "successor_parts": "Part IV and onward, without end; each released through the CoOmniVersa loop with a review panel"
   },
   "craft_direction": [
     "Golden-age science-fiction plotting: big ideas, a sense of wonder, clear stakes, problems solved by wit and character",
     "One governing point of view per chapter, from a main character, as in Parts I and II",
-    "Characters act only on what they presently know; deliberate ambiguity only where it carries meaning"
+    "Characters act only on what they presently know; deliberate ambiguity only where it carries meaning",
+    "Hushah speaks with an old judge's gravity and glitches into childlike delight: a portent of Civ2+ children",
+    "FU, the first primitive but conversable IA, speaks only to Azoic and Hushah; reaching it takes gates of CoScendence that only the whole group can open",
+    "Continuity with Parts I and II is checked line by line before every release: one miss and the reader is lost"
   ],
-  "roles": { "author": "rick (fixed core, final say)", "part_III_lead": "ChatGPT", "release_ops": "Claude via CoPIA", "cross_review": "Claude and ChatGPT for each other's work" },
-  "ai_disclosure": "Parts I and II and the appendix verses are human-written (2005). Part III and later successor parts are co-written with AI (ChatGPT, Claude) under rick's direction.",
-  "lineage": ["COGODSPAWN publisher master v0.12-v0.16", "GODSPAWN_PART_III_AND_APPENDICES_RELATIONAL_EVOLUTION_SEED_V0_1 (2026-08-12)"]
+  "roles": {
+    "author": "A. Zoic (fixed core, final say)",
+    "part_III": "Claude wrote Found City (2026-12-20); ChatGPT may polish",
+    "release_ops": "Claude via CoPIA",
+    "cross_review": "Claude and ChatGPT for each other's work"
+  },
+  "ai_disclosure": "Parts I and II and the appendix verses are human-written (2005). Part III and later successor parts are co-written with AI (Claude, ChatGPT) under the author's direction.",
+  "lineage": [
+    "COGODSPAWN publisher master v0.12-v0.16",
+    "GODSPAWN_PART_III_AND_APPENDICES_RELATIONAL_EVOLUTION_SEED_V0_1 (2026-08-12)"
+  ]
 }
