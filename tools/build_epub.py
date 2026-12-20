@@ -15,14 +15,29 @@ body = re.sub(r"(?m)^## A: ANGEL FALLING$", "# Part I: Angel Falling", body)
 body = re.sub(r"(?m)^## B: WARLORD RISING$", "# Part II: Warlord Rising", body)
 body = re.sub(r"(?m)^### ", "## ", body)
 
+
+def part3():
+    """Part III chapters, unchanged, with the golden-age signal scaffolding inserted before each chapter."""
+    text = rd("successors/PART_III.md").replace("\\newpage", "")
+    sig = repo / "successors/PART_III_SIGNALS.md"
+    if not sig.exists():
+        return text
+    blocks = dict(re.findall(r"(?ms)^### (\w+)\n(.*?)(?=^### |\Z)", sig.read_text(encoding="utf-8")))
+    if "prologue" in blocks:
+        text = re.sub(r"(?m)^# Part III: The Buried City\n", blocks["prologue"].strip() + "\n\n", text, count=1)
+    for n, block in blocks.items():
+        if n.isdigit():
+            text = re.sub(r"(?m)^(## Chapter %s:.*)$" % n, lambda m: m.group(1) + "\n\n" + block.strip() + "\n", text, count=1)
+    return text
+
 parts = [
     "# Title page\n\n" + front.strip() + "\n",
     rd("manuscript/00_ABOUT_THIS_EDITION.md"),
     body,
-    rd("successors/PART_III.md").replace("\\newpage", ""),
+    part3(),
 ]
 for f in sorted((repo / "successors").glob("PART_[IV]*.md")):
-    if f.name != "PART_III.md":
+    if f.name not in ("PART_III.md",) and "SIGNALS" not in f.name:
         parts.append(f.read_text(encoding="utf-8"))
 for f in sorted((repo / "appendices").glob("APPENDIX_*.md")):
     parts.append(f.read_text(encoding="utf-8"))

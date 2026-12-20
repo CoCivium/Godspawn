@@ -25,3 +25,8 @@ Godspawn keeps growing from the context set by Parts I and II and the appendices
 
 - **Part III revision:** apply golden-age plotting (sharper central problem, rising stakes, a reveal that reframes Parts I and II) while keeping per-chapter viewpoints.
 - **Part IV (outline first):** what Hushah's first CoTerm, *CoScendence*, asks of the buried city and of the vessel above it.
+
+## Change log
+
+- **2026-12-20, Living Edition 1:** Part III imported unchanged from the v0.16 editorial master (ChatGPT lead).
+- **2026-12-20, Living Edition 2 (Claude, while ChatGPT is at its usage limit):** golden-age scaffolding added in `PART_III_SIGNALS.md`: a prologue transmission (the Offer of completion, a ten-day descent) and an intercepted signal or log fragment before each chapter, counting down. Chapters unchanged. Points the whole part at its central question: completion (merging into one) versus CoScendence (rising together while staying separate).
