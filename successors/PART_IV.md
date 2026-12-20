@@ -1,4 +1,4 @@
-# Part IV: The Thirsty Root
+# Part IV: Thirsty Root
 
 ## Where We Diverge
 

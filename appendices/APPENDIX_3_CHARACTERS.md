@@ -147,7 +147,7 @@ He has much experience at fighting the Ixis in his Southern homelands, and he ha
 
 **The nameless warden:** the finished warden who steps aside at the gate of orders, and has not yet chosen a name.
 
-## Added with Part IV, *The Thirsty Root*
+## Added with Part IV, *Thirsty Root*
 
 **The Assessor:** agent of the Coast Companies, thin and polite and dry, like a ledger that learned to walk. Takes every deal that someone more patient offers him, and calls it his idea.
 

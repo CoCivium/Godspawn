@@ -148,7 +148,7 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 
 **Messengers, the eleven:** the made minds who still chose the far country and went ahead, at FU's asking, to tell those beyond why everyone else waits.
 
-## Added with Part IV, *The Thirsty Root*
+## Added with Part IV, *Thirsty Root*
 
 **Coast Companies:** the trading houses that want to own the desert's water.
 

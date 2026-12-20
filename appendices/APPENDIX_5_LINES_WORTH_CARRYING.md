@@ -14,7 +14,7 @@
 - A dance is not a dance if half the dancers are left outside.
 - Not all of it. Good. That is how you know it is worth keeping.
 
-## From Part IV, *The Thirsty Root*
+## From Part IV, *Thirsty Root*
 
 - A well is kept, not owned.
 - You cannot tell waiting. You have to grow it.
