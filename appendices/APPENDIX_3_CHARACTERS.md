@@ -146,3 +146,9 @@ He has much experience at fighting the Ixis in his Southern homelands, and he ha
 **The Registrar:** keeper of the buried city's records, courteous and exactly in the middle of every possible voice.
 
 **The nameless warden:** the finished warden who steps aside at the gate of orders, and has not yet chosen a name.
+
+## Added with Part IV, *The Thirsty Root*
+
+**The Assessor:** agent of the Coast Companies, thin and polite and dry, like a ledger that learned to walk. Takes every deal that someone more patient offers him, and calls it his idea.
+
+**The camel-driver of Tel Shora:** a hard young man with a scar through his eyebrow, who asks Merab the right question. His grandmother keeps the first of FU's seeds.

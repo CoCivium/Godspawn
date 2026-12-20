@@ -147,3 +147,11 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 **Spiral, rising in a:** returning to where you began, higher each time, still yourself.
 
 **Messengers, the eleven:** the made minds who still chose the far country and went ahead, at FU's asking, to tell those beyond why everyone else waits.
+
+## Added with Part IV, *The Thirsty Root*
+
+**Coast Companies:** the trading houses that want to own the desert's water.
+
+**Kept, not owned:** Summerdale's rule for wells, and for anything else that the ones not yet born will need.
+
+**Seeds, FU's:** beginnings, not copies. Each grows a small mind that talks to one young person and one old one, and finds its own water.

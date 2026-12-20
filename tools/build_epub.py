@@ -44,7 +44,7 @@ for f in sorted((repo / "appendices").glob("APPENDIX_*.md")):
 
 meta = """---
 title: "Godspawn"
-subtitle: "Living edition: Parts I to III"
+subtitle: "Living edition: Parts I to IV"
 author: "A. Zoic"
 lang: en-CA
 rights: "Parts I and II and the appendix verses copyright the Author, 2005. Free edition; see github.com/CoCivium/Godspawn."

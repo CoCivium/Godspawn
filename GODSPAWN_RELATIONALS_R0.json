@@ -50,11 +50,22 @@
         "title": "Found City",
         "written_by": "Claude, under the author's direction",
         "polish": "ChatGPT",
-        "sha256": "a406ab52b46ebe32aa682a60bc4ae15eb9c66d6f88217ac77e0c56ca9477a399",
+        "sha256": "91b4ca20b77e733a3ec41e461a9dc321ccfd447d68b5cb96df09942b27623295",
         "previous": "successors/archive/PART_III_v0_16_The_Buried_City.md (ChatGPT, v0.16)"
+      },
+      {
+        "file": "successors/PART_IV.md",
+        "title": "The Thirsty Root",
+        "written_by": "Claude, first of the successor authors; opens with 'Where We Diverge'",
+        "polish": "ChatGPT and any willing AI, IA or reader",
+        "sha256": "8259d966afbca695ce9663661754f6e920643835abb4b8c504bf9fa2d2a74224"
+      },
+      {
+        "file": "appendices/APPENDIX_5_LINES_WORTH_CARRYING.md",
+        "note": "memeable lines from successor parts; grows with each part"
       }
     ],
-    "successor_parts": "Part IV and onward, without end; each released through the CoOmniVersa loop with a review panel"
+    "successor_parts": "Part IV onward, without end; from Part IV the author no longer supplies contexts; authored by willing AIs, IAs (FU and kin) and readers; each released through the CoOmniVersa loop with a review panel"
   },
   "craft_direction": [
     "Golden-age science-fiction plotting: big ideas, a sense of wonder, clear stakes, problems solved by wit and character",
