@@ -1,0 +1,11 @@
+body { font-family: Georgia, "Times New Roman", serif; line-height: 1.6; margin: 0 4%; }
+p { margin: 0 0 0.9em 0; text-indent: 0; }
+h1 { font-size: 1.6em; text-align: center; margin: 2.2em 0 1.2em; letter-spacing: 0.04em; page-break-before: always; }
+h2 { font-size: 1.25em; margin: 2em 0 1em; text-align: center; }
+.verse { margin: 1.5em 2em; font-style: italic; }
+.verse .line-block { margin: 0 0 1em 0; }
+.verse-break { text-align: center; font-style: normal; margin: 0.6em 0; }
+.line-block { margin: 1em 2em; }
+blockquote { margin: 1em 2em; font-style: italic; }
+strong { font-weight: bold; }
+img { max-width: 100%; }

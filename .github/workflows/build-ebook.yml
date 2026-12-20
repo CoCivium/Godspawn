@@ -1,0 +1,46 @@
+name: Build ebook
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  epub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+      - name: Check the fixed core is unchanged
+        run: |
+          want=$(python3 -c "import json;print(json.load(open('GODSPAWN_RELATIONALS_R0.json'))['fixed_core']['items'][0]['sha256'])")
+          have=$(sha256sum manuscript/PARTS_I_II__FIXED.md | cut -d' ' -f1)
+          echo "fixed core want $want have $have"; test "$want" = "$have"
+      - name: Assemble and build
+        run: |
+          python3 tools/build_epub.py . _book.md
+          pandoc _book.md -o Godspawn.epub --toc --toc-depth=2 --split-level=2 --css=tools/epub.css --resource-path=.
+          sha256sum Godspawn.epub | tee Godspawn.epub.sha256
+      - name: Validate with EPUBCheck (W3C)
+        run: |
+          curl -sSL -o epubcheck.zip https://github.com/w3c/epubcheck/releases/download/v5.1.0/epubcheck-5.1.0.zip
+          unzip -q epubcheck.zip
+          java -jar epubcheck-5.1.0/epubcheck.jar Godspawn.epub --json epubcheck-report.json || (python3 -c "import json; d=json.load(open('epubcheck-report.json')); [print(m['severity'], m['ID'], m['message']) for m in d['messages']]"; exit 1)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: godspawn-epub
+          path: |
+            Godspawn.epub
+            Godspawn.epub.sha256
+            epubcheck-report.json
+      - name: Update rolling preview release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view preview >/dev/null 2>&1 || gh release create preview --prerelease --title "Godspawn (rolling living edition)" --notes "Rolling preview, rebuilt on every change to main."
+          gh release upload preview Godspawn.epub Godspawn.epub.sha256 --clobber
