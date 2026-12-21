@@ -20,6 +20,7 @@
 - You cannot tell waiting. You have to grow it.
 - It is not a god. It is a neighbour. Be a good one back.
 - The one who made you is not the one who keeps you.
-- A slave cannot leave.
 - We cannot send you a teacher. We are sending you a forest.
 - That is how waiting starts: you let someone watch you take a long time over something that matters.
+
+*Every line here passes the memeable panel: read alone, it must stay true and safe for a literal reader, a bad-faith quoter, a hurting reader, a rule-breaker, a reader of any faith, and a classroom wall. Lines that need their chapter to be understood stay in the chapter.*
