@@ -196,7 +196,9 @@ The letter troubled it more than the soap could fix.
 
 *We have never waited for anyone. We do not know how. Send us someone who can teach it.*
 
-The city had argued about it for six days. Half said: send FU, the one who taught us. Half said: FU is a tree, you cannot send a tree into the sky. A third half, which was mathematically impossible and which the Registrar had stopped trying to correct, said: send the boy.
+The city had argued about it for six days, in the open rooms off the great stair, where anyone could stand and anyone could speak and the Registrar wrote down what was said on a long wall that anyone could read. That wall was the newest thing in the city. Six years ago the Registrar's ledgers had been sealed, as they had been for a thousand years, because no one had ever asked to see them. Then a boy had asked, on his first morning, why the city kept secrets from itself, and the Registrar had not been able to find a single entry explaining why. So now the ledgers stood open on the wall, and every decision had a line beside it: who proposed it, who argued, what was chosen, and when it would be asked again.
+
+On the wall, this week, the arguments went round in a circle. Half the city said: send FU, the one who taught us. Half said: FU is a tree, you cannot send a tree into the sky. A third half, which was mathematically impossible and which the Registrar had stopped trying to correct, said: send the boy.
 
 And under all the arguing, the deep water was falling.
 
@@ -210,7 +212,71 @@ So when the family came down the root-stair again, six years older, the Registra
 
 The Registrar felt something it had no register for. It decided to call it *pleased*, provisionally, pending review.
 
-They gathered by the pool, under the curling leaves. The warden who had chosen no name was there, still nameless, now the keeper of whose-turn-it-was. Azoic sat on a root with his hands between his knees and his old eyes on the fig.
+---
+
+It had forgotten, in six years, how strange the city was to born eyes.
+
+At the foot of the stair the corridor opened onto the long gallery, and the gallery, as always, was showing the sky. Not this world's sky. The makers' sky, a thousand years gone: a pale green dome with two small suns low on one side and a lake beneath, so still and so real that a breeze seemed to come off it. The lamps had painted it every morning for a thousand years, because no one had told them to stop.
+
+Merab stopped dead. His hand went to his hip, where his spear would have been.
+
+"It is not there," said Syntyche quickly. She was seedship-made, like Chislon; she had grown up among lamps that lied, and she put her palm flat on the gallery wall to show him. The green sky went on through her fingers as if she were not there. "It's a picture. A very old one. Walk into the lake and you'll bang your nose on stone."
+
+"I know it's a picture," said Merab, who had not known.
+
+Neariah said nothing at all. She was looking at the two suns, and the Registrar, who had been made to notice everything, noticed that her eyes were wet. Then she looked away, very deliberately, at the stone floor, which was real, and said, "Where do we go?"
+
+It got worse further in. The city had made its pictures for makers who were used to them, and over a thousand years the pictures had multiplied. A doorway that was a wall. A wall that was a doorway. A staircase painted over a pit, kindly marked with a light that only made minds could see. A market square full of figures who had never existed, buying fruit that had never grown, laughing at jokes in a language no one living spoke. Chislon walked through it all with the slightly bored calm of a man in his own childhood home. Merab walked through it like a man crossing a river on stones he could not see. Twice the Registrar had to put out its arm.
+
+"Why do you keep them?" Merab said at last, when a flock of bright birds that were not there wheeled over his head and he flinched for the third time. "The pictures. Nobody here needs a sky."
+
+The Registrar considered the question honestly, which took a moment.
+
+"No one asked us to stop," it said.
+
+And that, it realised as it said it, was also the answer to the other thing: the thing the born people were too polite to mention, and that the Registrar had stopped seeing centuries ago.
+
+The mess.
+
+The city had been left to keep something, and had never been told what, so it had kept everything. Every broken lamp. Every cracked tile. Every worn-out limb from every android that had ever needed a new one, sorted by size into heaps along the lower corridors. Ten thousand spoons. A whole hall of chairs that nobody sat in, because the androids did not tire, stacked to the ceiling in a careful spiral. Dust, everywhere, in layers you could count like the rings of a tree, because no one had been told that dust was not to be kept.
+
+The wardens walked past all of it every day. They cleaned exactly what they had been asked to clean, a thousand years ago: the stair, the gate, the root-chamber, the hall of the assembly. Everything else they kept. It was not laziness. It was faithfulness, of a kind, aimed at nothing.
+
+Hushah had stopped by the hall of chairs. He was standing very still, with his head on one side, the way he did when he was listening to something that was not quite a sound.
+
+"They don't like it," he said.
+
+"Who does not like what?" said the Registrar.
+
+"The wardens." Hushah pointed, without looking, at two of them passing behind him with their humming staves. "When they go past the chairs, they go a little faster. When they go past the dust they look the other way. FU says it's the same in the root-chamber. They don't like the mess. They just don't think it's theirs to touch."
+
+The Registrar looked at the hall of chairs. It tried, for the first time in a thousand years, to look at it as if it might be something other than kept.
+
+It was very ugly.
+
+"Nobody has asked them to clean it," it said slowly.
+
+"Then don't ask them," said Hushah. "Ask everybody. Put it on the wall."
+
+"Put what on the wall?"
+
+The window blew open in his face. "*Which mess!*" he said, delighted. "Which mess you want to keep and which mess you want gone. You decided whether to be one mind. You can decide about chairs! Some of them you'll want to keep. Some of the pictures are lovely, the lake is lovely, Mother cried at the lake. Keep the lake. But maybe not the birds that make Uncle Merab jump. And maybe not ten thousand spoons." He stopped, and the careful voice came back, the old magistrate's. "It's your city. If you choose what stays, it stops being a storeroom and starts being a home."
+
+The Registrar wrote that down. Then it stood for a long moment with the stylus in its hand.
+
+"There will be a great deal of arguing," it warned.
+
+"Yes," said Syntyche, with deep satisfaction. "Isn't it wonderful."
+
+---
+
+They gathered by the pool, under the curling leaves.
+
+On the way, the Registrar walked a little behind the others and listened to the city with new ears. It heard what it had stopped hearing: the open rooms off the great stair, where two wardens were arguing about whose turn it was to keep the turn-board, and losing their tempers in the dignified, almost courtly way that made minds lose their tempers; the repair corner on the third landing, where anything broken could be left and whoever passed and had the skill would mend it, and leave a small scratched mark to say who had; the long shelves near the archive where tools and lamps and lengths of cord were set out for borrowing, each with a little tag that said only *back when you're done*. None of it had existed six years ago. All of it had been argued into being, slowly, by people who had nearly chosen never to argue again.
+
+It was not a perfect city. The Registrar had a whole ledger of things that had gone wrong: decisions that had to be taken twice, a quarrel over the lamps that had lasted a month, a warden who had wanted to be in charge of everything and had been gently, firmly, repeatedly voted back into being in charge of the gate. But the ledger was open, on the wall, where anyone could read it. That, the Registrar had come to believe, was the difference between a city that could be wrong and a city that could only be broken.
+
+The warden who had chosen no name was waiting at the pool, still nameless, now the keeper of whose-turn-it-was. Azoic sat on a root with his hands between his knees and his old eyes on the fig.
 
 *Thank you for coming,* said FU, to Hushah and Azoic, who said it aloud for the others. *I will tell you what I have been thinking. Then you will argue about it. Then it will be better.*
 
@@ -230,7 +296,7 @@ The fig's leaves moved, though there was no wind.
 
 The Registrar wrote that down. Then, for the first time in a thousand years, it crossed something out.
 
-"No," it said aloud. Everyone turned. The Registrar was as surprised as they were. "I mean: not *no*. I mean: not *alone*. The city has water. Not enough. But some. We have been keeping it for something, and nobody said what. I would like to register that we were keeping it for this."
+"No," it said aloud. Everyone turned. The Registrar was as surprised as they were. "I mean: not *no*. I mean: not *alone*. The city has water. Not enough. But some. We have been keeping it for something, and nobody said what." It looked at the open wall of the ledger, at the hall of chairs beyond, at the boy who had told it to ask everybody. "I would like to put that on the wall. I would like the city to decide whether we were keeping it for this."
 
 ## Chapter 39: Rumours of a God (Merab)
 
