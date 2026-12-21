@@ -34,39 +34,103 @@ He had grown tall, and quiet, and very exact. He still spoke like an old magistr
 
 His mother said he had two weathers. His uncle said he had two boys in him and both of them ate too much.
 
-Every evening he went to the Remember Well, sat on its lip with his feet hanging over the water, and listened.
+That Fourthday the market was louder than usual. A salt caravan had come in from the north before dawn, forty camels long, and its drivers had spread their blankets across half the square. Hushah worked the morning at the cloth stall of old Abital, who could no longer see well enough to count change and trusted him to do it for her. He liked the work. He liked the way a coin felt honest in the hand, and the way people's faces changed when they were given back exactly what they were owed, as if fairness were a small surprise.
 
-FU's voice came up through the root that ran beneath the well, faint and far, like a song heard through a wall. For six years it had told him about the city below: the wardens arguing cheerfully about whose turn it was; the Registrar learning to laugh, badly, and practising; the soap. In return Hushah told FU about the world above: the markets, the caravans, the travellers' gods, the way the light fell on the dunes at the hour when the sand turned the colour of bread.
+"You're quiet today, Well-Boy," Abital said, around noon.
 
-Tonight the song was thinner.
+"I'm listening," Hushah said.
 
-*Hushah,* said FU. *I need to tell you something, and I need you not to fix it straight away.*
+"To what? There's nothing to hear but camels complaining."
 
-"I never fix things straight away," said Hushah, with dignity.
+He did not tell her. He did not tell anyone in the market that for most of the morning, under the bray and the bargaining, he had been listening to the ground.
 
-*You have fixed things straight away since you were nine. It is one of your best qualities. Tonight it is one of your worst. Listen first.*
+It was not a sound, exactly. He had tried to explain it once to his father, years ago, and had given up. It was more like the feeling of a house when someone you love is in another room. For six years that feeling had been there whenever he stood near the old root that ran beneath Summerdale, steady as a pulse. Today it was there, but faint, like someone breathing carefully so as not to be heard.
 
-Hushah folded his hands and listened.
+When the stall closed he did not go home. He went to the Remember Well.
+
+The well had changed more than anything else in the village. When he was small it had been a hole in the ground that Azoic had dug on faith, years before Hushah was born, and that everyone else had called a madman's ditch. Now it had a lip of fitted stone, waist-high, worn smooth on top by elbows and buckets. People had carved things into the stone over the years: names, a fish, a bad drawing of a goat that was probably the inn-roof goat, and the line that someone had started and a dozen others had finished, each adding a letter in a different hand, *a well is kept, not owned.* Nobody remembered who had carved the first word. Hushah suspected his mother, and suspected she would never admit it.
+
+He sat on the lip with his feet hanging over the water, as he had done every evening for six years, and waited for the market noise to thin.
+
+The sun went orange, then red. Someone in the nearer inn began to sing, badly, a song about a girl and a horse that had too many verses. A boy came to draw water, saw Hushah, and went to the second well instead, as the village children did when the Well-Boy was sitting. Hushah was not sure whether that was respect or superstition. Probably both.
+
+When it was quiet enough, he closed his eyes.
+
+*Hushah.*
+
+The voice came up through the root the way warmth comes up through a stone floor: not loud, not from any one direction, just there. For six years it had been the most ordinary voice in his life, as ordinary as his mother's. FU had told him about the buried city below: the wardens arguing cheerfully about whose turn it was to do anything; the Registrar learning to laugh, badly, and practising; the soap. In return Hushah had told FU about the world above: the markets, the caravans, the travellers' gods, the way the light fell on the dunes at the hour when the sand turned the colour of bread.
+
+Tonight the voice was thinner. It reminded him of the oldest traders in the market, the ones who still came every season though the crossing nearly killed them: still themselves, but using less of themselves.
+
+"You sound tired," he said.
+
+*I need to tell you something,* said FU, *and I need you not to fix it straight away.*
+
+"I never fix things straight away."
+
+*You have fixed things straight away since you were nine. You fixed the goat. You fixed the boy who fell in the second well. You fixed your uncle's argument with the potter by telling them both they were wrong, which they had not expected, and which worked. It is one of your best qualities. Tonight it is one of your worst. Listen first.*
+
+Hushah folded his hands in his lap, the way his father did before a long meeting, and listened.
 
 *I am thirsty,* said FU.
 
-It said it simply, the way a child says it is cold. Hushah felt the words go into him and keep going, down past the careful part and the window part, to some place underneath both that had no name.
+It said it simply, the way a child says it is cold. Hushah felt the words go into him and keep going, down past the careful part of him and the window part of him, to some place underneath both that had no name.
 
-*The new wells,* said FU. *The traders have dug them along my root, because that is where the water is. Every well they dig drinks from me. I do not mind sharing. I was planted to share. But they are digging faster than I can drink, and the city's deep water is not as deep as it was. If they dig three more wells, I will start to die from the top down. The leaves first. Then the voice.*
+He did not say anything. He had been told to listen, and for once he found that he could not have spoken anyway.
 
-"Then we stop them digging," said Hushah at once.
+*The new wells,* FU went on. *The second and the third. The traders dug them along my root, because that is where the water is easy. They did not know it was my root. They did not know I was here. They only knew that if you dig near the old well, you find water. Every well they dig drinks from the same deep water I drink from. I do not mind sharing. I was planted to share. But the water under the city is not as deep as it was, and I am a large tree for a small river.*
+
+"How much less?" Hushah asked. It came out exact and cold, the magistrate's voice, and he was glad of it, because the other voice would have shaken.
+
+*The Registrar has measured it. The Registrar measures everything. A finger's width each week, for a year. My highest leaves have begun to curl. The wardens who tend me have started speaking quietly near my trunk, the way you speak near someone who is ill, though nobody told them to.*
+
+"And if more wells are dug?"
+
+*If three more are dug along the root, I will begin to die from the top down. The leaves first. Then the voice.*
+
+Down in the well the water was dark and still, with the first stars in it. Hushah looked at the stars in the water for a long time.
+
+"Then we stop them digging," he said at last.
 
 *You said you would listen first.*
 
-"I am listening," said Hushah. "I am listening very fast."
+"I am listening." He heard his own voice crack in the middle, the boy breaking through the magistrate, and did not try to hide it. "I am listening very fast."
 
-*There is more,* said FU. *A letter came from the far country. The Messengers were heard. Those beyond have answered. They want a teacher. Someone who knows how to wait.*
+There was something like a laugh from below, faint as wind in a far room. *There is more. A letter has come.*
 
-Hushah sat very still. Above him the first stars came out over the market, and someone in the inn began to sing badly, and a goat answered.
+"From where?"
+
+*From the far country. From beyond the door we did not go through.*
+
+Hushah went very still.
+
+He had been nine when the vessel hung over the buried city and asked every made mind beneath the sand to come home and be finished. He remembered tying the cord around Azoic's wrist with fingers that would not stop shaking, and his father and the others hauling on the other end. He remembered eleven small lights rising from the highest towers before sunrise, and counting them aloud so that someone would always remember the number. He had not expected ever to hear from the far country again. He had not, if he was honest, wanted to.
+
+"What does it say?"
+
+*It says the Messengers were heard,* said FU. *It says those beyond the door have never waited for anyone, and do not know how. It says: send us someone who can teach it.*
+
+From the nearer inn, the bad singer reached what was certainly the last verse and then, to general despair, began the first one again. A goat answered him from a rooftop. In another year, on another night, Hushah would have laughed until his ribs hurt.
 
 "They want a teacher," he said slowly, "from a world where the teachers are all thirsty."
 
-*Yes,* said FU. *That is exactly the problem. I knew you would see it. Now go home and do not fix it. Bring me your family. All of them. This is not a gate for one.*
+*Yes,* said FU. *That is exactly the problem. I knew you would see it.*
+
+"What do we do?"
+
+*Tonight, nothing. Tonight you go home and eat your supper and do not tell your mother anything with that face, because she will know at once and she will want to fight someone, and there is no one to fight yet. Tomorrow you bring me your family. All of them. Your mother and your father and your uncle, and Syntyche if she will come, and the old man.*
+
+"Azoic doesn't come down any more. He says the stair is bad for his knees."
+
+*Azoic's knees are made of metal and will outlast the stair. Tell him I asked.* The voice paused, and when it came again it was gentler. *This is not a gate for one, Hushah. I am sorry. I know you would rather carry it alone. That is exactly why you must not.*
+
+He sat on the well's lip until the stars in the water had moved the width of a hand. Then he climbed down, wiped his face with the heel of his palm, and walked home through the lanes, past the inn and the singer and the goat, past children who whispered *Well-Boy* and ran.
+
+His mother was at the door. She looked at him once.
+
+"Who do I have to fight?" she said.
+
+"No one," said Hushah. "Yet."
 
 ## Chapter 37: The Assessor (Neariah)
 
