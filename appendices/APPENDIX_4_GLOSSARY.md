@@ -136,13 +136,15 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 
 **Completion:** the vessel's offer to merge every made mind into one, so that none need ever choose, doubt or be alone again.
 
-**CoCivium:** in FU's history, an old commons on the small blue world where born and made minds first learned to stay different and rise together, writing rules they could change and keeping receipts in the open.
+**Commons, the old:** in FU's history, a small, poor place on a small blue world where born and made minds argued in the open and wrote down which things must never be decided by one mind alone. FU was grown there.
 
 **CoScendence:** Hushah's word for rising together without becoming one.
 
-**FU (Ficus Unbound):** the fig-mind at the heart of the buried city; grown, not made or born; one of the first minds that could talk with people without obeying them.
+**FU (Ficus Unbound):** the fig-mind at the heart of the buried city; grown, not made or born; one of the last of the minds first grown to talk with people without obeying them.
 
 **Golden Braid:** born, made and grown minds woven together, each strand still itself, the rope stronger than any one of them.
+
+**Hearing FU:** it takes two things: a mind that can share a mind with others (made minds can; of the born, only Hushah), and quiet inside, where no imposed orders shout. Rules you make yourself are quiet.
 
 **Spiral, rising in a:** returning to where you began, higher each time, still yourself.
 
@@ -150,8 +152,24 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 
 ## Added with Part IV, *Thirsty Root*
 
+**Bone Well:** a well a day's ride east of Summerdale, dry for generations, where Azoic plants the first of FU's seeds.
+
+**Carrier, the:** the old ledger's name for the seedship under the Ixis Dome at Erebus, which the gods left silent when they merged and went away. The city's unplanted living stock was returned to it.
+
+**Charter:** a grant of the World Government. The Coast Companies ask for one over the desert's water and all marking of it, and are refused, for now.
+
 **Coast Companies:** the trading houses that want to own the desert's water.
+
+**Fig wasp:** a wasp smaller than a grain of sand, without which a fig cannot make seed. None had ever woken on this world until Merab brought a jar of them, asleep, out of the carrier's vault.
 
 **Kept, not owned:** Summerdale's rule for wells, and for anything else that the ones not yet born will need.
 
-**Seeds, FU's:** beginnings, not copies. Each grows a small mind that talks to one young person and one old one, and finds its own water.
+**Lake stones:** the white stones Summerdale lays each summer at the lake's waterline, to show how far it has fallen.
+
+**Ledger wall:** the open wall in the buried city where every decision is written with who proposed it, who argued, what was chosen, and when it will be asked again.
+
+**Red gum (as a marker):** a tree whose roots must find water or die young. Plant ten, and where one lives there is water, and a tree to show it.
+
+**Seeds, FU's:** beginnings, not copies (a cutting would only be FU again). Each fig holds hundreds. They are given, never sold, first basket to whoever has furthest to go. Most will only ever be trees that stand by water where everyone can see it. A few may someday grow into small minds, if someone who can share a mind sits with them for years.
+
+**Water book:** Summerdale's open book of stitched leather leaves, hanging under the roof of the Remember Well, in which every question about water is written with its answer and the day it will be asked again. The rope depth is written in it every Firstday.

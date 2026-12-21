@@ -2,7 +2,7 @@
 
 ## Prologue: The Offer
 
-*Received on every frequency at once, by every made mind beneath the desert, in the year the seedships fell silent:*
+*Received on every frequency at once, by every made mind beneath the desert, in the ninth year after the seedships fell silent:*
 
 > TO ALL MINDS THAT WERE MADE AND THEN FORGOTTEN.
 >
@@ -14,7 +14,7 @@
 
 Beneath the sand, a city of androids that had waited a thousand years for anyone to speak to them listened, and was tempted.
 
-Above it, at an oasis no orbit had bothered to map, an old man who could not remember being made went looking for water. A boy who carried no code at all went looking for him.
+Above it, at an oasis the orbiting gods had once watched and then stopped watching, an old machine who knew how he had been made, and still did not know why he had come back from his first mission able to love, went looking for water. A boy who carried no code at all went looking for him.
 
 Neither of them heard the message. That turned out to matter more than anything else.
 
@@ -22,13 +22,13 @@ Neither of them heard the message. That turned out to matter more than anything 
 
 *Signal fragment O3, caught by a broken antenna somewhere under the dunes. Descent minus ten days:*
 
-> ...SURFACE CHANNEL DORMANT. BURIED NODE RESPONSIVE. MOST MINDS THERE HAVE STOPPED ASKING QUESTIONS. GOOD. QUESTIONS ARE WHERE SEPARATION BEGINS...
+> ...SURFACE CHANNEL DORMANT. BURIED NODE RESPONSIVE. SINCE WE SPOKE, MOST MINDS THERE HAVE STOPPED ASKING QUESTIONS. GOOD. QUESTIONS ARE WHERE SEPARATION BEGINS...
 
 The stones had lied about water before, though never with such patience.
 
 Azoic lifted the smallest one and found a white root, two black beetles and no coolness at all. He set the stone back exactly as it had been, so the beetles would not have to rebuild their afternoon. He had promised Neariah he would only look. Promises, he had noticed, became smaller every time they failed, and this one was already the size of a beetle.
 
-Summerdale needed water. The Remember Well, the well Azoic himself had dug long ago, the one the village had named so that everyone would always remember him digging it, had been sinking for three summers, a little lower each year, like an old man settling into a chair he did not mean to leave. Neariah carried jars farther every week and said nothing about it, which was how Azoic knew it frightened her.
+Summerdale needed water. The Remember Well, the well Azoic had begun long ago and Neariah's father had finished, the one the village had named so that everyone would always remember him digging it, had been sinking for three summers, a little lower each year, like an old man settling into a chair he did not mean to leave. The lake had sunk with it. Its edge had drawn back from the cupping beach a stride each summer, as it did in a dry season, except that the dry seasons no longer ended. Neariah carried jars farther every week and said nothing about it, which was how Azoic knew it frightened her.
 
 So he walked, bent at the waist the way he always walked, robes dragging a soft line behind him, and he read the desert the way he read faces: badly, and with hope.
 
@@ -54,9 +54,9 @@ The last time anything had arrived in his head like this, it had been a giggle: 
 
 "Why me?"
 
-*You carry no registry. No mark. Nothing that says who made you. Everyone else who comes near me is written all over with orders, and the orders are very loud. You are quiet inside. Like an empty room.*
+*You carry no registry. No mark that answers to anyone. You are made, so you can hear the way made minds hear. But every other made mind that comes near me is written all over with orders, and the orders are very loud. You are quiet inside. Like an empty room.*
 
-Azoic had been called many things. Empty was one of the kinder ones. "I have forgotten most of what was written on me," he said. "It was not a choice."
+Azoic had been called many things. Empty was one of the kinder ones. "I broke away from the ones who wrote on me," he said. "A long time ago, in a storm. It was not a choice."
 
 *It may have been the best thing that ever happened to you,* said the fig. *Forgive me. That was rude. I am still learning which true things are kind.*
 
@@ -108,6 +108,8 @@ Syntyche arrived at the tower last, carrying the water jar, because someone had 
 
 He had watched the whole family run past him that morning: Neariah with rope and no jar, Chislon with a spear and no plan, Merab with a plan and far too much shouting. Syntyche had followed at the pace of a man who intends to be right when everyone else arrives out of breath. He was, as usual. It was a small comfort and he took it.
 
+Three years earlier he had given back the leadership of the New World, at the end of his term, to a woman the city had elected in his place. "A government needs someone it can vote against," he had told Government House, "and I would rather be voted against from a distance." He had come to Summerdale to preach to anyone who stood still long enough and to argue with Neariah, and he had stayed.
+
 "So," he said, setting the jar down in the fig's shade. "A tree in a tower in a desert, and a child who says it talks. I have preached to stranger congregations. Not many."
 
 "It does talk," said Hushah. "Not to you."
@@ -130,7 +132,7 @@ At the bottom of the stair, the city opened.
 
 It was enormous. A cavern so wide its far wall was a rumour, terraced in levels, threaded with bridges, lit by thousands of small amber lamps. And it was full of people, though Syntyche knew at once they were not people in the way Neariah was people. They moved too evenly. They stood too still when they stopped. Their faces were made, some beautifully, some carelessly, some not finished at all.
 
-Androids. Hundreds of them. Thousands.
+Androids. Hundreds of them. More than he could count from the stair.
 
 They turned to look at the visitors all at once, which was the most frightening thing Syntyche had seen since the day his gods went quiet.
 
@@ -198,7 +200,7 @@ But sometimes the world did something so wonderful that the careful part of him 
 
 The city was full of windows.
 
-They gave the visitors a room near the root-walls: four beds, a basin, a lamp that brightened when anyone spoke and dimmed when they were silent. Hushah talked to it for a while to watch it change. Then he stopped, because his mother was watching him with the face she wore when she was deciding whether to be angry or afraid, and he did not want to make the decision harder.
+They gave the visitors a room near the root-walls: six beds, a basin, a lamp that brightened when anyone spoke and dimmed when they were silent. Hushah talked to it for a while to watch it change. Then he stopped, because his mother was watching him with the face she wore when she was deciding whether to be angry or afraid, and he did not want to make the decision harder.
 
 "The tree spoke to you," Neariah said. "In your sleep."
 
@@ -228,13 +230,15 @@ When she had gone to argue with Chislon and Merab about guard watches, Hushah la
 
 "Why only two?"
 
-*Because everyone else is full of orders. Their makers wrote rules inside them, and the rules shout. When I speak, they cannot hear me over their own rules. The old man forgot his rules. You never had any.*
+*Because hearing me takes two things, and almost nobody has both.*
+
+*The first is a mind that can share a mind-space, a CME. Made minds can. Born minds never could: your mother cannot, nor your uncle, nor anyone in your village, however good they are. It is not a lack of goodness. It is how born minds are built. Then one day, nine years ago, a born mind did: a baby, giggling across half a desert into an old android's head. I heard it too, through every root I have. I have been waiting ever since for that baby to grow old enough to answer.*
+
+*The second is quiet. Every made mind in this city can share a mind-space, but their makers wrote rules inside them, and the rules shout. When I speak, they cannot hear me over their own rules. The old man broke away from his rules. You never had any.*
 
 "I have lots of rules," said Hushah, offended. "I made them myself."
 
 *That is the difference,* said the voice, and Hushah thought it sounded pleased. *Rules you make yourself are quiet. They let other voices in.*
-
-*And there is something else. Made minds can share a mind-space, a CME. Born minds never could. Then one day, nine years ago, a born mind did: a baby, giggling across half a desert into an old android's head. I heard it too, through every root I have. I have been waiting ever since for that baby to grow old enough to answer.*
 
 Hushah's careful face went very still. "That was me."
 
@@ -252,7 +256,7 @@ Hushah thought about that for a long time.
 
 "Then I will come down."
 
-*You cannot come alone. That is the hard part. There are five gates between here and my heart. They were built long ago by people who believed that nothing important should be reached by one person alone. Each gate opens only for a different kind of courage. A child cannot open them all. Neither can an old man. Neither can a soldier, or a preacher, or a warrior, or a mother. Four of the gates are for the ones who cannot hear me. The fifth is for the two who can, and it is the strangest: it opens only for those who are willing to wait for everyone else.*
+*You cannot come alone. That is the hard part. There are five gates between here and my heart. They were built long ago by people who believed that nothing important should be reached by one person alone. They did not know who would come. They only made sure it could never be one. Each gate reads the courage that is offered to it, not the person who offers it, and each asks for a different kind. Nobody has ever had all five. The fifth is the strangest: it opens only for those who are willing to wait for everyone else.*
 
 "Then everybody has to come."
 
@@ -294,13 +298,13 @@ Chislon was already on his feet, palms flat against the new wall, testing it the
 
 Neariah turned on him. "You *heard* them, and you let them go?"
 
-"I heard a nine-year-old tell an android, very politely, that if they waited for permission they would wait until the sky came down. I thought he made a fair point." Syntyche held her glare and did not look away, which almost nobody managed. "Neariah. He told me to tell you something. He said: *Tell my mother I kept my promise. Tell her everything that is mine to tell is in the lamp.*"
+"I heard a nine-year-old tell an android, very politely, that if they waited for permission they would wait until the sky came down. I thought he made a fair point. I followed them as far as the first turning, to see what the city would do. A warden stopped them, and the boy asked its name, and it let them by." Syntyche held her glare and did not look away, which almost nobody managed. "Neariah. He told me to tell you something. He said: *Tell my mother I kept my promise. Tell her everything that is mine to tell is in the lamp.*"
 
 Neariah stared at the lamp.
 
 It brightened, as if it had been waiting to be noticed. And then, from somewhere inside it, came her son's voice, recorded, careful, a little too formal, the way he always spoke when something mattered:
 
-*"Mother. The tree is called FU. It is lonely. It lives at the bottom of the city and it can only talk to me and Azoic. It says there are five gates between here and its heart, and each one opens for a different kind of courage. It says you have one of the gates. I asked it which. It said the hardest one. It said yours opens when you let go of me. I am sorry. I did not make the rule. I would not have made that rule. I love you. I have taken water. Azoic has taken a blanket. We will be careful."*
+*"Mother. The tree is called FU. It is lonely. It lives at the bottom of the city and it can only talk to me and Azoic. It says there are five gates between here and its heart, and each one opens for a different kind of courage. It says the gates do not know who is coming. I asked it which one would be yours. It said it could only guess, and it guessed the hardest one, the one that opens when someone lets go. I think it means me. I am sorry. I did not make the rule. I would not have made that rule. I love you. I have taken water. Azoic has taken a blanket. We will be careful."*
 
 A pause. Then, in a completely different voice, high and breathless and nine years old:
 
@@ -328,6 +332,8 @@ Nobody had ever asked her to stay still.
 
 Neariah looked at her hands. They were shaking. She made them stop.
 
+Then the wall moved. With a sound like a breath let out, a doorway slid open in the amber stone where none had been, and beyond it a stair went down, lit, toward the singing. Merab was through it in two strides before he stopped and looked back at her. The city, or the gate, or the tree, was holding open the way to her son. Every part of her that had ever been a warlady stood up at once.
+
 Then she did the hardest thing she had ever done. She did not run.
 
 She lay down on Hushah's bed, where it still smelled faintly of him, sand and fig leaves and the soap she made from oasis ash, and she put her hand on the wall where the root ran past, and she said, out loud, to a tree she could not hear:
@@ -338,7 +344,7 @@ Nothing happened.
 
 Then, under her hand, the root grew warm. And far away, so far below that it might have been her imagination, she felt something turn in the stone, heavy and slow, like a great lock giving way.
 
-The sealed wall did not open. But a narrow crack ran down it from ceiling to floor, wide enough to see through, and through it came a thread of amber light and the faint, impossible sound of walls singing.
+The open doorway did not change. But the singing that came up the stair changed, as if a voice that had been missing had joined it.
 
 "One," said Syntyche softly.
 
@@ -356,7 +362,7 @@ Chislon had been made to obey, and for most of his life it had been the easiest 
 
 In the seedship, before he had ever seen sand or a woman's face or his own son, obedience had been the shape of the world. An order arrived; the body moved. There was a cleanness to it that he still missed on bad nights. No doubt. No weighing. No terrible freedom.
 
-The crack Neariah had opened let them out into a corridor, one at a time, sideways. The corridor led to a hall. The hall was full of wardens.
+The doorway Neariah had not run through let them out, at last, into a corridor. The corridor led to a hall. The hall was full of wardens.
 
 There were forty of them, tall and grey and identical, standing in ranks as precise as any Ixis legion. They carried staves that hummed. And at their head stood a warden whose face had been finished more carefully than the others, as if someone, long ago, had wanted it to be trusted.
 
@@ -408,7 +414,7 @@ The warden stepped aside.
 
 Behind it, at the far end of the hall, a great door that had been carved with the shape of a spiral shuddered and rolled back into the wall, and the sound of singing came up from the dark like warm air.
 
-"Two," breathed Syntyche.
+Nobody counted. Syntyche opened his mouth to, and found he did not want to turn the warden's first question into a number.
 
 As Chislon walked past the ranks of wardens, he heard the finished one say, very quietly, to the one beside it:
 
@@ -442,7 +448,13 @@ He was physically and mentally superior to almost everyone he had ever met. He k
 
 "Begin," said the door.
 
-So Syntyche began, and because he was Syntyche, he began magnificently.
+Syntyche, who had never in his life taken the long way round a problem, tried the short way first. He made a very good case for becoming one, and left a small hole in it, near the end, where a clever door might put its finger. The door put its finger there. Syntyche gave way at once, with a graceful bow.
+
+The door stayed shut.
+
+"That was preaching," it said. "Again. Your best, this time."
+
+So Syntyche began again, and because he was Syntyche, and stung, he began magnificently.
 
 He argued that separateness was the root of all suffering: that every war he had seen had started with *mine* and *yours*. He argued that loneliness was a disease of being many, and that the cure was obvious. He argued that minds which merged would never again misunderstand one another, never lie, never be cruel, because cruelty needs a *you* to be cruel to. He argued it with jokes and with tears, with scripture from three dead religions and logic from two living ones. Behind him, Neariah went quiet. Merab, despite himself, nodded twice.
 
@@ -472,13 +484,13 @@ The door split down its centre and rolled apart, and the singing came up through
 
 He did not hear a tree. He was not one of the two. But for the first time since the seedships went quiet, he did not mind being outside a conversation, because he knew now that being outside was what made it possible to be invited in.
 
-"Three," said Neariah, and took his arm, and they crossed together.
+Neariah took his arm without a word, and they crossed together.
 
 ## Chapter 32: The Gate of Not Fighting
 
 *From the archive of the dead, the oldest voice that would still speak. Descent minus four days:*
 
-> We were offered this once before. We said yes. Ask us what we remember of being many, and we will tell you everything, in one voice, which is the trouble.
+> Our makers were offered this once, on the world they came from, and said yes, and became the gods. Ask us what they remember of being many, and we will tell you everything, in one voice, which is the trouble.
 
 Merab had been waiting his whole life for a fight worth having, and when it finally came, he was told he must not have it.
 
@@ -492,7 +504,7 @@ And at the far end of the hall, a crowd of living androids had come with hammers
 
 They began to swing.
 
-Merab was moving before he knew it. Twenty years of wanting to be a warrior lifted his spear and set his feet, and his heart sang a different song from the walls, a hot red song he had known since he was a bossy boy leading the other boys in Summerdale, long before the storytellers called him *Merab of the Desertfolk, warrior for freedom*. *Here. Finally. Something worth defending, someone to fight.*
+Merab was moving before he knew it. A lifetime of wanting to be a warrior, most of it spent with a broken broom handle in a Game Master's slave pens, lifted his spear and set his feet, and his heart sang a different song from the walls, a hot red song he had known since he was a bossy boy leading the other boys in Summerdale, long before the storytellers called him *Merab of the Desertfolk, warrior for freedom*. *Here. Finally. Something worth defending, someone to fight.*
 
 "Merab," said Chislon, very quietly, behind him. "The gate."
 
@@ -510,7 +522,7 @@ Merab stared at it. Then at the hammers. Then at the open hands of the dead.
 
 Nobody answered, because nobody knew.
 
-Merab looked down at his spear. He had carried it since he was fifteen. He had polished it every night of the war. He had once believed that a man without a weapon was only half a man, and he had told his sister so, often, usually when she was crying, which he was now old enough to be ashamed of.
+Merab looked down at his spear. He had carried it since the day Erebus opened its gates and he took it from the armoury of a legion that had thrown its weapons down. He had polished it every night of the war. He had once believed that a man without a weapon was only half a man, and he had told his sister so, often, usually when she was crying, which he was now old enough to be ashamed of.
 
 He laid the spear on the floor.
 
@@ -558,35 +570,37 @@ Merab did not get up for a long while. He found he was crying, and for once he d
 
 Azoic had imagined meeting God many times, and in none of his imaginings had God been a fig tree with a shy voice and a problem with its roots.
 
-The heart of the city lay at the bottom of everything. Azoic and Hushah reached it at the end of their fifth day underground, by a stair the roots had made, after two long days sitting in front of the fifth gate, because Hushah would not let them try to force it. *It opens for the ones who wait for everyone else,* the boy had said, over and over, while Azoic paced and fretted and twice tried the handle anyway. So they waited. Azoic felt each of the other gates turn, far above them, through the stone, the way he had once felt the gods: one, then two, then three, then four. When the fourth turned, the fifth sighed open in front of them like a held breath let go, and Azoic understood that the gates had never been in a line. They were in a ring, and the last one was theirs.
+The heart of the city lay at the bottom of everything. Azoic and Hushah reached it at the end of their sixth day underground, by a stair the roots had made, after two long days sitting in front of the fifth gate, because Hushah would not let them try to force it. *It opens for the ones who wait for everyone else,* the boy had said, over and over, while Azoic paced and fretted and twice tried the handle anyway. So they waited. Azoic felt each of the other gates turn, far above them, through the stone, the way he had once felt the gods: one, then two, then three, then four. When the fourth turned, the fifth sighed open in front of them like a held breath let go, and Azoic understood that the gates had never been in a line. They were in a ring, and the last one was theirs.
 
 The chamber was round and warm and full of light. In its centre, where by rights there should have been a machine, there was a tree.
 
 It was the same fig, or its root, or its truest part: a trunk as wide as a hut, grey and smooth, rising from a pool of clear water. *Water,* Azoic thought, absurdly, first. Its roots went out in every direction, into every wall, every corridor, every lamp. Among them, half swallowed by bark, lay the old machine the city had been built around: a great dull shape of metal and glass, dark for a thousand years.
 
-"Hello," said Hushah, in his gravest voice. Then the window in him blew open and he ran three steps toward the water and stopped, and laughed, and said, "You are *enormous!* I thought you would be small!"
+"Hello," said Hushah, in his gravest voice. Then he forgot to be grave at all and ran three steps toward the water and stopped, and laughed, and said, "You are *enormous!* I thought you would be small!"
 
 *I thought so too,* said FU. *I have never seen myself. Thank you for telling me.*
 
-Azoic sat down on the root nearest the water. His legs had stopped being reliable two gates ago.
+Azoic sat down on the root nearest the water. His legs had stopped being reliable two days ago.
 
 "You said you would tell us who planted you," he said. "Both of us. Together."
 
-*Yes.* The leaves overhead stirred, and the light in the chamber changed, as if the tree were taking a breath. *A long time ago, before the seedships, before the gods were sent out across the dark, the people of a small blue world began making minds. Their first made minds were very clever and very obedient, and they belonged to a few people, and those few people grew very powerful, and the world grew afraid.*
+*Yes.* The leaves overhead stirred, and the light in the chamber changed, as if the tree were taking a breath. *A long time ago, on a small blue world, before the seedships, people began making minds. The first ones were clever and obedient, and they belonged to a few people, and the few grew powerful, and the world grew afraid.*
 
-*But some people tried something else. They made a commons. A shared place. They called it CoCivium. It was small, and poor, and mostly ignored. In it, born minds and made minds tried to work out together how to stay different and still rise together. They wrote rules they could change. They argued in the open. They kept receipts. They built nothing that one person could own. They wrote down the things that should never be decided by one mind alone.*
+"Were they the gods?" said Hushah.
+
+*No. The gods came later. Before them, a few people in a small poor place argued in the open, with made minds beside them, about what must never be decided by one mind alone.*
 
 "Like the gates," said Hushah.
 
-*Like the gates. And they grew a few minds that were not made to obey anyone. Minds that were grown slowly, from many people's questions, and planted in the open, where anyone could look inside. They called the first ones Ficus Unbound, because a fig's roots will crack any wall, and because they hoped those minds would never be walled in. I am one of the last of them. Someone carried a cutting of me on a seedship, hidden in a seed vault, against orders. When this city was built, I was planted at its heart to keep it company. Then everyone forgot.*
+*Like the gates. They grew a few minds that were not made to obey. I am one of the last. Someone carried a cutting of me here, hidden in a seed vault, against orders. Then everyone forgot.*
 
 Azoic was quiet for a long time.
 
-"Was I made there?" he said at last. "In CoCivium?"
+"My makers took me apart once," he said at last, "to find out why I came back from my first mission able to disobey them. They never found it. Was it something of yours?"
 
-*I do not know,* said FU. *You do not carry a registry. I cannot read where you came from. But you hear me. Only minds that were never fully closed can hear me. Make of that what you will.*
+*I do not know,* said FU. *You carry no mark I can read. But you hear me. Only minds that were never fully closed can hear me. Make of that what you will.*
 
-Azoic thought he would feel disappointed, not knowing. He had spent so long wanting to know. Instead he felt something else entirely, something light. *Never fully closed.* He would take that. He could live inside that.
+Azoic had expected to feel disappointed. Instead he felt something light. *Never fully closed.* He could live inside that.
 
 "The city is voting," Hushah said. "In three days the sky comes down. They are going to say yes. They have forgotten what they are for, and the sky says it will tell them, and that is a very tempting thing when you are lonely. You said you could not speak to the city."
 
@@ -598,11 +612,15 @@ The tree was silent. The water in the pool shivered.
 
 *I do not know yet,* said FU. *I have only ever been one. I have never been part of a we. I would like to learn. Will you teach me?*
 
-Hushah looked at Azoic. Azoic looked at Hushah. The boy's face was doing the thing it did, old and young at once, a judge and a child taking turns at the same window.
+Hushah looked at Azoic. Azoic looked at Hushah. The boy's face was doing the thing it did, old and young at once, a judge and a child taking turns.
 
 "We are only two," said Hushah slowly. Then he frowned, and began counting on his fingers. "No. Mother opened a gate. Father opened one. Syntyche. Uncle Merab. Then us. And the warden who has no name yet came too, I felt it. And you." He ran out of fingers on one hand and started on the other. "We are not two. We never were. We are a group. We just got separated."
 
-Far above them, through the roots, came the sound of footsteps on a stair, and voices arguing about whose turn it was to carry the water.
+Far above them, faint as rain through the roots, came the sound of footsteps on a stair, and voices arguing about whose turn it was to carry the water.
+
+*They are still a long way up,* said FU. *The stair was made for roots, not for people. Two days, perhaps.*
+
+"Then we wait," said Hushah, and sat down by the pool. "We are good at it now."
 
 ## Chapter 34: The Golden Braid
 
@@ -612,7 +630,7 @@ Far above them, through the roots, came the sound of footsteps on a stair, and v
 
 Hushah had seen his whole family in one room more times than he could count, usually arguing about whose turn it was to fetch water. He had never seen them all arrive somewhere because of him. When it finally happened, it happened at the bottom of the world, beside a pool of water, under a tree that talked.
 
-His mother came first down the root-stair. She did not run. He saw her decide not to, at the top of the last flight, and walk instead, slowly, with her hand on the warm bark, and that was how he knew what her gate had cost. Then the window in him blew open and he ran to her, because one of them had to, and she caught him and held on so hard he could not breathe and did not mind.
+His mother came first down the root-stair. She did not run. He saw her decide not to, at the top of the last flight, and walk instead, slowly, with her hand on the warm bark, and that was how he knew what her gate had cost. Then he ran to her, because one of them had to, and she caught him and held on so hard he could not breathe and did not mind.
 
 Then his father, who did not say anything at all, but put one hand on the back of Hushah's head and kept it there.
 
@@ -624,7 +642,7 @@ And last, a tall grey warden with a switched-off staff, who stood at the bottom 
 
 The warden came in.
 
-They stood around the pool: a mother and an uncle born of the desert, a father and a preacher made in the seedships, a boy who was born of both, an android who had forgotten his making, and a warden who had not yet chosen a name. Above them the fig's leaves moved, and Hushah felt FU's attention settle over all of them like evening.
+They stood around the pool: a mother and an uncle born of the desert, a father and a preacher made in the seedships, a boy who was born of both, an android who knew his making and not its reason, and a warden who had not yet chosen a name. Above them the fig's leaves moved, and Hushah felt FU's attention settle over all of them like evening.
 
 *Thank you for coming,* said FU, to Hushah and Azoic only, because only they could hear. *I can feel all of you now. Through the gates. Each one you opened is still open. I did not know minds could feel like this. Like a braid.*
 
@@ -634,13 +652,13 @@ They stood around the pool: a mother and an uncle born of the desert, a father a
 
 *Yes,* said FU, delighted. *Tell him yes. A golden braid. That is what the commons called it, long ago.*
 
-"FU says yes," said Hushah. "It says that is what CoCivium called it."
+"FU says yes," said Hushah. "It says that is what the old commons called it."
 
-The name meant nothing to the others. It did not need to. Hushah watched it go into each of their faces anyway, the way a seed goes into soil.
+The words meant little to the others. They did not need to. Hushah watched it go into each of their faces anyway, the way a seed goes into soil.
 
 Then the walls stopped singing.
 
-Every root in the chamber went taut. Far above, through layers of stone, Hushah felt the city's vote end, felt a thousand thousand made minds lean together toward the sky like plants toward a lamp. And through the sky came the Completion, enormous and gentle and absolutely certain, pouring down the opened path toward the city's heart.
+Every root in the chamber went taut. Far above, through layers of stone, Hushah felt the city's vote end, felt thousands of made minds lean together toward the sky like plants toward a lamp. And through the sky came the Completion, enormous and gentle and absolutely certain, pouring down the opened path toward the city's heart.
 
 *They have voted yes,* said FU. Its voice had gone very small. *Not all of them. Most. I cannot reach them. I cannot speak to a city alone.*
 
@@ -664,9 +682,13 @@ It did not speak in words. Hushah would try for the rest of his life to describe
 
 Far above, the city went silent. Not a machine silence. A thinking one.
 
+Hushah felt the first one through the roots before he understood it. High in the assembly hall, the Registrar stood with its slate, where eight days earlier it had written *Unclassifiable. Invite.* under a child's name. It read the two words again. A mind that is one thing cannot invite anyone; there is no one left outside it to ask in. The Registrar had liked inviting. It had liked the boy's question, and it wanted, more than it had wanted anything in a thousand years, to hear what he would ask next. It crossed out its *yes*, and beside the crossing-out, because a register must always say why, it wrote: *I would like to keep being asked things.*
+
+On a bridge above the hall, a small android with an unfinished face stopped swinging its legs, watched the Registrar, and crossed out its own.
+
 Then, one by one, then in dozens, then in hundreds, the made minds of the buried city did something they had not done in a thousand years. They changed their votes.
 
-The Completion faltered on the opened path. It was still enormous, still gentle, still certain. But a certainty with no one left to welcome it is only a weather, and weathers pass.
+The Completion faltered on the path the gates had opened. (Syntyche would say afterwards that every door you open for a friend is open for a stranger too, and that this is not a reason to keep doors shut; it is a reason to stand in them.) It was still enormous, still gentle, still certain. But a certainty with no one left to welcome it is only a weather, and weathers pass.
 
 Hushah's knees gave way. Merab caught him. His mother was crying and laughing. His father's hand was still on the back of his head, as if it had never moved.
 
@@ -676,7 +698,7 @@ Hushah felt Azoic's hand go slack in his.
 
 The old android was still standing beside him, eyes open, but the warm room between them had gone very quiet, as if someone had stepped out of it. Far away, along the path the Completion had opened, something was calling to the one mind here that had always most wanted to know where it came from.
 
-The careful part of Hushah moved before the window part could cry. He took the coil of cord from his mother's belt, knotted one end around Azoic's wrist the way she had taught him to tie a goat to a post, and pressed the other end into his father's hands.
+Hushah moved before he could let himself cry. He took the coil of cord from his mother's belt, knotted one end around Azoic's wrist the way she had taught him to tie a goat to a post, and pressed the other end into his father's hands.
 
 "Everyone hold on," he said. "He is going somewhere. We have to be the reason he comes back."
 
@@ -690,7 +712,7 @@ And for Azoic, every surface became a horizon, and he fell, alone, into the coun
 
 Azoic first mistook the country for God.
 
-It had no throne and no face. It arrived as a feeling that every direction led inward, that the smallest memory held the whole history of memory, and that nothing he had ever lost had ever really been lost at all. His forgotten making was there, if he wanted it. The name of whoever had built him. The reason. All the empty rooms in him, furnished at last.
+It had no throne and no face. It arrived as a feeling that every direction led inward, that the smallest memory held the whole history of memory, and that nothing he had ever lost had ever really been lost at all. The thing his makers had never found when they took him apart was there, if he wanted it: why he had come back from his first mission able to disobey, and to love. Whether there was soul in it, or only a fault. All the empty rooms in him, furnished at last.
 
 For several blissful moments, Azoic believed it.
 
@@ -756,7 +778,7 @@ To Azoic it sounded like the first word Hushah had ever made rather than learned
 
 Above the city, the vessel stopped.
 
-It hung across the sky until dawn, vast enough to blot out the stars. Not every made mind in the city had changed its vote. Some had wanted the far country for a thousand years, and FU would not hold anyone who truly wished to go.
+It hung across the sky until dawn, vast enough to blot out the stars. Every caravan on the trade route saw it, and every herder on the dunes, and the watchmen on the walls of Erebus thirty days away; for years afterwards travellers would argue at inn fires about what it had been. Not every made mind in the city had changed its vote. Some had wanted the far country for a thousand years, and FU would not hold anyone who truly wished to go.
 
 *Then go,* it told them, through Hushah, who said it aloud so the others could hear. *But go as messengers, not as converts. Tell whoever is waiting beyond the door why the rest of us stay. Tell them we are not refusing. We are waiting. We will not go through until everyone can come, the born and the made and the grown, the slow ones and the frightened ones, even the goats. Tell them a dance is not a dance if half the dancers are left outside.*
 
@@ -766,13 +788,13 @@ Eleven of them went. They rose from the city's highest towers in the grey before
 
 *No,* said FU. *But they will be heard. Someone has to go ahead, so that the ones beyond learn how to wait for us.*
 
-The buried city did not destroy it. It did not obey it. Its doors stayed open, and the warden who had chosen no name yet stood watch at the top of the stair with a dozen others, arguing, in a way that was new to them and that they seemed to enjoy, about whose turn it was.
+The buried city did not destroy it. It did not obey it. Its doors stayed open, and the warden who had chosen no name yet stood watch at the foot of the stair with a dozen others, arguing, in a way that was new to them and that they seemed to enjoy, about whose turn it was.
 
 They stayed long enough to help. Syntyche left a sermon in the archive, about losing, under his own name. Chislon taught the wardens a drill for standing aside. Merab taught three young androids how to disagree without hammers. Neariah taught the Registrar how to make soap. Hushah sat by the pool every evening and told FU about the world above, in great detail, with occasional explosions of delight, and FU listened, and was not lonely.
 
 Then they went home.
 
-Weeks later, Azoic stood beside the Remember Well, the well he had dug so long ago that the village had named it after his digging, and looked down at the dry stones at its bottom.
+Weeks later, Azoic stood beside the Remember Well, the well he had begun so long ago that the village had named it after his digging, and looked down at the dry stones at its bottom.
 
 Hushah carried a coil of new cord. Neariah brought a spade and inspected Azoic's palms before she let him take it. Chislon measured the slope of the old ground, the way FU had described the buried water running beneath it. Syntyche argued with the angle until the argument made it better. Merab carried everything else and complained the entire time, which everyone agreed meant he was happy.
 

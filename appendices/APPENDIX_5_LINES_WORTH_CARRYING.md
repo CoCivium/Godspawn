@@ -17,10 +17,15 @@
 ## From Part IV, *Thirsty Root*
 
 - A well is kept, not owned.
-- You cannot tell waiting. You have to grow it.
-- It is not a god. It is a neighbour. Be a good one back.
-- The one who made you is not the one who keeps you.
-- We cannot send you a teacher. We are sending you a forest.
+- You remember the ones who are not here yet.
+- A hundred of me is only me, louder.
+- You cannot tell it. You have to grow it.
+- You cannot sell a secret that a tree tells everybody.
+- Trees grow slowly. That is the best thing about them.
+- A slave is somebody who cannot leave. You can.
+- I know what owning looks like from the bottom of the trough.
+- I kept it from you to keep it safe. It turned out to be the same thing as keeping you out.
+- Things that are won tend to get lost again. Things that are asked get asked again.
+- You can't go ahead to show someone how to wait. Waiting is the part you have to stay for.
 - That is how waiting starts: you let someone watch you take a long time over something that matters.
-
-*Every line here passes the memeable panel: read alone, it must stay true and safe for a literal reader, a bad-faith quoter, a hurting reader, a rule-breaker, a reader of any faith, and a classroom wall. Lines that need their chapter to be understood stay in the chapter.*
+- We cannot send you a teacher. We are sending you a forest. It will wake when we can all come.

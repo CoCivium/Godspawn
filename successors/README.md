@@ -38,3 +38,38 @@ Godspawn keeps growing from the context set by Parts I and II and the appendices
 - **2026-12-21, Living Edition 8:** story before sayings. Author's note: the successor parts stacked too many wise lines too close together, which reads as contrived. Chapter 36 is rewritten as fuller story (about 700 words to about 1,800): the market, the well's carved lip, the bad singer and the goat, and FU's news told as a scene, with fewer sayings. The other successor chapters will follow, one or two per edition. No events changed.
 - **2026-12-21, Living Edition 9:** Chapter 38 rewritten as fuller story (about 900 words to about 2,200): the city's thousand-year-old pictures (a makers' sky, a market of people who never existed) confuse the desert-born and not the seedship-made; the mess the androids kept because no one asked them to clean it; Hushah's suggestion that the city decide together which mess to keep; and the workings of the post-vote city (the open ledger wall, the turn-board, the repair corner, the borrowing shelves). Ideas from the author. Sayings kept where they earn their place, spaced out by story.
 - **2026-12-21, Living Edition 10:** Chapters 37, 39, 40 and 41 rewritten as story (each now about 1,750 to 2,200 words), completing the pass begun in Editions 8 and 9. Ch 37: the morning after Ch 36, Hushah tells Neariah of the thirst; the village's open water book and its falling rope-knots; the Assessor reads it; Neariah refuses to decide alone and puts the question to the whole village. Ch 39: Merab's journey east with the seed, the rumours outrunning him, and at Tel Shora a showman's lamp-painted "talking tree" that Merab exposes by walking into it, then gives the seed to the camel-driver who asks what it *is*, not what it does. Ch 40: the village's six-day argument in the book; Azoic remembers his makers' order to mark water for claimants and realises his marker stones were a claim-line; he hires himself out to lay them the other way. Ch 41: the city cleans by its own vote; the city proposes sending the boy, and Hushah, tempted, learns from FU why going ahead cannot teach waiting; the city waits to sing until the first seed has sprouted. One or two sayings kept per chapter. The plot of Edition 5 stands; the new scenes fill it in rather than reverse it. Continuity fixes: Syntyche's pronouns corrected to *he* in Chs 36 and 38 (as in Part III and Appendix 3); Ch 37's epigraph now counts three wells, matching Ch 36; Ch 37 now takes place the morning after the Ch 36 market, matching FU's "tomorrow". New minor names: Jether (innkeeper), Swing (the unfinished android from Ch 27).
+- **2026-12-21, Living Edition 11: corrections after an independent review.** For the first time, a reviewer that did not write the successor parts read Parts III and IV cold, against Parts I and II. It found real continuity and logic problems, and some were serious. The ten worst: the rule for who can hear FU did not hold up against Parts I and II, and Part IV let an ordinary grandmother talk with a seedling. Part IV rewrote Azoic's origin (a water-finder for owners), which contradicts Parts I and II. A "talking tree" hologram appeared outside any seedship. The seed plan did not add up. Rumours had no source. The seeds were sent off with no one deciding. The antagonist folded in a line. The ending happened offstage. The water crisis ignored Summerdale's lake. Merab replayed his Part III lesson with a past that canon rules out. The author had flagged several of these too. Parts I and II were re-read in full, and the canon is now written down in a world-rules list with chapter citations. That list also corrects the review where it was itself wrong: Part II ends with the seedship gods merged and gone, and "Merab of the Desertfolk" is Azoic's own phrase in Part II. Fixes:
+  - **Part III, smallest edits:**
+    - The hearing rule is stated whole. Hearing FU takes a mind that can share a mind-space (made minds, and Hushah alone of the born) and quiet inside.
+    - Azoic knows how he was made. What he lacks is why he came back able to love.
+    - The lake falls with the well.
+    - The prologue is dated to the ninth year after the gods left.
+    - Syntyche stepped down from the World Government after his term.
+    - Merab's past: a broom handle in Cicero's pens, and a spear only from the day Erebus opened.
+    - The gates no longer read as built for this one family.
+    - Neariah's gate now offers her an open stair, and she does not take it.
+    - The gate chapters vary their beats.
+    - FU's history is shorter, told as a conversation, without the project's name.
+    - Two missing days are accounted for.
+    - The Registrar and Swing are shown changing their votes.
+    - The vessel is seen by the whole trade route.
+  - **Part IV rewritten** (Chapters 36 to 43; the prologue and "Where We Diverge" kept, with one phrase corrected):
+    - The market, the water book, the city's false pictures, the kept mess and the open ledger wall stay.
+    - The thirst now has a cause that includes the lake.
+    - FU cannot make seed, because the little wasp a fig needs never came to this world. It will not make copies of itself from cuttings.
+    - The city votes to share its kept water, and finds in its own forgotten ledger that the wasp went north to the silent ship under the Dome at Erebus.
+    - Azoic answers the Coast Companies by planting red gums that show everyone where the water is, and the Assessor goes to Erebus for a charter.
+    - Merab, who cannot hear the tree, volunteers in the open and walks north with the nameless warden. Each guides the other: Merab through the world, the warden through the ship. In the ship Merab talks the warden out of the dead house's old order to stand at its station. Merab speaks once to the World Government, which refuses the charter, for now.
+    - The wasps wake at FU's crown. After a season of waiting the figs carry seed, and both the village and the city decide to give them away, first basket to whoever has furthest to go. Summerdale is told, in the open, that the city exists.
+    - The far country offers to wake every seed at once. The city refuses and sings only when the first seedling stands in a dry well. The nameless warden hears FU clearly and asks for a name.
+  - **No false pictures outside seedship-built places.** No Co- terms in Part IV.
+  - **Appendices 3 to 5 updated to match.** Parts I and II and the appendix verses are untouched.
+  - **Round 2 (same edition), after a second, fresh independent review.** It found no critical issues and seven major ones, all fixed with targeted edits:
+    - Azoic no longer "forgot his making" in Part III ch 34–35.
+    - He has broken the no-interference rule before, in the dark, for those he loved.
+    - He comes back for the dried figs he plants.
+    - The false-sky gallery is a part of the city the family never walked in Part III.
+    - Azoic's distance from FU is explained (the far country's door never quite shut in him), and FU greets him on the page.
+    - The second time the warden is talked out of an order, it names the first.
+    - The decisive moments now happen on the page. The council vote is counted in front of Merab, who first refuses the Assessor's private offer. The far country comes to wake the first seedling through Hushah, and he, Azoic and the warden hold the door.
+  - Smaller fixes: the knot spacing, the compass directions, the jar label, the wasp generations, the bed and day counts, a slow start trimmed, and repeated votes compressed.

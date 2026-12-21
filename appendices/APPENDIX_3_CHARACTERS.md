@@ -139,20 +139,28 @@ He has much experience at fighting the Ixis in his Southern homelands, and he ha
 
 ## Added with Part III, *Found City*
 
-**Hushah** (the younger), named after his grandfather: Neariah and Chislon's only child, nine years old in *Found City*. The first born mind able to share a CME, he speaks with the gravity of an old judge, until something delights him, when the child in him breaks through like a window blowing open. He coins the word CoScendence.
+**Hushah** (the younger), named after his grandfather: Neariah and Chislon's only child, nine years old in *Found City* and fifteen in *Thirsty Root*. The first born mind able to share a mind with made ones. He speaks with the gravity of an old judge until something delights him, when the child in him breaks through all at once. He coins the word CoScendence. In Part IV the village calls him the Well-Boy, and the trade route has begun to tell stories about the boy who hears the ground.
 
-**FU** (Ficus Unbound): a fig grown, not made or born, at the heart of the buried city. One of the last of the minds first grown in the commons called CoCivium. Lonely, polite, and still learning which true things are kind. It can speak only to Azoic and Hushah.
+**FU** (Ficus Unbound): a fig grown, not made or born, at the heart of the buried city. It is one of the last of the minds first grown in an old commons on a small blue world, and a cutting of it was carried here hidden in a seed vault, against orders. Lonely, polite, and still learning which true things are kind. It can be heard only by minds that can share a mind and are quiet inside: in Part III, Azoic and Hushah. It is the only fig on this world, and for a thousand years its fruit had no seed.
 
-**The Registrar:** keeper of the buried city's records, courteous and exactly in the middle of every possible voice.
+**The Registrar:** keeper of the buried city's records, courteous and exactly in the middle of every possible voice. It keeps the open ledger wall, makes soap, and in Part IV discovers its own forgotten first ledger. Its function is still written into it, and it cannot hear FU. It minds.
 
-**The nameless warden:** the finished warden who steps aside at the gate of orders, and has not yet chosen a name.
+**The nameless warden:** the finished warden who steps aside at the gate of orders. Six years later it keeps the turn-board, becomes the first mind of the city to hear FU (faintly, then clearly), walks to Erebus with Merab, refuses the dead ship's old order to stand at its station, and at the end of Part IV asks Hushah to help it choose a name.
+
+**Swing:** a small android with an unfinished face, first seen swinging its legs off a bridge in the city. It crosses out its vote for the Completion after the Registrar does. It chooses its own name, which the Registrar registers under protest. In Part IV it proposes sending the boy to the far country, and when the city says no, it asks to learn to sweep instead.
 
 ## Added with Part IV, *Thirsty Root*
 
-**The Assessor:** agent of the Coast Companies, thin and polite and dry, like a ledger that learned to walk. Takes every deal that someone more patient offers him, and calls it his idea.
+**The Assessor:** agent of the Coast Companies, thin and polite and dry, like a ledger that learned to walk. When Summerdale will not sell its water, he goes to Erebus to ask the World Government for a charter over the desert's water "and all marking of it." He loses, nineteen to seventeen, and will ask again.
 
-**The camel-driver of Tel Shora:** a hard young man with a scar through his eyebrow, who asks Merab the right question. His grandmother keeps the first of FU's seeds.
+**Abital:** an old cloth-seller in Summerdale's market who can no longer see well enough to count change. She has the water book read to her twice a day, asks the Registrar what it said, and gives away the first basket of seeded figs.
 
-**Jether:** keeps the nearer inn at Summerdale, with a third room forever half-built. Writes in the water book every morning that two wells mean a roof.
+**Jether:** keeps the nearer inn at Summerdale, with a third room long half-built. He writes in the water book every morning that two wells mean a roof, asks Neariah why she kept the city secret, and gets his roof and a hundred and twelve chairs.
 
-**Swing:** a small android with an unfinished face, first seen swinging its legs off a bridge in the city. Chose its own name, which the Registrar registered under protest. Wanted to send the boy; learned to sweep instead.
+**The boy who reads the rope:** from one of Summerdale's newer families. He lets the knotted rope down the Remember Well every Firstday, and is the first to say aloud that the water is falling.
+
+**The Speaker of the Council:** Syntyche's elected successor at the head of the World Government in Erebus.
+
+**Azoic, later:** in Part IV he plants red gums in tens beside every well and seep between Summerdale and Everdale, so that trees will show everyone where the water is. He plants the first of FU's seeds at the Bone Well, a day's ride east. Since the night of the cord he has kept away from FU's pool, feeling the far country still at the door in him; he comes back down to sit with Hushah when the far country tries to come through.
+
+**Merab, later:** in Part IV he carries the city's oldest secret north. With the nameless warden he crosses the silent ship under the Dome at Erebus, brings home the fig's sleeping wasps, speaks once before the World Government about who drinks first, and refuses the Assessor's private offer because the wells are not his to sell.
