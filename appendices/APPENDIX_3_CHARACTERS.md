@@ -152,3 +152,7 @@ He has much experience at fighting the Ixis in his Southern homelands, and he ha
 **The Assessor:** agent of the Coast Companies, thin and polite and dry, like a ledger that learned to walk. Takes every deal that someone more patient offers him, and calls it his idea.
 
 **The camel-driver of Tel Shora:** a hard young man with a scar through his eyebrow, who asks Merab the right question. His grandmother keeps the first of FU's seeds.
+
+**Jether:** keeps the nearer inn at Summerdale, with a third room forever half-built. Writes in the water book every morning that two wells mean a roof.
+
+**Swing:** a small android with an unfinished face, first seen swinging its legs off a bridge in the city. Chose its own name, which the Registrar registered under protest. Wanted to send the boy; learned to sweep instead.

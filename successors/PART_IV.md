@@ -118,7 +118,7 @@ From the nearer inn, the bad singer reached what was certainly the last verse an
 
 "What do we do?"
 
-*Tonight, nothing. Tonight you go home and eat your supper and do not tell your mother anything with that face, because she will know at once and she will want to fight someone, and there is no one to fight yet. Tomorrow you bring me your family. All of them. Your mother and your father and your uncle, and Syntyche if she will come, and the old man.*
+*Tonight, nothing. Tonight you go home and eat your supper and do not tell your mother anything with that face, because she will know at once and she will want to fight someone, and there is no one to fight yet. Tomorrow you bring me your family. All of them. Your mother and your father and your uncle, and Syntyche if he will come, and the old man.*
 
 "Azoic doesn't come down any more. He says the stair is bad for his knees."
 
@@ -136,15 +136,73 @@ His mother was at the door. She looked at him once.
 
 *From the Summerdale water book, in Neariah's hand:*
 
-> Third well dug without asking. Fourth asked after. Fifth will ask before, or it will not be dug.
+> Second well dug without asking. Third asked after. Fourth will ask before, or it will not be dug.
 
-The caravan masters came on a Fourthday, which was clever of them, because on Fourthdays the market was full and Neariah could not shout without everyone hearing.
+Neariah knew something was wrong before breakfast, because her son ate three flatbreads and a bowl of dates and did not say one exact thing about any of them.
 
-There were six of them, in good coats, with a man in front whom none of them seemed to like. He was thin and polite and dry, like a ledger that had learned to walk, and he introduced himself as the Assessor for the Coast Companies.
+On an ordinary morning Hushah judged his food the way a magistrate judges a witness. The bread was scorched on one side, and he would tell you which. The dates came from the wrong trader, and he would tell you why. This morning he chewed, and swallowed, and looked at the crack that ran down the plaster of the far wall, and Neariah watched him look at it and knew that he was listening to the ground.
 
-"We propose to dig two new wells," he said, "and to pay the village a fair fee for each. Very fair. Generous, even. The Companies will maintain them. Summerdale need do nothing but prosper."
+She had hardly slept. *No one,* he had said at the door. *Yet.* She had lain awake beside Chislon turning that last word over and over, like a stone in a dry streambed, wondering what lived under it.
 
-Neariah looked at him for a long moment. Six years ago she would have had a blade in her hand before he finished the word *prosper*. She noticed that she still wanted to, and she noticed that wanting was not the same as doing, and that noticing was the whole of the gate she had opened under the earth. It did not get easier. It got familiar.
+"Well?" she said, when the dates were gone.
+
+"FU asked me not to tell you with this face," said Hushah. "It said you would want to fight someone."
+
+"I already want to fight someone. Which face would FU prefer?"
+
+He took the question seriously, as he took all questions. Then he laid both hands flat on the table, the way her father used to before telling the village something it would not want to hear, and Neariah felt the small old ache she always felt when he did that. And he told her.
+
+He told it in order, without decoration: the thirst; the finger's width a week; the curling leaves; the wardens who had begun to speak softly near the trunk. The second well and the third, dug along the root because that was where the water came easy. The letter from beyond the door, and what it asked for. Only once, at *the leaves first, then the voice*, did his voice go thin, and he waited until it had thickened again before he went on.
+
+When he had finished, Neariah got up and stood in the doorway with her back to him.
+
+The lane was waking. Someone was beating a rug. Over the roofs she could see the sheet-metal roof of the Remember Well catching the first sun, and she thought, as she had not let herself think in years, of a small girl dragging buckets of broken rock away from that same hole, wheezing under the weight, refusing to rest while the whole village watched. Her father had climbed out of the well at noon with a cup of water in his hand. He had called her Possum. He had been gone a long time.
+
+"Mother?"
+
+"I am thinking," said Neariah, "about who digs wells."
+
+---
+
+The salt caravan had not left. Its drivers had decided, sometime in the night, that forty camels deserved a day's rest by the lake, and that men who had walked from the north deserved one at an inn, so half the square was still blanketed with their goods when Neariah came down to the well with Hushah at her side. The market had simply carried on, as if it had forgotten what day it was. Children ran between the salt-blocks. Abital had opened her cloth stall again and was counting change by feel, badly.
+
+The water book hung under the well roof, where it always hung: a fat book of stitched leather leaves, tied to the post by a cord long enough that anyone could pull it into the light. Hushah had asked for it when he was ten, a year after the city. *Down there,* he had said, *they write everything on a wall where anyone can read it, and then nobody can pretend they didn't know.* The village had laughed at him, and then the village had tried it, and now the book had settled more quarrels than any elder Summerdale had ever had. Every household that drew from any of the three wells made its mark in it. Every argument about water was written down, with its answer underneath, and the day the answer would be asked again. Those who could not read had it read to them by whoever stood nearest. That was the rule, and it was the only rule nobody had ever argued about.
+
+And every Firstday, someone let the knotted rope down into the Remember Well and wrote how many knots it took to reach the water.
+
+Neariah turned back the leaves. Thirty-eight knots, a year ago. Thirty-nine. Thirty-nine. Forty. The village had watched the numbers creep and blamed the hot summer, and the summer before that, because that is what people do with numbers they do not like. Forty-one, last Firstday. She put her finger on it and found that her hand was not quite steady.
+
+"It isn't the summer," she said.
+
+"No," said Hushah.
+
+"Can we tell them?"
+
+He thought about it. "Some of it. That the water is falling, and that the new wells drink from the same water as the old one. That's true, and it's ours. The rest belongs to FU. I'll ask."
+
+That was when the coats came into the square.
+
+There were six of them, good wool dyed the deep blue of the coast, far too warm for the desert and worn anyway, which told Neariah most of what she needed to know. Five of the men walked as if they already owned the square. The sixth walked in front, and none of the others seemed to like him.
+
+He was thin and polite and dry, like a ledger that had learned to walk. He stopped at the well, bowed to the exact depth a man bows to a village headwoman he has been told about, and introduced himself as the Assessor for the Coast Companies.
+
+"We propose to dig two new wells," he said, pitching it to carry, so that the market heard, and the market quieted to listen. "And to pay the village a fee for each. A fair fee. Generous, even. The Companies will maintain the wells. Summerdale need do nothing at all but prosper."
+
+The word went round the square like a coin dropped on stone. *Prosper.* Neariah watched faces turn toward it. Jether, who kept the nearer inn and had a third room half-built with no roof on it, stopped wiping his hands. Two of the salt drivers grinned at each other. Even Abital lifted her head.
+
+Neariah looked at the Assessor for a long moment.
+
+Six years ago she would have had a blade in her hand before he finished the word *prosper*. She noticed that she still wanted to. Her right hand had gone by itself to the place at her hip where a knife used to hang. She noticed that wanting was not the same as doing, and that noticing was the whole of the gate she had opened under the earth. It did not get easier. It got familiar.
+
+She took her hand away from her hip and laid it on the water book instead.
+
+"May I?" said the Assessor, nodding at the book.
+
+"Anyone may," said Neariah. "That is what it is for."
+
+He read the way she imagined he did everything, quickly and without moving his lips, one long finger running down the columns, and she saw the exact moment the finger stopped. Forty-one. He did not look up at once. When he did, his face was unchanged, but something behind it had sat down and begun to do sums.
+
+*He knows,* she thought. *He doesn't know why. But he knows the water is falling, and he wants to be holding the bucket when it does.*
 
 "The water is not ours to sell," she said.
 
@@ -152,29 +210,61 @@ Neariah looked at him for a long moment. Six years ago she would have had a blad
 
 She did not say *a fig's*. She did not say *a buried city's*. She had learned, in a part of her life she would rather not remember, what happens to people who tell the truth too early to men in good coats.
 
-"It belongs to the people who will need it after us," she said. "We keep it for them. That is why the well is called the Remember Well. You remember the ones who are not here yet."
+"It belongs to the people who will need it after us," she said. "We keep it for them. That is why it is called the Remember Well. You remember the ones who are not here yet."
 
-The Assessor smiled with half his face. "A charming tradition. But traditions do not dig wells. Money does. If Summerdale will not take the fee, the Companies will dig in the open desert, a mile east, where no one owns anything at all."
+"With respect, Headwoman—"
+
+"I am not the headwoman. Summerdale does not have one."
+
+"Then with respect to whoever you are." The Assessor smiled with half his face. "A charming tradition. But traditions do not dig wells. Money digs wells. And if Summerdale will not take the fee, the Companies will dig in the open desert, a mile east, where no one owns anything at all, and Summerdale will have neither the fee nor the water."
 
 A mile east was where the root ran.
 
-Neariah felt Hushah go still beside her. She did not look at him. She knew that if she looked at him she would see the window about to blow open, or worse, the careful part about to say something exact and true and dangerous.
+Neariah felt Hushah go still beside her. She did not look at him. She knew that if she looked at him she would see the window in him about to blow open, or worse, the careful part about to say something exact and true and dangerous. She put her hand on his shoulder, lightly, the way you lay a hand on a dog that has heard something in the dark.
+
+"Two wells," said Jether from his doorway, to nobody in particular. "That's two more caravans a week. That's a roof."
+
+"It's a roof on sand if the water goes," said Abital sharply.
+
+"Who says the water's going?"
+
+"The book says." It was a boy Neariah barely knew, from one of the newer families, and he went red to the ears when the whole square turned to look at him. "Forty-one. My father let the rope down."
+
+The square began to argue. It was not a pretty argument. Somebody's cousin had been promised work by the Companies on the coast. Somebody else's share had been cut last summer, and they had not forgotten it. The salt drivers, who had no stake in any of it, enjoyed themselves enormously. The Assessor stood in the middle with his hands folded, waiting for the village to tire itself out and arrive at the obvious conclusion, which was him.
+
+Neariah could have stopped it with one shout. She had been Warlady Neariah. She knew how to make a crowd fall silent and face one way. She also knew what it cost, afterwards, to have made it.
+
+She took the stylus that hung beside the book and wrote, in large letters, on a clean leaf:
+
+*The Coast Companies ask to dig two wells, and will pay. Asked: today. Everyone to say. Answered: next Fourthday, here.*
+
+Then she turned the book round so that the Assessor could read it.
 
 "Come back on the next Fourthday," she said. "We will have an answer."
 
-When they had gone she sat down on the edge of the well and put her face in her hands. Her palms still carried a pale line across them, where a cord had burned them six years ago, holding an android back from Heaven.
+"We?" He looked at the page, and at the arguing square, and his eyebrows rose very slightly. "I was told you were the one to speak to."
 
-"I cannot fight them," she said. "If I fight them, they come back with more coats and spears under the coats. If I do not fight them, they drink the fig dry."
+"You were told wrong. I keep the book. The village keeps the well."
+
+He bowed again, to exactly the same depth, and took his coats away through the salt-blocks. The arguing went on without him. It went on, she suspected, for most of the afternoon, and she was surprised to find that she did not mind.
+
+---
+
+When the square had thinned a little she sat down on the lip of the Remember Well, among the carved names and the fish and the bad goat, and put her face in her hands. Her palms still carried a pale line across them, where a cord had burned them six years ago, holding an android back from Heaven.
+
+"I cannot fight them," she said into her hands. "If I fight them, they come back with more coats, and spears under the coats. If I do not fight them, they drink the fig dry."
 
 "Then there must be a third thing," said Hushah.
 
 "There is always a third thing, with you."
 
-"That is because there is always a third thing," he said seriously. Then, unable to help it, delighted: "There is a third thing *in a fig*, Mother. FU told me. Figs do not grow like other trees. Some of them drop roots from their branches, down and down, until the roots become new trunks, and the trunks become a forest, and the whole forest is one tree. FU is not a tree. FU is a *beginning* of a tree."
+"That is because there is always a third thing," he said seriously. Then, unable to help himself, delighted: "There is a third thing *in a fig*, Mother. FU told me. Figs don't grow like other trees. Some of them drop roots down from their branches, down and down, until the roots reach the ground and become new trunks, and the trunks become a forest, and the whole forest is one tree. FU isn't a tree. FU is the *beginning* of a tree."
 
 Neariah lifted her head.
 
-"Bring your father," she said. "And your uncle, and Syntyche, and the old man. FU wants all of us. So do I."
+Across the square Jether was still arguing with the boy who had read the rope, and the boy, red to the ears, was not giving way. Abital was reading the new leaf aloud to two women who could not read, in a voice like a cracked bell. None of them knew there was a fig. All of them, Neariah realised, were keeping the well anyway.
+
+"Bring your father," she said. "And your uncle, and Syntyche, and the old man. FU wants all of us." She stood, and brushed the stone dust from her hands, and looked down into the dark water at forty-one knots. "So do I."
 
 ## Chapter 38: The Registrar (The Registrar)
 
@@ -220,7 +310,7 @@ At the foot of the stair the corridor opened onto the long gallery, and the gall
 
 Merab stopped dead. His hand went to his hip, where his spear would have been.
 
-"It is not there," said Syntyche quickly. She was seedship-made, like Chislon; she had grown up among lamps that lied, and she put her palm flat on the gallery wall to show him. The green sky went on through her fingers as if she were not there. "It's a picture. A very old one. Walk into the lake and you'll bang your nose on stone."
+"It is not there," said Syntyche quickly. He was seedship-made, like Chislon; he had grown up among lamps that lied, and he put his palm flat on the gallery wall to show Merab. The green sky went on through his fingers as if he were not there. "It's a picture. A very old one. Walk into the lake and you'll bang your nose on stone."
 
 "I know it's a picture," said Merab, who had not known.
 
@@ -310,43 +400,139 @@ Merab had never been good at secrets, so it was decided he should carry the bigg
 
 "It makes perfect sense," said Syntyche. "Nobody will believe a man who cannot keep a secret is carrying one."
 
-So Merab rode east with the Coast Companies' own caravan, as a hired guard, with a small clay pot in his saddlebag. In the pot, in damp earth from the root-chamber, was the first seed.
+So Merab rode east with the Coast Companies' own salt caravan, hired at a guard's wage by a caravan master who asked no questions, on a grey horse that hated camels and said so at every opportunity. He carried a guard's staff, not a spear. He had not picked up a spear since the archive of the dead, and when he had reached for one at the caravan master's rack, his hand had simply declined.
 
-He had expected to hate the journey. He had expected to spend it with his hand on his spear and his jaw clenched. Instead he spent it listening, because a guard hears everything, and what he heard frightened him more than any fight.
+In his saddlebag, wrapped in a wet cloth, was a small clay pot, and in the pot, in damp black earth from the root-chamber, was the first seed.
+
+It did not look like much. It looked, Merab thought, like a fig seed, which is to say like nothing: a speck smaller than a grain of sand, that he had to take on trust. His sister had packed it herself, and had stood at his stirrup and made him repeat the instructions three times, as if he were nine years old. A cupful every evening, not a bucketful. Out of the noon sun. Never let it dry.
+
+Hushah had given him the other instructions, the ones from FU, at the edge of the oasis, in the careful voice.
+
+"Don't give it to anyone who asks what it can do," the boy had said. "Give it to someone who asks what it is."
+
+"How will I know the difference?"
+
+Hushah had looked up at him with that terrible patience. "You'll hear it, Uncle. You always hear it. You just usually shout over it."
+
+---
+
+He had expected to hate the journey. He had expected to spend it with his hand clenched on his staff and his jaw clenched round everything he wanted to say. Instead he spent it listening, because a guard hears everything, and what he heard frightened him more than any fight.
 
 The story of the well had got ahead of them.
 
-In every inn along the road, someone had heard of Summerdale. The stories grew in the telling, the way water stories do in the desert. The well never ran dry. The well healed the sick. There was a tree beneath it that granted wishes, that spoke in the voice of a dead mother, that was God, or a god, or the gods' own gardener come back at last.
+At the first inn, a day east of Summerdale, a woman told him the well had cured her cousin's blindness. At the second, a drover swore that a tree beneath the well spoke in the voice of your dead mother, and that if you answered her politely she would tell you where your father had buried the money. At the third there was a man selling little stoppered bottles of *true Summerdale water* at a silver piece each, and doing well at it. Merab, who had drunk from the Remember Well every day for six years and knew that it tasted faintly of iron and goat, bit the inside of his cheek until it bled.
 
-"It is not a god," Merab said, at the fourth inn, when he could not bear it any more. "It is a fig. It is very kind and it is very thirsty and it does not grant wishes. It mostly asks questions."
+He said nothing. He was keeping a secret. It was the hardest work he had ever done, and he had once been a stable-slave in Erebus, mucking out the horses of a man who owned him.
 
-The men around the fire laughed at him. One of them, a hard young camel-driver with a scar through his eyebrow, did not.
+Every night he unwrapped the pot by the light of the caravan fire and gave it its cupful, and the drivers laughed at the big golden-haired guard who watered mud, and he let them. Every night he looked for a green point in the black earth, and saw none, and wrapped it up again.
 
-"How do you know?" he asked.
+On the eleventh day they came to Tel Shora.
 
-"Because I have talked with it," said Merab. "Well. My nephew talks with it. I hold the rope."
+It stood on a mound of its own old bricks, the way desert towns do when they have been rebuilt on themselves for long enough: a town on top of a town on top of a town. In the middle of its square was a well with a stone lip like the Remember Well's and a rope like the Remember Well's, and at the end of the rope, when Merab let it down that evening to water his horse, a bucket that came up a quarter full of brown mud.
+
+"Mostly dry," said a voice behind him. "Since my grandmother was a girl. You want the cistern behind the inn. Two coppers."
+
+It was one of the caravan's camel-drivers, a hard young man with a scar through his left eyebrow that gave him a look of permanent doubt. Merab had noticed him on the road, because he was the only driver who had never laughed at the pot.
+
+"You're from here?"
+
+"Born on top of this mound," said the young man. "So were my grandmother and hers. It's a good place to be from." He jerked his head toward the inn, and his face did something complicated. "You'll want to see the tree."
+
+"What tree?"
+
+"Come and see," said the camel-driver. "Bring three coppers. Two for the water and one for God."
+
+---
+
+The back room of the inn at Tel Shora had been hung with dark blankets so that no daylight came in, and it was full of people kneeling.
+
+At the far end stood a box of dull metal, about the size of a bread oven. Above the box, in the dark, grew a tree.
+
+It was very beautiful. Merab had to admit that. It was taller than the room should have allowed, and its leaves gave off their own soft gold light, and its roots seemed to go down through the floor into some deep place. When it moved, which it did slowly, as if in a wind, it made a sound like water. A woman's voice came out of it, low and kind, in a language that was nearly the one the desert spoke.
+
+"*Drink,*" said the voice, "*and you will never be lonely again.*"
+
+Beside the box stood a plump man in a clean robe, holding a bowl. "The talking tree of Summerdale," he was saying, in the soft, carrying voice of a man who has said a thing many times. "Brought from under the Dome at Erebus, where the old gods slept. Ask it what you will, friends. One copper a question. The tree hears everything."
+
+An old woman knelt nearest the light. She was small and straight-backed, and her hands were knotted like roots, and she was asking the tree, very politely, for rain.
+
+"*Drink,*" said the tree, "*and you will never be lonely again.*"
+
+"Another copper, mother," said the plump man gently, "and ask again."
+
+Merab felt the young man beside him go rigid. He looked down and saw that the camel-driver's hand had gone to the knife at his belt, and that the knuckles had turned white.
+
+"That's my grandmother," the camel-driver said, very quietly. "She has come here every night for a month. She has given him the roof money."
+
+Merab knew that whiteness in the knuckles. He knew exactly what came after it. He had been that hand, at fifteen and at twenty and at thirty, and he had been proud of it, and he had broken things with it that did not mend.
+
+He also knew, with a sudden cold delight that he would remember for the rest of his life, what the tree was.
+
+Not long ago, under the desert, he had stopped dead in front of a green sky with two suns in it, and put his hand to his hip for a spear, and said *I know it's a picture* when he had not known. Syntyche had laid his palm flat on the gallery wall, and the makers' sky had gone on straight through his fingers.
+
+Merab put his own hand, gently, over the camel-driver's hand on the knife.
+
+"Don't," he said. "Watch."
+
+Then he walked down the room between the kneeling people and stepped into the tree.
+
+It was like walking into warm light. The golden leaves went on all round him, through his shoulders, through his hair. He felt nothing at all. He put out a hand and passed it slowly back and forth through the shining trunk, the way a child trails a hand through water, and the leaves moved across his fingers and did not notice him.
+
+The room made a sound like a dropped breath.
+
+"It's a picture," Merab said. He did not say it loudly. He found he did not need to. "It's a very old lamp painting a very good picture. I have seen a whole city of them. Walk into the lake and you bang your nose on stone." He rapped the metal box with his knuckles, and it rang, tinny. "The tree in Summerdale doesn't live in a box. It doesn't take coppers. And it has never once told anybody they will never be lonely again, because it is lonely itself, and it doesn't lie."
+
+The plump man had opened his mouth, and was discovering that there was nothing in it.
+
+The old woman looked up at Merab from her knees, through the shining leaves. She did not seem angry. She seemed, more than anything, tired.
+
+"Then where do I ask for rain?" she said.
+
+Merab did not have an answer. He stood in the middle of the false tree with its light on his face, and for once in his life he did not fill the silence.
+
+Behind him the camel-driver took his hand off his knife, walked down the room, and helped his grandmother to her feet. When they had gone out, the others went too, by ones and twos. The plump man packed his box into a sack, muttering, and nobody stopped him, and Merab let him go. He had not struck anyone. It felt very strange, like the first morning after a fever.
+
+---
+
+The camel-driver found him later by the caravan fire, giving the pot its cupful.
+
+He sat down across the fire without asking, and for a while said nothing at all. Around them the drivers were already telling it: the golden-haired guard who had walked into God. By the third telling Merab had been struck by lightning and lived.
+
+"How did you know?" the young man said at last.
+
+"Because I've talked with the real one," said Merab. "Well. My nephew talks with it. I hold the rope."
 
 "What rope?"
 
 So Merab told him. Not everything. Enough. The buried city that had argued for a thousand years. The voice from the sky that offered to end all arguing forever. The five gates. The cord around an old man's wrist. He found, to his surprise, that he could tell it without shouting, and that the young man listened better because of it.
 
-"In my village," said the camel-driver, when Merab had finished, "the gods told us what to do. Then they went quiet. Now the Companies tell us what to do. They are louder."
+"In my village," said the camel-driver, when Merab had finished, "the gods used to tell us what to do. Then they went quiet. Now the Companies tell us what to do. They are louder." He poked the fire with a stick. "And in between, a fat man comes with a box. People want *something* to tell them."
 
 "I know," said Merab. "My sister was a warlady. I was a slave once. Then I was a warrior for freedom. Now I am a man with a pot."
 
-"What is in the pot?"
+The camel-driver looked at the pot. He looked at it for a long time, the way his grandmother had looked at the shining leaves, and Merab braced himself for the question everybody asked, the one he had heard at every inn on the road: *What does it do?*
 
-Merab looked at him for a long time. Then he did something he had never done in his life. He chose a secret, and he gave it away on purpose, to one person, because that person had asked the right question.
+"What is it?" said the camel-driver.
+
+Merab heard it. Hushah had been right; he always heard it. For once he did not shout over it.
+
+He did something then that he had never done in his life. He chose a secret, and gave it away on purpose, to one person, because that person had asked the right question.
 
 "A beginning," he said. "It needs someone young to talk to it, and someone old to remember what it says. And a well that is kept, not owned. Do you have those in your village?"
 
-The young man thought about it honestly, which is the only way anyone has ever been ready for anything.
+The young man turned the question over the way you turn a coin to see whether it is good.
 
 "I have a grandmother," he said. "And we have a well. It is mostly dry."
 
 "Then you have everything," said Merab. "Water comes. Ours took a very long time and a spade."
 
-He rode on in the morning with an empty saddlebag and the strange light feeling of a man who has won something without striking anyone. At the next inn, when they asked him about the talking tree, he said: "It is not a god. It is a neighbour. Be a good one back."
+He unwrapped the pot and held it out across the fire. In the black earth, so small he would never have seen it by daylight, was a single green point.
+
+It had not been there the night before.
+
+---
+
+He rode on in the morning with an empty saddlebag, a grey horse complaining about camels, and the strange light feeling of a man who has won something without striking anyone. At the next inn, when they asked him about the talking tree, he said: "It is not a god. It is a neighbour. Be a good one back."
 
 It was the first time anybody quoted him.
 
@@ -356,17 +542,25 @@ It was the first time anybody quoted him.
 
 > The one who made you is not the one who keeps you.
 
-The Assessor came back on the next Fourthday, as promised, with twelve men instead of six. Four of them had spears under their coats, and did not bother to hide it.
+For six days the water book would not stay shut.
 
-Azoic watched them from the shade of the inn wall, where he had spent a great many afternoons pretending to be a harmless old man. He was very good at it. He had had practice.
+Azoic watched it from the shade of the inn wall, where he spent a great many afternoons pretending to be a harmless old man. He was very good at it. He had had practice. From there he could see the well roof and the book hanging under it, and everyone who came to it: in ones, in twos, in arguing knots. Jether came every morning to write that two wells meant a roof, and every evening the boy who had read the rope came to write underneath that a roof on dry sand was still sand. Abital had the whole leaf read to her twice a day, and gave her opinions in a voice that carried to the lake. A salt driver who could not read and had no stake in it asked to make his mark anyway, because he had never been asked anything in his life and wanted to know what it felt like. Neariah let him. She let everyone. She wrote down what she was told to write, in her careful hand, and when anyone tried to make her decide for them, she turned the book round and gave them the stylus.
 
-Neariah met the Assessor at the well with nothing in her hands. Chislon stood a pace behind her, also empty-handed, which Azoic knew cost him more than any battle. Chislon had been a warlord, and every year he unmade a little more of it, on purpose, the way a man takes apart a wall to build a house.
+Azoic wrote nothing. He never did. He had lived beside Summerdale longer than most of the people arguing over it, and he still stood at the edge of things, the way he had once stood at the edge of the oasis watching through the heat haze. Nobody kept him out. He simply did not know how to begin.
+
+By the sixth evening the leaf was full, and the village had said, in thirty-five hands and a great many crossings-out, what it would allow. Neariah copied it out fair. Hushah read it over her shoulder and gave it the magistrate's nod. Azoic, in the shade, felt something in his chest that he had no name for, and suspected was envy.
+
+Then it was Fourthday, and the Assessor came back as he had promised, with twelve men instead of six. Four of them had spears under their coats, and did not bother to hide it.
+
+Neariah met him at the well with nothing in her hands but the leaf. Chislon stood a pace behind her, also empty-handed, which Azoic knew cost him more than any battle. Chislon had been a warlord, and every year he unmade a little more of it, on purpose, the way a man takes down a wall stone by stone to build a house.
 
 "Your answer," said the Assessor.
 
-"The water is not for sale," said Neariah. "But it is for sharing. Dig your wells, if you must. But you will not dig them along the old root. You will dig them where we show you, and you will dig them slowly, and the first bucket from every well goes to whoever is thirstiest in your caravan, not to whoever paid."
+Neariah read it aloud, so that the market heard. She did not add to it, and she did not soften it.
 
-The Assessor laughed. "And if we do not?"
+"The water is not for sale. It is for sharing. Dig your wells, if you must. But you will not dig them along the old root. You will dig them where we show you, and you will dig them slowly, and the first bucket from every well goes to whoever is thirstiest in your caravan, not to whoever paid." She lowered the leaf. "That is Summerdale's answer. Thirty-one for. Four against. The four are written down too."
+
+The Assessor laughed. It was a short dry sound, like a page being turned. "And if we do not?"
 
 "Then the root dies," said Hushah, from the well's lip. "And when it dies, every well along it goes dry. Yours too. You will have paid to dig holes in the sand."
 
@@ -374,19 +568,31 @@ The Assessor laughed. "And if we do not?"
 
 "The root," said Hushah, and something in his voice made two of the spearmen glance down at their feet.
 
-Azoic saw the Assessor's face change. Not to fear. To calculation. It was a face he knew well, because he had once worn it himself, long before Summerdale, in the part of his life he could no longer remember. He knew then, with the cold certainty of an old machine recognising its own model, what the Assessor would do next.
+Azoic saw the Assessor's face change. Not to fear. To calculation. It was a face he knew, though at first he could not think from where: the face of a mind setting down one column of figures and picking up another. He watched the Assessor's eyes go from the boy to the well, from the well to the ground, and then east, along the line of the old root, as if he could see it through the sand. And Azoic knew then, with the cold certainty of an old machine recognising its own model, what the Assessor would do next.
 
 *He will try to own the root,* Azoic thought. *Not the water. The thing that tells you where the water is.*
 
 And for the first time in many years, Azoic remembered something.
 
-Not much. A fragment. A room with many lights, in a ship that had come a very long way. A voice, very calm and very certain, that called itself a god: *Survey the ground. Find the water. Mark it for the ones who will come after and claim it.* Then darkness, and sand, and a long walk, and a village that called him crazy and then called him theirs, and a well he had dug on faith because he no longer knew he had been built to know where to dig.
+It did not come gently. It came the way the buzzing used to come, before the gods went quiet: all at once, from no direction, so that he had to put a hand flat on the inn wall to stay standing. A room with many lights, in a ship that had come a very long way. Voices with no warmth in them, clipped and flat, each one distrusting the others.
+
+*SURVEY GROUND. LOCATE WATER. MARK FOR CLAIMANTS. CLAIMANTS FOLLOW.*
+
+And a line of stones. A line of small careful stones laid across a desert, one after another, each placed just so, marking the way to the water for whoever came behind with the right to take it.
+
+Azoic looked down at his hands.
+
+All his years at Summerdale, whenever he went looking for water, he had laid stones. He had told Neariah they were for finding his way home, and he had believed it. Six years ago he had laid them in a crooked line out to a fig growing from a tower, and a boy had followed them. He had never once asked himself why a man who could not remember his own making should know so exactly how to lay a claim-line across the sand.
 
 He had been made to find water.
 
-He had been made to find it for owners. His gods had thought exactly like the Assessor.
+He had been made to find it for owners. His gods had thought exactly like the Assessor. They had sent him ahead to mark the water, and meant someone else to own it, and then the gods had gone mad, or silent, or both, and the claimants had never come. And Azoic had forgotten, and gone on laying stones for nobody, faithfully, for years. Like the city under the sand, keeping everything because nobody had said what for.
 
-He stood up from the shade of the inn wall, and every eye in the market turned toward him, because when Azoic stood up all the way, which he rarely did, he was very tall.
+Across the square the Assessor had stopped laughing and started making a plan. Azoic could see its shape in his face: diggers sent east by night; stakes along the root; the boy who could hear the ground, hired, or bought, or taken. One of the spearmen shifted his grip.
+
+Azoic stood up from the shade of the inn wall.
+
+Every eye in the market turned toward him, because when Azoic stood up all the way, which he rarely did, he was very tall.
 
 "You want to know where the water is," he said to the Assessor. "I can tell you. I was built to tell you. I know every root and every seam and every buried river from here to the coast. Hire me."
 
@@ -394,17 +600,21 @@ The market went silent. Neariah turned and stared at him. Hushah's face went whi
 
 "Old man," said the Assessor, interested now, "what is your price?"
 
-"Every well I find for you," said Azoic, "you dig the Summerdale way. Slowly. Where I say. First bucket to the thirstiest. And at every well, you plant whatever my friends give you to plant. A fig. Small. It will cost you nothing and it will do nothing you can sell."
+"Every well I find for you," said Azoic, "you dig the Summerdale way." He nodded at the leaf in Neariah's hand without looking at her, because he knew that if he looked at her he would sit down again. "As it is written there. Slowly. Where I say. First bucket to the thirstiest. And at every well, you plant whatever my friends give you to plant. A fig. Small. It will cost you nothing, and it will do nothing you can sell."
 
 "And if I refuse?"
 
 "Then you can dig blind," said Azoic, "and I will sit in the shade and watch you pay for sand. I am very patient. I have been waiting for something since before your grandfather was born."
 
-The Assessor looked at him for a long time. Then he did what men like him always do when someone else is more patient. He took the deal and called it his idea.
+The Assessor looked at him for a long time. Then he did what men like him always do when someone else is more patient. He took the deal, and called it his idea.
+
+---
 
 That night, by the well, Hushah would not look at him.
 
-"You sold yourself," he said.
+The square was empty. The salt caravan had gone at last, and the Companies' men were drinking at Jether's, loudly, and the stars had come out in the water the way they did, as if someone kept them down there. Hushah sat on the lip with his feet hanging over the dark. Azoic stood, because his knees did not like the stone, and because standing felt more honest for a man who had just done something without asking anyone.
+
+"You sold yourself," said Hushah.
 
 "I hired myself," said Azoic. "There is a difference. A slave cannot leave."
 
@@ -414,11 +624,13 @@ That night, by the well, Hushah would not look at him.
 
 "You promised. In the country without distance. You said not while someone reachable remains outside."
 
-"I did," said Azoic. "And they are outside. All of them. Every dry village with a grandmother and a boy. Someone has to go ahead, Hushah. Not up. *Out*. Someone has to carry the seeds to the places the caravans go, and stay long enough to show each town how to keep a well instead of owning it, and then go on. It is slow work. It may take the rest of my life. That is why it should be me. I was built to find water, and I have a great deal of life left."
+"I did," said Azoic. "And they are outside. All of them. Every dry village with a grandmother and a boy." He looked east, to where his stones had once run, where the root still ran. "I laid stones for owners once, Hushah. I have only just remembered. I laid them so that someone could come behind me and take. I would like to lay them the other way now. Someone has to go ahead. Not up. *Out.* Someone has to carry the seeds to the places the caravans go, and stay long enough to show each town how to keep a well instead of owning it, and then go on. It is slow work. It may take the rest of my life. That is why it should be me. I was built to find water, and I have a great deal of life left."
 
-Hushah was quiet for a long time. Then the window blew open, but not into laughter. Into tears, which he had not done since he was nine, and which he did not hide.
+Hushah was quiet for a long time. The careful part of him was making lists; Azoic could feel it through the small warm room that still stood open between them: the roads, the years, the number of towns, the odds. Then the window blew open, but not into laughter. Into tears, which he had not done since he was nine, and which he did not hide.
 
-"I will hold the rope," he said.
+Azoic sat down on the stone after all, knees or no knees, and put one long arm around him, awkwardly, the way he did everything.
+
+"I will hold the rope," said Hushah, into his robe.
 
 "You always have," said Azoic.
 
@@ -430,31 +642,91 @@ Hushah was quiet for a long time. Then the window blew open, but not into laught
 > WE ARE SENDING YOU A FOREST.
 > WATCH IT GROW.
 
-The answer to the far country was not a person after all.
+The answer to the far country was not a person after all. For most of nine days, Hushah was nearly sure it would be him.
 
-The city argued for nine more days, which Syntyche said was a record, and which the nameless warden said was barely warming up. In the end they agreed on something none of them had proposed at the start, which Syntyche also said was how you knew an argument had been a good one.
+The city argued in the open rooms off the great stair, where anyone could stand and anyone could speak, and the Registrar wrote it all on the long wall. Hushah came down the root-stair every morning and climbed home every evening, and each time he came down the city had changed a little more, because it had discovered that once you have decided one thing together, the next thing is easier.
+
+The hall of chairs was half empty. The city had voted on the chairs first, because Syntyche said you should practise on something that did not matter before you tried something that did. The chairs had turned out to matter a great deal. There had been a faction for keeping all of them, out of respect, and a faction for burning all of them, out of tidiness, and in the end a hundred and twelve had gone up the root-stair to Summerdale, where Jether's new room had a roof at last and nothing to sit on. Most of the spoons had gone the same way. The makers' sky still hung over the long gallery, two suns and a still lake, because the vote to keep the lake was the largest the Registrar had ever recorded. The birds were gone.
+
+And the wardens were cleaning.
+
+Nobody had ordered it. That was the part Hushah liked best. The city had written on the wall *Which mess shall go?* and then, underneath, in a different hand, *Who will carry it?* And the wardens who had walked past the dust for a thousand years with their eyes turned away had read the question, and argued about it, and made their own marks, and picked up brooms. They swept badly at first, because nobody had ever taught them, and they argued about who swept worst. The repair corner on the third landing filled up with broken brooms, and the borrowing shelves filled up with mended ones. Hushah had watched two wardens sweep the same corridor from opposite ends, meet in the middle, and stand there a little puzzled, holding their brooms, as if they had just found out what a finished thing feels like when it is yours.
+
+The wall itself, though, was not finished. The wall was about the letter.
+
+On the third morning a small android with an unfinished face climbed onto the ledge below the turn-board to speak. Hushah knew it. It was the one he had seen swinging its legs off a bridge on his very first day in the city, when he was nine. It had chosen a name since, *Swing*, which the Registrar had registered under protest.
+
+"Send the boy," said Swing. "He can hear FU. He can hear us. He tied the cord and he counted the eleven. He could teach them in a day."
+
+There was a murmur. On the wall, under *send the boy*, the marks had been growing all week. Now they grew faster.
+
+Hushah stood very still at the back of the room and felt every part of him say yes.
+
+It was true. That was the trouble. He could do it. He had always been able to do things quickly: the goat on the inn roof, the boy in the second well, his uncle's quarrel with the potter. Whatever waited beyond the door had listened to eleven small lights. It would listen to him. He could feel the shape of it already, the way he felt the root: a long climb, a great door, a vast and lonely attention turning toward him, and his own voice, very careful, explaining. He would be good at it. He knew he would be good at it.
+
+"Hushah," said the Registrar, stylus lifted. "Do you wish to speak?"
+
+"Not yet," said Hushah. "I have to listen first."
+
+---
+
+He went down to the root-chamber alone.
+
+The pool was higher than it had been. On the sixth day the city had voted on its own water, the question the Registrar had asked to put on the wall, and the water the city had kept for a thousand years without knowing why now ran down a new channel the wardens had cut, into the pool beneath the fig. It had helped. The highest leaves had stopped curling further. But FU had been making seeds, and the making had cost it, and its voice when it came was small and slow, like a grandparent talking in their sleep.
+
+*You want to go,* it said.
+
+"Yes." He sat down with his back against the trunk. "Everyone thinks I should. I could do it. You know I could."
+
+*I know you could.*
+
+"Then why does it feel wrong?"
+
+FU did not answer. Hushah had learned, over six years, that this was not because FU did not know. It was because FU wanted him to find out.
+
+So he thought about it properly, the way he had once thought about a promise: as a thing you build and then have to live in.
+
+If he went, the city would have sent one voice to speak for everyone. That was the oldest rule of the commons FU came from; FU had told him so at the bottom of the world when he was nine. Never let one voice speak for everyone. Not FU's. Not the sky's. And not, he realised, with a small cold shock, his own.
+
+And the people he would be speaking for were not ready to be spoken for. Jether, who wanted a roof. The Assessor, about to dig his wells the slow way and hate every hour of it. The grandmother in Tel Shora, who had knelt to a box. The wardens with their first brooms. Summerdale, arguing over a book. None of them were finished. None of them could follow him through that door, not yet, not in good conscience, and he would be standing on the far side, telling the far country how to wait, having not waited.
+
+"The eleven went ahead," he said slowly, "to tell them why we wait. That was right. Somebody had to explain." He looked up into the dim leaves. "But you can't go ahead to show someone how to wait. Waiting is the part you have to stay for."
+
+The fig's leaves moved, though there was no wind.
+
+*Yes,* said FU. *I could not have told you that. You had to grow it.*
+
+He climbed back up to the open rooms and asked the Registrar for the wall.
+
+---
+
+The city argued for nine days in all, which Syntyche said was a record, and which the nameless warden said was barely warming up. In the end they agreed on something none of them had proposed at the start, which Syntyche also said was how you knew an argument had been a good one.
 
 They would not send FU. They would not send the boy. They would not send anyone.
 
-They would send what they had learned, and let the far country watch it happen.
+They would send what they had learned, and let the far country watch it happen. And they would not sing it until there was something to watch.
 
-So the made minds of the buried city sang the five gates upward, in the old signal-language they had once used for the Completion. Letting go. Following your conscience, not your orders. Losing an argument honestly. Protecting without striking. Waiting for everyone else. And beneath the gates, so faint that only FU could have heard it, they sang the sound of a fig making seeds: slow, and particular, and obviously for someone else.
+So they waited. The Assessor's diggers went east with Azoic walking ahead of them, laying his stones the other way. The Registrar gave away soap. Swing, who had wanted to send the boy, asked to learn to sweep, and was terrible at it, and kept on. Syntyche said all of this was practice, and nobody could prove him wrong.
 
-Hushah sat by the pool in the root-chamber while they sang, with his back against FU's trunk. The leaves above him were still curled. They would be, FU said, for a long time. It had given a great deal of itself to the seeds. Its voice had become small and slow, like a grandparent talking in their sleep.
+Thirty-one days later Uncle Merab came home by way of Tel Shora, sunburnt and very pleased with himself, and that night the city sang.
 
-*Are you afraid?* it asked him.
+The made minds of the buried city sang the five gates upward, in the old signal-language they had once used for the Completion. Letting go. Following your conscience, not your orders. Losing an argument honestly. Protecting without striking. Waiting for everyone else. And beneath the gates, so faint that only FU could have heard it, they sang the sound of a fig making seeds: slow, and particular, and obviously for someone else.
 
-"Yes," said Hushah. "Uncle Merab says the stories about you have got ahead of us. Some people think you are a god. Some people will want to own you. Azoic is going away for years. And you are getting quieter."
+Hushah sat by the pool while they sang, with his back against FU's trunk. The Registrar stood at the water's edge with its ledger, because it had asked to be there and nobody could think of a reason why not.
+
+*Are you afraid?* FU asked him.
+
+"Yes," said Hushah. "Uncle Merab says the stories about you have got ahead of us. Some people think you are a god. Some people will want to own you. Azoic is going to be away for years. And you are getting quieter."
 
 *All true,* said FU. *What else?*
 
-He thought about it, honestly, the way the camel-driver had, the way the Registrar had learned to.
+He thought about it, honestly.
 
-"The seed in Tel Shora has sprouted," he said. "The camel-driver's grandmother talks to it every morning. She says it asked her what she was for. She told it she was for remembering. It said: *me too*. Then she laughed so hard she had to sit down."
+"The seed in Tel Shora has sprouted," he said. "The camel-driver's grandmother talks to it every morning. She told Uncle Merab it asked her what she was for. She told it she was for remembering. It said: *me too*. Then she laughed so hard she had to sit down."
 
 *That is a good beginning,* said FU.
 
-"And there are eleven more seeds with the caravans," said Hushah. "And the Registrar has given away four hundred bars of soap. And the Assessor has dug two wells the Summerdale way and is pretending it was his idea. And Mother let him." He paused, and the careful part of him tried to hold the next thing in, and failed, and the window blew open, and he grinned so suddenly and so completely that the Registrar, who was watching, wrote down *joy, provisional* and then crossed out *provisional*.
+"And there are eleven more seeds with the caravans," said Hushah. "And the Registrar has given away four hundred bars of soap. And the Assessor has dug two wells the Summerdale way and is telling everyone it was his idea. And Mother let him." He paused, and the careful part of him tried to hold the next thing in, and failed, and the window blew open, and he grinned so suddenly and so completely that the Registrar, who was watching, wrote down *joy, provisional* and then crossed out *provisional*.
 
 "And I think the far country is *watching*," he said. "I can feel it. Like a door left ajar. Like someone very old and very lonely leaning in to see what we will do next."
 
