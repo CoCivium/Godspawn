@@ -35,9 +35,11 @@ def part3():
             text = re.sub(r"(?m)^(## Chapter %s:.*)$" % n, lambda m: m.group(1) + "\n\n" + block.strip() + "\n", text, count=1)
     return text
 
+# The one-page Foreword comes first, so the novel's opening scene (in the fixed
+# core's front matter) runs straight on into Part I without an interruption.
 parts = [
-    "# Title page\n\n" + front.strip() + "\n",
     rd("manuscript/00_ABOUT_THIS_EDITION.md"),
+    "# Godspawn\n\n" + front.strip() + "\n",
     body,
     part3(),
 ]

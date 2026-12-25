@@ -1,4 +1,4 @@
-# Appendix 4: Glossary
+# Appendix D. Glossary
 
 **Amendments:** Improvements to the Homo-logue Mandate, which is a statement of understanding written by mankind’s descendents. The Mandate itself is thus an ever-evolving summary of scientifically-based spirituality. The Mandate succeeds the pre-scientific Scriptures of Earthly religions. It also dictates why a seedship should nurture the evolution of intelligence on any planets that it terra-spawns.
 

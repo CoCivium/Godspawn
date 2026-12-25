@@ -1,4 +1,4 @@
-# Appendix 3: Characters
+# Appendix C. Characters
 
 **Azoic** (“lifeless”), many aliases: The unreliable narrator is a wise but eccentric individual who wears long white robes, and has long white hair that covers most of his head and face, leaving only his wild eyes exposed. He does not gesture, being self-conscious and lacking social confidence, and he moves awkwardly, bent over at the waist, shuffling.
 

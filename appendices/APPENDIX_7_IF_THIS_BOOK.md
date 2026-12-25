@@ -1,4 +1,4 @@
-# If this book gave you something
+# Appendix G. If this book gave you something
 
 Leave an honest review wherever you found it. A few plain words from a real reader help the next reader decide, and they tell the author what landed and what didn't.
 

@@ -1,4 +1,4 @@
-# Appendix 5: Lines Worth Carrying
+# Appendix E. Lines Worth Carrying
 
 *Short lines from the successor parts, gathered for readers who want to carry one away. Evolvable: each new part may add to this list. Parts I and II speak for themselves and are not quoted here.*
 

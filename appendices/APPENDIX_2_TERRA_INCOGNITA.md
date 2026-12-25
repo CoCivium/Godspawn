@@ -1,4 +1,4 @@
-# Appendix 2: Terra Incognita
+# Appendix B. Terra Incognita
 
 <div class="verse">
 

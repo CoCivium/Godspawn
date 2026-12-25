@@ -1,4 +1,4 @@
-# Appendix 1: Shiny Man
+# Appendix A. Shiny Man
 
 <div class="verse">
 
