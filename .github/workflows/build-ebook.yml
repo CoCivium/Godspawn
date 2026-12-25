@@ -23,7 +23,7 @@ jobs:
       - name: Assemble and build
         run: |
           python3 tools/build_epub.py . _book.md
-          pandoc _book.md -o Godspawn.epub --toc --toc-depth=2 --split-level=2 --css=tools/epub.css --resource-path=.
+          pandoc _book.md -o Godspawn.epub --toc --toc-depth=2 --split-level=2 --css=tools/epub.css --css=tools/cobook.css --lua-filter=tools/cobook.lua --resource-path=.
           sha256sum Godspawn.epub | tee Godspawn.epub.sha256
       - name: Validate with EPUBCheck (W3C)
         run: |
