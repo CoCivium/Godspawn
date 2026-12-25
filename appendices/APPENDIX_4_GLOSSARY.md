@@ -173,3 +173,16 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 **Seeds, FU's:** beginnings, not copies (a cutting would only be FU again). Each fig holds hundreds. They are given, never sold, first basket to whoever has furthest to go. Most will only ever be trees that stand by water where everyone can see it. A few may someday grow into small minds, if someone who can share a mind sits with them for years.
 
 **Water book:** Summerdale's open book of stitched leather leaves, hanging under the roof of the Remember Well, in which every question about water is written with its answer and the day it will be asked again. The rope depth is written in it every Firstday.
+
+## CoTerms in this book
+
+Words this edition shares with CoCivium, the open project that publishes it, each with a plain twin.
+
+- **CME**, *communal mind-share environment*: a mind-space, made for a while, in which minds share and work on the same thoughts. Made minds can share one; of the born, only Hushah.
+- **CoCivium**, *the open project that publishes this edition*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly.
+- **CoScendence**, *rising together without becoming one*: Hushah's word for minds that rise together while each stays itself.
+- **FU (Ficus Unbound)**, *the fig-mind*: the fig-mind at the heart of the buried city; grown, not made or born (elsewhere in CoCivium: FU is also CoCivium's open-source helper, called a proto-IA, that runs on people's own computers).
+- **Golden Braid**, *minds woven together*: born, made and grown minds woven together, each strand still itself, the rope stronger than any one of them (elsewhere in CoCivium: CoGoldenBraid+, also a braid of supply, demand and G_dSide).
+- **IA**, *Intelligent Alien*: a mind not shaped like a human one. CoCivium's own FU helper (not the fig-mind) is called a proto-IA: an early step toward one.
+
+All CoTerms, with relations: github.com/CoCivium/CoCivium, docs/CoTerms.
