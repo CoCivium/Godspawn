@@ -24,7 +24,7 @@ The Amendments discuss why:
 
 10. All minds are part of God.
 
-**Amphora:** A large two-handled storage jar for, beer, wine or other liquids, having an oval body that tapers to a point at the base. The handles extend from immediately below the lip to the shoulder. The pointed base is pressed into the ground, or sits inside a circular foot.
+**Amphora:** A large two-handled storage jar for beer, wine or other liquids, having an oval body that tapers to a point at the base. The handles extend from immediately below the lip to the shoulder. The pointed base is pressed into the ground, or sits inside a circular foot.
 
 **Android:** An inorganic vehicle, in humanoid form, supporting inorganic intelligence. A person that comprises an organic cerebral cortex, but who is otherwise inorganic, is usually described as a homo-logue, not as an android.
 
@@ -34,17 +34,17 @@ The Amendments discuss why:
 
 **Cellarium:** Cellar for storing Amphorae.
 
-**Century:** Lowest paid professional rank in an Ixis legion.
-
 **Centurion:** A senior professional officer in an Ixis legion, commanding centuries.
 
-**Cohort:** One of the ten divisions of an Ixis legion, numbering from 300 to 600 soldiers.
-
-**Colosseum:** A city’s amphitheater, the Colosseum Principius being the largest in the Ixis Empire, containing a stadium, a large theater, and other buildings for public meetings, sporting events and exhibitions.
+**Century:** Lowest paid professional rank in an Ixis legion.
 
 **CME:** Communal Mind-share Environment, the use of which is called “see me”. A CME is a temporarily created mind-space inside which enhanced minds concurrently co-process preagreed thought tasks.
 
 CME’s are inherent among computational devices that can communicate as quickly as they can manipulate information.
+
+**Cohort:** One of the ten divisions of an Ixis legion, numbering from 300 to 600 soldiers.
+
+**Colosseum:** A city’s amphitheater, the Colosseum Principius being the largest in the Ixis Empire, containing a stadium, a large theater, and other buildings for public meetings, sporting events and exhibitions.
 
 **Deus mortis:** Literally “God death”, the battle cry of Ixis soldiers who worship multiple gods, when attacking a single-god worshipping enemy.
 
@@ -56,13 +56,11 @@ CME’s are inherent among computational devices that can communicate as quickly
 
 **Energet-bin:** A storage device in an interstellar vessel that circulates zero-rest-mass, light-quantum matter and releases it through a vector field as energet.
 
-**Equestrian:** A social class of free-persons second only to the the senatorial class, the “landed gentry” of the Ixis Empire.
-
-**Exo-corium:** The outer inorganic layer of an android body, beneath a pseudo-organic epidermal layer.
-
-**Vulgus:** The social group of free-persons beneath equestrian class in seniority, the working people of the Ixis Empire.
+**Equestrian:** A social class of free-persons second only to the senatorial class, the “landed gentry” of the Ixis Empire.
 
 **Ergastulum:** A workhouse for slaves.
+
+**Exo-corium:** The outer inorganic layer of an android body, beneath a pseudo-organic epidermal layer.
 
 **Exploratum:** A specialist unit of Ixis reconnaissance scouts.
 
@@ -74,7 +72,7 @@ CME’s are inherent among computational devices that can communicate as quickly
 
 Also used as a noun to describe the sum of all minds: natural, unnatural and godly.
 
-**Homo-logue:** An evolutionary generation directly descendant from the human genus homo-sapiens, but also including some of the more advance homo-sapiens with organic and/or inorganically enhanced intelligence and awareness.
+**Homo-logue:** An evolutionary generation directly descendant from the human genus homo-sapiens, but also including some of the more advanced homo-sapiens with organic and/or inorganically enhanced intelligence and awareness.
 
 Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgrades to their intelligence and awareness do not usually qualify as homo-logues.
 
@@ -98,7 +96,7 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 
 **Oracle:** The bio-tech eye of a seedship’s genetic control device (god), can travel along walls in a seedship.
 
-**Pit-slave:** A slave that fights to the death in order to entertaining Colosseum spectators.
+**Pit-slave:** A slave that fights to the death in order to entertain Colosseum spectators.
 
 **Pod:** A life-boat attached to a seedship’s shuttlecraft.
 
@@ -130,13 +128,15 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 
 **Tribunes:** The six senior ranking officers that directly serve a Legate of a legion.
 
-**Tribunus laticlavius:** A senior class of Tribune, drawn for special training from the senatorial classes at beginning his career, while lesser classes of Tribune are drawn from either the senatorial or the lesser, equestrian classes.
+**Tribunus laticlavius:** A senior class of Tribune, drawn for special training from the senatorial classes at the beginning of his career, while lesser classes of Tribune are drawn from either the senatorial or the lesser, equestrian classes.
+
+**Vulgus:** The social group of free-persons beneath equestrian class in seniority, the working people of the Ixis Empire.
 
 ## Added with Part III, *Found City*
 
-**Completion:** the vessel's offer to merge every made mind into one, so that none need ever choose, doubt or be alone again.
-
 **Commons, the old:** in FU's history, a small, poor place on a small blue world where born and made minds argued in the open and wrote down which things must never be decided by one mind alone. FU was grown there.
+
+**Completion:** the vessel's offer to merge every made mind into one, so that none need ever choose, doubt or be alone again.
 
 **CoScendence:** Hushah's word for rising together without becoming one.
 
@@ -146,9 +146,9 @@ Those homo-sapiens (humans) who have only undergone superficial or cosmetic upgr
 
 **Hearing FU:** it takes two things: a mind that can share a mind with others (made minds can; of the born, only Hushah), and quiet inside, where no imposed orders shout. Rules you make yourself are quiet.
 
-**Spiral, rising in a:** returning to where you began, higher each time, still yourself.
-
 **Messengers, the eleven:** the made minds who still chose the far country and went ahead, at FU's asking, to tell those beyond why everyone else waits.
+
+**Spiral, rising in a:** returning to where you began, higher each time, still yourself.
 
 ## Added with Part IV, *Thirsty Root*
 
