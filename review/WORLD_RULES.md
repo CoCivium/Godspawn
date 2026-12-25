@@ -15,7 +15,7 @@ The canon every successor chapter is tested against. Each rule cites its source.
 **W4. False realities exist only inside seedship-built places, and they confuse the born, not the made.**
 - 1X00's map rooms show Nature on float-screens; A7 knows "this image was not real" (A5, l.1640–1642).
 - In the Dome, Neariah meets walls that tear and heal, a ladder that grows "like a snake," and a closet with no up or down (B9, l.9199–9209). Chislon tells her: "You are not part of this world, you are part of Nature, and this will all seem like a dream when you wake up" (B9, l.9233).
-- The buried city of Part III was built by the makers who came by seedship (III ch 33, "carried... on a seedship... When this city was built"), so its old pictures count as seedship technology (IV ch 38).
+- The buried city of Part III was built by makers whose seed vault held FU's cutting (III ch 33: "Someone carried a cutting of me here, hidden in a seed vault"), and its oldest ledger records its living stock "returned to the carrier at the northern harbour," the seedship under the Dome (IV ch 38). Its makers' works, the old pictures included, therefore count as seedship technology (IV ch 38).
 - Nothing projects, speaks or pretends outside those walls.
 
 **W5. Azoic (A7) was sent to find the other seedship and broker peace.** "Your mission failed to broker peace" (A1, l.66–68). He is a naturalist "only permitted to study from a distance" (A13, l.4519), "a caretaker forbidden to care, a naturalist forbidden to interfere with Nature" (front matter, l.15; repeated B3, l.5691). Back in 1X00 he was ordered to train the attack-humans (A1, l.155). **Canon never makes him a water-surveyor for claimants.**
@@ -24,7 +24,7 @@ The canon every successor chapter is tested against. Each rule cites its source.
 
 **W7. Azoic's amnesia lifted within canon.** In A13 he knows he is "a lonely machine... once a segment of a greater mind, until I broke off" (l.4513). In B6 he explains the homo-logues, Earth, god1 and the Mandate (l.7642–7726). In B9 he introduces himself as "Android-A7" (l.9211). In B12 he narrates his own history (l.9592–9710). What he does not know is what his makers never knew: why he came back from his first mission able to disobey and to love. 1X00's gods wanted to dissect him to find out (A1, l.82, l.90; A2, l.354). He also does not know whether there is soul in it (A5, l.1337; B12, l.9617). He is not an "old man who could not remember being made."
 
-**W8. Azoic plants trees.** After the battle he is the mud-covered "caretaker" planting an oak shoot on every grave on the Wye Flats (B10, l.9283, l.9313–9329). He interferes, but only at the edges, and kindly: he puts people to sleep to protect them (A9, A12, B9), and he demanded that 1X15 re-spark Chislon (B11, l.9453). "I had agreed not to interfere with all that I care for" (B12, l.9706).
+**W8. Azoic plants trees.** After the battle he is the mud-covered "caretaker" planting an oak shoot on every grave on the Wye Flats (B10, l.9283, l.9313–9329). He interferes, but only at the edges, and kindly: he puts people to sleep to protect them (A9, A12, B9); as the Storyteller, behind another face, he brings a foreign army to Erebus's gates and frees the city (B9, l.8927–8951); and he demanded that 1X15 re-spark Chislon (B11, l.9453). "I had agreed not to interfere with all that I care for" (B12, l.9706).
 
 **W9. Azoic's body.** His first epidermis "died" from crash landings. His mind was moved into a new body with a child-like, angelic face and ancient eyes (B6, l.7620–7626). He keeps his old wayward eye by choice: "I had not permitted either seedship to repair my eyes" (B12, l.9684). He can take other shapes (B8, l.8438; B9: the hooded cat-keeper, the golden A7).
 
@@ -88,7 +88,7 @@ The canon every successor chapter is tested against. Each rule cites its source.
 
 **P1. FU** (Ficus Unbound) is a fig growing from a buried tower half a day's walk from Summerdale. Its roots run through a buried city of androids. Its heart is a trunk rising from a pool of clear water at the city's bottom (III ch 26, 33). A cutting of it was "carried... on a seedship, hidden in a seed vault, against orders" (III ch 33). **There are no other figs in the story's world:** Azoic knows the smell "without remembering where he first heard it" (III ch 26).
 
-**P2. The buried city** kept everything and argued for a thousand years. It went silent nine days before Part III, when the offer came (corrected wording, III ch 27 and signal O3). It has the Registrar, wardens, the nameless finished warden, and Swing, the unfinished android on the bridge. There were five gates (III ch 28–33).
+**P2. The buried city** kept everything and argued for a thousand years. It went silent when the offer came, ten days before the descent and about two days before the family arrived (III Prologue, ch 27 "Two days ago", signal O3). It has the Registrar, wardens, the nameless finished warden, and Swing, the unfinished android on the bridge. There were five gates (III ch 28–33).
 
 **P3. The Completion.** The offer to merge every made mind into one (III Prologue). The vessel hung across the sky until dawn and was seen far and wide (III ch 35, LE11). Eleven Messengers went ahead to explain the waiting (III ch 35).
 

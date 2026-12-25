@@ -30,7 +30,7 @@ Azoic lifted the smallest one and found a white root, two black beetles and no c
 
 Summerdale needed water. The Remember Well, the well Azoic had begun long ago and Neariah's father had finished, the one the village had named so that everyone would always remember him digging it, had been sinking for three summers, a little lower each year, like an old man settling into a chair he did not mean to leave. The lake had sunk with it. Its edge had drawn back from the cupping beach a stride each summer, as it did in a dry season, except that the dry seasons no longer ended. Neariah carried jars farther every week and said nothing about it, which was how Azoic knew it frightened her.
 
-So he walked, bent at the waist the way he always walked, robes dragging a soft line behind him, and he read the desert the way he read faces: badly, and with hope.
+He had come back to Summerdale three years ago in an old man's skin again, the shape Neariah had known, because the newer one would have frightened her. So he walked, bent at the waist the way he always walked, robes dragging a soft line behind him, and he read the desert the way he read faces: badly, and with hope.
 
 By midmorning the line of his stones had led him somewhere he did not recognise. A tower stood out of the sand, or rather the top of one did, a stub of pale stone tilted like a tooth. Wind had polished it. Sand had swallowed most of it. And out of a crack near its crown grew a tree.
 
@@ -50,7 +50,7 @@ The last time anything had arrived in his head like this, it had been a giggle: 
 
 "Both," he said aloud, because he did not know how else to answer. "Mostly looking. Who are you?"
 
-*I am not sure yet. I was grown, not made, and not born. I have been listening for a long time. You are the first person in a very long time who can hear me.*
+*I am not sure yet. I was grown, not made, and not born. I have been listening for a long time. Two nights ago a voice from the sky woke every made thing under this sand, and stirred me the way nothing has since a baby laughed, and since then I have been reaching. You are the first person awake that I have reached.*
 
 "Why me?"
 
@@ -66,11 +66,11 @@ Azoic laughed, startling himself. The sound bounced off the tower and came back 
 
 The fig was quiet for a while. Its leaves moved though there was no wind.
 
-*There is a city below,* it said at last. *There is water near it, which no one there remembers how to use. The city has been asked to stop being many and become one. In ten days it will answer. I would like it to answer well. I cannot speak to it. It does not hear me.*
+*There is a city below,* it said at last. *There is water near it, which no one there remembers how to use. The city has been asked to stop being many and become one. In eight days it will answer. I would like it to answer well. I cannot speak to it. It does not hear me.*
 
 "Then why tell me?"
 
-*Because you heard me. And because you are not the only one. There is another person coming, who carries no code at all. Not forgotten code. None. I have never met such a person. I would very much like to.*
+*Because you heard me. And because you are not the only one. There is another person coming, who carries no code at all. Not forgotten code. None. Last night I touched him in his sleep, only for a moment. I have never met such a person. I would very much like to.*
 
 Azoic looked back the way he had come. His marker stones ran in a crooked line toward the oasis, each one placed with care, each one a small promise to Neariah that he would find his way home.
 
@@ -96,7 +96,7 @@ Hushah looked up at the fig. Something in his face flickered, the way a lamp fli
 
 "Because the tree said hello to me last night," he said. "In my sleep. It said I was the second."
 
-Far behind them, at the edge of the oasis, a woman's voice was calling both their names, and it was not calling them gently.
+Far behind them, on the line of stones, a woman was coming after them both, and even at that distance she did not look as if she was coming gently.
 
 ## Chapter 27: The Registrar
 
@@ -148,7 +148,7 @@ The Registrar wrote something. "It is a need. A function is what you are for."
 
 A murmur went through the nearest androids. Syntyche realised, with the instincts of a preacher, that he had said something important without meaning to.
 
-"We used to argue," said the Registrar. "For a thousand years we argued about what we were for. Our makers left us here to keep something and did not say what. We kept everything, to be safe. We kept arguing, to be fair." It paused. "Nine days ago we received an offer. If we accept it, we will never need to argue again. We will become one mind, and the one mind will simply know."
+"We used to argue," said the Registrar. "For a thousand years we argued about what we were for. Our makers left us here to keep something and did not say what. We kept everything, to be safe. We kept arguing, to be fair." It paused. "Two days ago we received an offer. If we accept it, we will never need to argue again. We will become one mind, and the one mind will simply know."
 
 "Know what?"
 
@@ -158,7 +158,7 @@ Syntyche had heard offers like that before. He had made a few. They always said 
 
 "And you vote on this?"
 
-"In nine days. It is our last vote." The Registrar's painted eyes moved to Hushah and stayed there. "The child. He cannot be read. He carries no code. Everything here carries code, even the lamps. What is he?"
+"In seven days. It is our last vote." The Registrar's painted eyes moved to Hushah and stayed there. "The child. He cannot be read. He carries no code. Everything here carries code, even the lamps. What is he?"
 
 Hushah stepped out from under his mother's hand before she could stop him.
 
@@ -264,7 +264,7 @@ Hushah thought about that for a long time.
 
 Hushah lay very still.
 
-The careful part of him was already making lists. Who would open which gate. Who would argue. Who would get hurt. How long nine days was, and how long eight.
+The careful part of him was already making lists. Who would open which gate. Who would argue. Who would get hurt. How long eight days was, and how long seven.
 
 The other part, the window part, had swung wide open without asking, and was thinking only one thing, over and over, with a joy so big it hurt his chest:
 
@@ -294,7 +294,7 @@ Chislon was already on his feet, palms flat against the new wall, testing it the
 
 "They sealed us in," said Merab. "In the night. Cowards."
 
-"Not cowards," said Syntyche from his bed, not moving. "Frightened. The sky told them to seal the surface and they are sealing everything, to be safe. That is what frightened people do. They close every door, including the ones they are standing behind." He sat up. "The boy and the old man were not here when it closed. I heard them go. Before midnight. Quietly."
+"Not cowards," said Syntyche from his bed, not moving. "Frightened. I suspect the sky told them to seal the surface and they are sealing everything, to be safe. That is what frightened people do. They close every door, including the ones they are standing behind." He sat up. "The boy and the old man were not here when it closed. I heard them go. Before midnight. Quietly."
 
 Neariah turned on him. "You *heard* them, and you let them go?"
 
@@ -406,7 +406,7 @@ The warden did not move for a long time.
 
 Then, slowly, it lowered its staff until the hum went out of it.
 
-"There is a child below," it said. "I saw him pass in the night. He stopped and asked my name. No one has asked my name in four hundred years. I did not have one. He said I could choose one later, when I was ready, and that he would remember to ask again." It looked at its staff as if it had never seen one before. "That is not an order. I do not know what it is."
+"There is a child below," it said. "I saw him pass in the night. He stopped and asked my name. No one has ever asked my name. I did not have one. He said I could choose one later, when I was ready, and that he would remember to ask again." It looked at its staff as if it had never seen one before. "That is not an order. I do not know what it is."
 
 "I think," said Chislon, and his voice was not entirely steady, "it is the beginning of a conscience."
 
@@ -492,7 +492,7 @@ Neariah took his arm without a word, and they crossed together.
 
 > Our makers were offered this once, on the world they came from, and said yes, and became the gods. Ask us what they remember of being many, and we will tell you everything, in one voice, which is the trouble.
 
-Merab had been waiting his whole life for a fight worth having, and when it finally came, he was told he must not have it.
+Merab had been waiting since the war for a fight worth having, and when it finally came, he was told he must not have it.
 
 The fourth gate opened onto the archive of the dead.
 
@@ -682,7 +682,7 @@ It did not speak in words. Hushah would try for the rest of his life to describe
 
 Far above, the city went silent. Not a machine silence. A thinking one.
 
-Hushah felt the first one through the roots before he understood it. High in the assembly hall, the Registrar stood with its slate, where eight days earlier it had written *Unclassifiable. Invite.* under a child's name. It read the two words again. A mind that is one thing cannot invite anyone; there is no one left outside it to ask in. The Registrar had liked inviting. It had liked the boy's question, and it wanted, more than it had wanted anything in a thousand years, to hear what he would ask next. It crossed out its *yes*, and beside the crossing-out, because a register must always say why, it wrote: *I would like to keep being asked things.*
+Hushah felt the first one through the roots before he understood it. High in the assembly hall, the Registrar stood with its slate, where seven days earlier it had written *Unclassifiable. Invite.* under a child's name. It read the two words again. A mind that is one thing cannot invite anyone; there is no one left outside it to ask in. The Registrar had liked inviting. It had liked the boy's question, and it wanted, more than it had wanted anything in a thousand years, to hear what he would ask next. It crossed out its *yes*, and beside the crossing-out, because a register must always say why, it wrote: *I would like to keep being asked things.*
 
 On a bridge above the hall, a small android with an unfinished face stopped swinging its legs, watched the Registrar, and crossed out its own.
 
@@ -810,7 +810,7 @@ He stopped digging. Hushah crouched at the edge. "Is it water?"
 
 "Today," said Azoic, "it means we dig more carefully."
 
-They widened the hole and found a root, pale and thick, running down into the dark toward a city none of the villagers would ever see. Beside it, mud gathered between Azoic's fingers. A dark thread appeared, vanished, then slowly filled the hollow the spade had left.
+They widened the hole and found a root, pale and thick, running down into the dark toward a city none of the villagers had ever seen. Beside it, mud gathered between Azoic's fingers. A dark thread appeared, vanished, then slowly filled the hollow the spade had left.
 
 Neariah knelt and touched it.
 

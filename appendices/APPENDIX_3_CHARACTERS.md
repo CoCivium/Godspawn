@@ -147,17 +147,17 @@ He has much experience at fighting the Ixis in his Southern homelands, and he ha
 
 **The nameless warden:** the finished warden who steps aside at the gate of orders. Six years later it keeps the turn-board, becomes the first mind of the city to hear FU (faintly, then clearly), walks to Erebus with Merab, refuses the dead ship's old order to stand at its station, and at the end of Part IV asks Hushah to help it choose a name.
 
-**Swing:** a small android with an unfinished face, first seen swinging its legs off a bridge in the city. It crosses out its vote for the Completion after the Registrar does. It chooses its own name, which the Registrar registers under protest. In Part IV it proposes sending the boy to the far country, and when the city says no, it asks to learn to sweep instead.
+**Swing:** a small android with an unfinished face, first seen swinging its legs off a bridge in the city. It crosses out its vote for the Completion after the Registrar does. It chooses its own name, which the Registrar registers under protest. In Part IV it proposes, day after day, sending the boy to the far country, and loses every time.
 
 ## Added with Part IV, *Thirsty Root*
 
 **The Assessor:** agent of the Coast Companies, thin and polite and dry, like a ledger that learned to walk. When Summerdale will not sell its water, he goes to Erebus to ask the World Government for a charter over the desert's water "and all marking of it." He loses, nineteen to seventeen, and will ask again.
 
-**Abital:** an old cloth-seller in Summerdale's market who can no longer see well enough to count change. She has the water book read to her twice a day, asks the Registrar what it said, and gives away the first basket of seeded figs.
+**Abital:** an old cloth-seller in Summerdale's market who can no longer see well enough to count change. She has the water book read to her twice a day, cannot see the Registrar well enough to be afraid of it, and gives away the first basket of seeded figs.
 
-**Jether:** keeps the nearer inn at Summerdale, with a third room long half-built. He writes in the water book every morning that two wells mean a roof, asks Neariah why she kept the city secret, and gets his roof and a hundred and twelve chairs.
+**Jether:** keeps the nearer inn at Summerdale, with a third room long half-built. He writes in the water book every morning that two wells mean a roof, asks Neariah why she kept the city secret, and gets his roof, with some of the city's hundred and twelve chairs under it.
 
-**The boy who reads the rope:** from one of Summerdale's newer families. He lets the knotted rope down the Remember Well every Firstday, and is the first to say aloud that the water is falling.
+**The boy who reads the rope:** from one of Summerdale's newer families. His father lets the knotted rope down the Remember Well on Firstdays; the boy reads the knots, and is the first to say aloud that the water is falling.
 
 **The Speaker of the Council:** Syntyche's elected successor at the head of the World Government in Erebus.
 

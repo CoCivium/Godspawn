@@ -73,3 +73,5 @@ Godspawn keeps growing from the context set by Parts I and II and the appendices
     - The second time the warden is talked out of an order, it names the first.
     - The decisive moments now happen on the page. The council vote is counted in front of Merab, who first refuses the Assessor's private offer. The far country comes to wake the first seedling through Hushah, and he, Azoic and the warden hold the door.
   - Smaller fixes: the knot spacing, the compass directions, the jar label, the wasp generations, the bed and day counts, a slow start trimmed, and repeated votes compressed.
+  - **Round 3 (same edition), after a third fresh review:** fixed the Registrar's countdown in Part III ch 27, removed a Speaker's note that could not yet exist (Part IV ch 40–41), corrected the warden's "When you were nine", and fixed several small continuity items.
+  - **Round 4:** Azoic's past interference corrected (Storyteller's army), the Speaker's pass now answers a letter sent after Merab volunteered, and the cool-months dates adjusted so the Bone Well seedling has time to sprout; small continuity fixes.

@@ -88,7 +88,7 @@ It came out exact and cold, the magistrate's voice, and he was glad of it, becau
 
 *The Registrar has measured it under the city. The Registrar measures everything. A finger's width each week, for a year. My highest leaves have begun to curl. The wardens who tend me have started speaking quietly near my trunk, the way you speak near someone who is ill, though nobody told them to.*
 
-"The city has water," said Hushah at once. "You told me, the day we met. Water nobody there remembers how to use. Ask them for it."
+"The city has water," said Hushah at once. "You told Azoic, the day he found you. Water nobody there remembers how to use. Ask them for it."
 
 *No.*
 
@@ -132,7 +132,7 @@ Hushah thought about it with all of him, the careful part and the other one.
 
 "Cuttings," he said. "Syntyche read me a book once, from the archive in Erebus. Figs grow from cuttings. We could cut a hundred branches from your crown and plant one at every well from here to the coast."
 
-*You could,* said FU. *And there would be a hundred of me. Every one would be me again, with my voice and my thoughts and my one way of seeing. A hundred of me is only me, louder. That is the thing we refused, the night the vessel came. I would rather make beginnings, or nothing.*
+*You could,* said FU. *And there would be a hundred of me. Every one would be the same tree as me, and would grow to think as I do, with my one way of seeing. A hundred of me is only me, louder. That is the thing we refused, the night the vessel came. I would rather make beginnings, or nothing.*
 
 The stars in the water had moved the width of a hand before Hushah spoke again.
 
@@ -296,7 +296,7 @@ Hushah was already running.
 
 The Registrar had decoded the letter from beyond six days before anyone above ground knew of it, and for six days it had not known what to do.
 
-This was new. For a thousand years there had always been a register, and a register is a list of what to do next. Then a family and a warden had come down a stair and started the city arguing again, and the Registrar had discovered, to its great alarm, that it enjoyed not knowing.
+This was new. For a thousand years there had always been a register, and a register is a list of what to do next. Then a family had come down a stair, and a warden had let them pass, and started the city arguing again, and the Registrar had discovered, to its great alarm, that it enjoyed not knowing.
 
 It had also discovered soap.
 
@@ -484,9 +484,9 @@ Then it would not matter what Summerdale had written in its book. Whoever knew w
 
 Azoic sat very still in the shade, and remembered.
 
-Not anything new. He had remembered all of it years ago, the night the gods called him home and he had stood by the lake and told the air what he was. A lonely machine, once a segment of a greater mind. A naturalist permitted to study only from a distance. A caretaker forbidden to care. He had watched this village burn once, from the bottom of its own well, because the rule said he must not interfere with Nature. He had kept the rule, mostly. He had broken it only in the dark, and only for someone he could not bear to lose: a soldier put to sleep under a eucalyptus, a girl put to sleep in a storm, a dead man's life demanded back from a god. He had kept it well enough, the rest of the time, that the girl he loved more than any living thing had grown up believing he was a murderer who hid.
+Not anything new. He had remembered all of it years ago, the night the gods called him home and he had stood by the lake and told the air what he was. A lonely machine, once a segment of a greater mind. A naturalist permitted to study only from a distance. A caretaker forbidden to care. He had watched this village burn once, from the bottom of its own well, because the rule said he must not interfere with Nature. He had kept the rule, mostly. He had broken it only in the dark or behind another face, and only for someone he could not bear to lose: a soldier put to sleep under a eucalyptus, a girl put to sleep in a storm, a foreign army brought to the gates of Erebus by a storyteller nobody knew, a dead man's life demanded back from a god. He had kept it well enough, the rest of the time, that the girl he loved more than any living thing had grown up believing he was a murderer who hid.
 
-Only once had he broken it in daylight, for no one but the dead. On the Wye Flats, after the battle, he had walked from grave to grave with a barrow of oak shoots and planted one on every mound, because the dead deserved something taller than grass and nobody else was going to do it. It had felt like the best thing he had ever done.
+Only once had he broken it in his own face, in daylight, for no one but the dead. On the Wye Flats, after the battle, he had walked from grave to grave with a barrow of oak shoots and planted one on every mound, because the dead deserved something taller than grass and nobody else was going to do it. It had felt like the best thing he had ever done.
 
 He had been waiting ever since, he realised, for someone to tell him he was allowed to do it again.
 
@@ -528,7 +528,7 @@ That night, by the well, Hushah would not stop talking.
 
 "A charter," he said. "Over *marking*. That means your trees, Azoic. They could make it a crime to plant a tree. Can they do that? Syntyche, can they do that?"
 
-"They can do anything they can get a vote for," said Syntyche, who had been in charge of such a council once and did not look as if he missed it. "That is the trouble with votes, and also the point of them. I'll write to the Speaker. I'll write to everyone I know who still owes me a favour, which is fewer than I would like."
+"They can do anything they can get a vote for," said Syntyche, who had been in charge of such a council once and did not look as if he missed it. "That is the trouble with votes, and also the point of them. I'll write to the Speaker tonight, by the fastest rider in Summerdale. I'll write to everyone I know who still owes me a favour, which is fewer than I would like."
 
 "Thirty days there," said Chislon. "He'll ride faster than a letter."
 
@@ -544,7 +544,7 @@ It was Merab who said the rest, looking north into the dark.
 
 Nobody answered. Nobody needed to.
 
-Azoic left them arguing about it, and went down to the lake with a spade and a jar of water and the seed in his robe. He walked out across the cracked mud by starlight to the place where the newest white stone lay, three strides past the one before it, and knelt there, at the edge of the water, where the lake had been last year and was not now.
+Azoic left them arguing about it, and went down to the lake with a spade and a jar of water and the seed in his robe. He walked out across the cracked mud by starlight to the place where the newest white stone lay, three strides past the one before it, and knelt there, at the edge of last year's water, where the lake had been and was not now.
 
 He dug ten small holes, a hand apart, and put a seed in each, and poured a cupful of water over them, and pressed the earth down with his palm.
 
@@ -580,6 +580,8 @@ The Registrar had hung the old grey plate beside the question. Under it, in the 
 
 And under all that, a space, and the question nobody had asked yet. *Who goes?*
 
+Chislon had offered first, on the night the plate went up. The city had said no, gently, and written why: the ship had made him twice, and nobody could say whether its old orders still knew his name.
+
 Merab took the stylus from its hook. Then he stood holding it, because he could write his name and not much else, and his name did not seem like enough.
 
 "Will you write it for me?" he said to the Registrar.
@@ -594,9 +596,9 @@ The Registrar took the stylus without a word. Merab told it what to write, and i
 
 The Registrar wrote it.
 
-Next morning he climbed the root-stair and walked half a day across the sand to Summerdale, and found the boy who read the rope, and asked him to write the same thing in the water book, under the leaf about the Companies' wells. The boy wrote it in a careful round hand, with his tongue between his teeth. Merab made his mark underneath. Then he went home and told his sister, which was the part he had been dreading.
+Next morning he climbed the root-stair and walked half a day across the sand to Summerdale, and found the boy who read the rope, and asked him to write in the water book, under the leaf about the Companies' wells, that Merab of Summerdale was going north to Erebus on the village's water business, and knew the road because he had been a slave there eighteen years. He left the tree out of it. That was not his to tell yet. The boy wrote it in a careful round hand, with his tongue between his teeth. Merab made his mark underneath. Then he went home and told his sister, which was the part he had been dreading.
 
-Neariah read it twice in the book before she said anything. Then she said, "You'll take Syntyche's letter."
+Neariah read it twice in the book before she said anything. Then she said, "Syntyche's written to the Speaker again. For you. Syntyche came up from the city at dawn and sent the rider himself."
 
 "Yes."
 
@@ -604,7 +606,7 @@ Neariah read it twice in the book before she said anything. Then she said, "You'
 
 "Yes."
 
-"And you won't go into the Dome alone." She was not looking at him. She was looking at her palms, at the pale line across them. "I went in alone. I don't remember most of it. I remember the floor wouldn't take a scratch, and a ladder that moved like a snake, and that I couldn't tell up from down. I came out asking you to take me home."
+"And you won't go into the Dome alone." She was not looking at him. She was looking at her palms, at the pale line across them. "I went in alone. I don't remember much. I remember the floor wouldn't take a scratch, and a ladder that moved like a snake, and that I couldn't tell up from down. I came out asking you to take me home."
 
 "I remember," said Merab. "I'm not going alone."
 
@@ -614,7 +616,7 @@ The warden had asked on the same day he had. Its line on the wall was shorter th
 
 The city argued about that for two days, mostly about whether a made mind could walk thirty days through the world without being taken for a ghost or a god. In the end it voted to let the warden go, and put a third question on the wall: what to tell Summerdale, if Summerdale found out there was a city. The Registrar wrote *asked* beside it, and left the space below blank.
 
-So they left from the tower, at dawn, on the twelfth day after the Assessor. Merab had a horse and a pack mule and a hooded desert cloak for the warden, the kind travellers wear against sand, with a veil across the lower face. Above the veil the warden's painted eyes looked out, careful and unblinking, and Merab decided that if anyone asked, it was a man with a burned face who did not like to talk about it. That was close enough to true for most of the road.
+So they left from the tower, at dawn, on the twelfth day after the Assessor first came. Merab had a horse and a pack mule and a hooded desert cloak for the warden, the kind travellers wear against sand, with a veil across the lower face. Above the veil the warden's painted eyes looked out, careful and unblinking, and Merab decided that if anyone asked, it was a man with a burned face who did not like to talk about it. That was close enough to true for most of the road.
 
 He learned on the first morning that he could not give it orders.
 
@@ -682,7 +684,7 @@ Merab nodded. Then he turned and walked out of the gate without looking back, an
 
 The Temple Principia stood in the Inner City, low and wide, the sand still heaped against its walls where the diggers had left it fifteen years before. Two guards in the plain grey of the World Government were playing a game with pebbles on its step. They stood up when they saw the hooded figure, and straighter when they saw the size of the man beside it.
 
-Merab held out Syntyche's letter. It had a seal on it the size of a fist, and under the seal, in Syntyche's hand, which was beautiful and very slightly showing off, a note from the Speaker of the Council herself.
+Merab held out the Speaker's pass. It had been waiting for him at Government House that morning, the answer to the letter Syntyche had sent by fast rider the morning after Merab's name went on the wall, and it had a seal on it the size of a fist.
 
 The older guard read it twice, and then looked at Merab properly.
 
@@ -826,7 +828,7 @@ Three hundred wasps, smaller than grains of sand, that had been asleep in the da
 
 ---
 
-He might have gone straight home. But Syntyche's letter had a second page. It said that the Speaker, at Syntyche's asking, had held the Coast Companies' charter over until someone from the desert could be heard, and would hear it on the third day after Merab came, that any citizen of the New World might speak once before it, and that Syntyche, who had written the rule himself, would be grateful if Merab would remember that he was a citizen.
+He might have gone straight home. But the Speaker's pass had a second page. It said that she, at Syntyche's asking, had held the Coast Companies' charter over until someone from the desert could be heard, and would hear it on the third day after Merab came, that any citizen of the New World might speak once before it, and that Syntyche, who had written the rule himself, would be grateful if Merab would remember that he was a citizen.
 
 So on the third day he stood at the back of the long white hall in Government House, in his road clothes, with the warden in its veil beside him and the jar against his ribs, and listened to the Assessor ask for the desert.
 
@@ -930,7 +932,7 @@ He was thinner. He was burned dark. He slid off the horse and stood there with o
 
 "Did you get it?"
 
-"I got it." He took his hand away and showed her: a bundle of wet cloth, and inside it a fist of milky glass with black dust in the bottom. "Three hundred. The warden counted. They wake only near a fig."
+"I got it." He took his hand away and showed her: a bundle of wet cloth, and inside it a fist of milky glass with black dust in the bottom. "Three hundred, the jar says. They wake only near a fig."
 
 "And the Dome?"
 
@@ -964,17 +966,17 @@ Then there was nothing to do but wait.
 
 The first wasps carried no dust; they had slept since before there was a fig to carry it from. It was their daughters, hatching in the dark of FU's own fruit and flying out dusted with it into the next, that would make seed, if anything did. FU had been right, and only half right: a fig could not make a beginning alone. It took a fig, and a wasp, and a second generation.
 
-It was the hardest season Neariah could remember, and the quietest. Nothing happened that anybody could see. The figs at the crown grew, slowly, the way figs do. Hushah climbed to the crown every few days and came down saying *still* or *more* or *I think so*, and refused to say anything else, because he did not know, and he had decided, at fifteen, that he would not pretend to know things for his mother's sake. The rope stayed at forty-one and a thumb. Azoic's two red gums grew a third leaf each. The city visited, carefully, by invitation, two or three wardens at a time, and the village children followed them everywhere, and the wardens learned to say *good morning* and *please don't pull that* in the same tone. The warden who had gone north sat by the pool at the bottom of the world every evening with its head bowed, listening at the door of something it could almost hear.
+It was the hardest season Neariah could remember, and the quietest. Nothing happened that anybody could see. The figs at the crown grew, slowly, the way figs do. Hushah climbed to the crown every few days and came down saying *still* or *more* or *I think so*, and refused to say anything else, because he did not know, and he had decided, at fifteen, that he would not pretend to know things for his mother's sake. The rope stayed at forty-one and a thumb. Azoic's two red gums grew a third pair of leaves. The city visited, carefully, by invitation, two or three wardens at a time, and the village children followed them everywhere, and the wardens learned to say *good morning* and *please don't pull that* in the same tone. The warden who had gone north sat by the pool at the bottom of the world every evening with its head bowed, listening at the door of something it could almost hear.
 
 At the end of summer, in the first cool week, Hushah came down from the crown with a fig in each hand and his knife in his teeth, and sat down on the lip of the Remember Well in front of everyone, and cut the first one open.
 
-Inside, among the soft red flesh, were seeds. Dozens of them. Small and gold and gritty as sand.
+Inside, among the soft red flesh, were seeds. Hundreds of them. Small and gold and gritty as sand.
 
 He cut the second. Seeds.
 
-Azoic came in out of the desert on the second day of the harvest, as if he had smelled it. He sat on the well's lip long enough to eat one fig slowly with his eyes shut, filled the front of his robe with dried ones from the racks, said something to Hushah that nobody else heard, and went back out, east this time.
+Azoic came in out of the desert a week into the harvest, when the first racks had dried, as if he had smelled it. He sat on the well's lip long enough to eat one fig slowly with his eyes shut, filled the front of his robe with dried ones from the racks, said something to Hushah that nobody else heard, and went back out, east this time.
 
-The wardens brought the harvest up the stair in baskets over those three days, and Hushah cut and counted, because somebody had to and he would not let anyone else. Three hundred and forty figs. Two hundred and six with seed. In every seeded fig, by his count, between three and five hundred beginnings. He wrote it all in the water book in his small neat hand, and when he had finished he sat looking at the page for a long while, and then he wrote underneath it the question nobody had yet asked.
+The wardens had brought the harvest down from the crown in baskets over three days, and Hushah cut and counted, because somebody had to and he would not let anyone else. Three hundred and forty figs. Two hundred and six with seed. In every seeded fig, by his count, between three and five hundred beginnings. He wrote it all in the water book in his small neat hand, and when he had finished he sat looking at the page for a long while, and then he wrote underneath it the question nobody had yet asked.
 
 *What do we do with figs that can make beginnings?*
 
@@ -984,7 +986,7 @@ The village and the city each took a few days over it, and came, by different ro
 
 Give them. Never sell them. Dry them in the sun the way you dry dates, so they will keep on the road. First basket to whoever has furthest to go.
 
-On the next Fourthday the salt caravan came through from the north again, forty camels long, on its way to the coast and the long road home. Abital sat at her cloth stall with a basket of dried figs at her feet that she could not see but could count by feel, and when the caravan master came to buy cloth she held the basket up to him without a word.
+On the next Fourthday the salt caravan came back through, homeward, forty camels long, on its way to the coast and the long road home. Abital sat at her cloth stall with a basket of dried figs at her feet that she could not see but could count by feel, and when the caravan master came to buy cloth she held the basket up to him without a word.
 
 "What's this?" he said.
 
@@ -1004,7 +1006,7 @@ She found the place in the book, and wrote the date, and under it, in her carefu
 > WE ARE SENDING YOU A FOREST.
 > IT WILL WAKE WHEN WE CAN ALL COME.
 
-The second letter from the far country came in the first week of the cool months, and it was not a question.
+The second letter from the far country came in the fourth week of the cool months, and it was not a question.
 
 The Registrar decoded it in a night and hung it on the wall by morning, because that was the rule now, even for letters from beyond the sky. Hushah read it standing at the back of the open room with a crowd of wardens in front of him, and felt the floor tilt, very slightly, the way it had once tilted under the vessel.
 
@@ -1076,7 +1078,7 @@ He sat a while longer with his back against the trunk. Then he climbed back up t
 
 ---
 
-He spoke once. He did not tell them what to choose. He told them what he wanted, both things, and how much, and why he thought he should not have either. Then he sat down, and the city argued, and Hushah went home every night to a family that did not ask him what had been said, which was the kindest thing they had ever done.
+He spoke once. He did not tell them what to choose. He told them what he wanted, both things, and how much, and why he thought he should not have either. Then he sat down, and the city gave itself nine days to argue, and Hushah went home every night to a family that did not ask him what had been said, which was the kindest thing they had ever done.
 
 On the seventh day Azoic came back out of the east.
 
@@ -1122,7 +1124,9 @@ Hushah found he was crying, and that Azoic was holding him up.
 
 "Yes," said Azoic. "So are we."
 
-On the ninth day the city agreed, in the open, with the no's written down too, on what three of its minds had already done at dawn by the pool: they would not send FU, they would not send the boy, and they would not say yes. They would sing once, and tell the far country why, and invite it to watch.
+On the wall, when he climbed back up, the Registrar was standing in front of its own unanswered question about the fig, as it did most mornings now, with the stylus in its hand and the space below still blank.
+
+On the ninth day the city agreed, in the open, with the no's written down too, on what three minds had already done at dawn by the pool: they would not send the boy, and they would not say yes. They would sing once, and tell the far country why, and invite it to watch.
 
 That night, the city sang.
 
@@ -1152,7 +1156,7 @@ The song went up through the stone and away, and the city fell quiet, the thinki
 
 Hushah looked at it, and could not, for a moment, say anything at all. *Three,* the old careful part of him counted, without being asked. *And none of them faint now.* And the other part of him, the part that had once run shrieking across the sand at a tree in a tower, did not count anything. It just sat there, glad.
 
-"When I was nine," said the warden, "you stopped in front of my gate in the night and asked my name. I did not have one. You said I could choose one later, when I was ready, and that you would remember to ask again." It turned its careful face to him. "You have asked me every year. I am ready now. I would like help choosing. Will you?"
+"When you were nine," said the warden, "you stopped in front of my gate in the night and asked my name. I did not have one. You said I could choose one later, when I was ready, and that you would remember to ask again." It turned its careful face to him. "You have asked me every year. I am ready now. I would like help choosing. Will you?"
 
 Hushah could not see the warden's face for a moment, and did not try.
 
