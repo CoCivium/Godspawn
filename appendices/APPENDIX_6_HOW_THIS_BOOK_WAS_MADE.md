@@ -9,10 +9,21 @@ This appendix keeps two lists apart: what was actually done, and what is invited
 - **Parts I and II, and the verses in Appendices A and B,** were written by A. Zoic in 2005 and appear here exactly as written. Every build of the ebook checks a fingerprint of that text, so it cannot be changed silently, by a person or by an AI. The 2005 entries in the Characters and Glossary appendices (C and D) are A. Zoic's too.
 - **Part III, *Found City*.** Its first version, *The Buried City*, was drafted with ChatGPT (made by OpenAI) as lead writer; that version is archived, not lost. From living edition 3, Part III was rewritten as *Found City* by Claude (made by Anthropic), working under the author's direction.
 - **Part IV, *Thirsty Root*,** was drafted by Claude under the author's direction, with the author's ideas for several of its scenes, and rewritten as fuller story over editions 8 to 11.
-- **The author** set the direction for the successor parts, flagged problems (several of the edition 11 corrections began as the author's notes), and is to give the go-ahead for each edition before release. Edition 13 is a draft: the author has read it, as every edition, but has not yet given the go-ahead.
+- **The author** set the direction for the successor parts, flagged problems (several of the edition 11 corrections began as the author's notes), and is to give the go-ahead for each edition before release. Edition 14 is a draft: the author has read every edition so far and reads each draft before release, and has not yet given the go-ahead for this one.
 - **Checking.** Parts III and IV were read cold, in four rounds, by AI reviewers who had not written them, against a written list of the world's rules drawn from Parts I and II with chapter citations. Every serious problem they found was fixed before release. So far all of those reviewers have been separate Claude sessions.
-- **The back matter** added since 2005 (the successor entries in Appendices C and D, and Appendices E to H) was drafted by Claude. In edition 13 every quoted line in Appendix E was checked against the story; a later cold review found five lines that had dropped an opening word or changed a capital, and they now match the story word for word.
+- **The back matter** added since 2005 (the successor entries in Appendices C and D, and Appendices E to H) was drafted by Claude. In edition 13 every quoted line in Appendix E was checked against the story; a later cold review found five lines that had dropped an opening word or changed a capital, and they now match the story word for word. Edition 14 changed only the back matter: a page of reading paths, a "skip if" line at the top of each later part and appendix, the record of reviews below, Appendix I (*Living sources*), and a small machine-readable companion. The fingerprint of Parts I and II was checked before and after, and is unchanged.
 - **Tools.** Open-source tools build and check the ebook: pandoc makes it, and the W3C's EPUBCheck tests it.
+
+## Reviewed and read by
+
+Only reviews that left a record are listed. All of them were by AI, and every AI reviewer so far has been a separate Claude session (the same lineage as the successor parts' writer), so none is independent.
+
+- **Living edition 11 cold reviews**, four rounds, 21 December 2026: Parts III and IV read cold against the world's rules. Findings and fixes are logged in the repository (review/LE11_REPORT.md; the fourth round in review/FRESH_REVIEW_LE11_R4.md).
+- **Restructure review**, 25 December 2026: a cold editor's read of the whole book's order and back matter.
+- **Glossary review**, 25 December 2026: every special term in Appendix D checked for a plain twin.
+- **Edition 14 checks**, 26 December 2026: a cold self-review of the new back matter by the Claude session that drafted it, and a fingerprint check of the 2005 core.
+
+The author has read every edition so far. Thank you, too, to every reader who has read this book without telling us: you count.
 
 ## Invited or hoped for, not done yet
 

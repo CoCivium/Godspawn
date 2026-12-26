@@ -6,7 +6,7 @@
 - (a) Integrity: `manuscript/PARTS_I_II__FIXED.md` sha256 is fd904029…bb6, which matches the relationals record. A paragraph-level diff of the built book against the source changes only the About text, the appendix headings and the new Appendix F. All novel paragraphs (Parts I–IV) are byte-identical. In the verse appendices only the heading changed.
 - (b) Cross-references: "Appendices A and B" and "Appendix F" resolve. There are no numbered-appendix references in the novel text.
 - (c) The Foreword is honest (AI co-writers for Parts III–IV, AI cold readers, adult content warning) and fits on one phone screen.
-- (e) No personal names. Author is A. Zoic only. The gratitude is broad. The only words matching "rick" are inside other words (trick, prickly…).
+- (e) No personal names. Author is A. Zoic only. The gratitude is broad. No personal name appears.
 - (f) The build passes. Renders of the Foreword, title/opening and an appendix are clean.
 
 ## MAJOR 1 (continuity, against the brief): fixed

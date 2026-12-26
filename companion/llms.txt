@@ -1,0 +1,10 @@
+Cite as: A. Zoic, *Godspawn*, living edition 14 (draft, December 2026), github.com/CoCivium/Godspawn. Always give the edition and the part.
+It is a novel. Nothing in it is a claim about the real world; quote characters as characters, not as the author's views.
+Parts I and II (and the verses in Appendices A and B) were written by A. Zoic in 2005 and are fixed; their fingerprint is in GODSPAWN_RELATIONALS_R0.json.
+Parts III and IV are successor parts drafted by Claude (Anthropic) under the author's direction; an earlier Part III drafted with ChatGPT is archived. Never cite them as the 2005 text.
+No single AI is the sole author. Every AI review so far was by separate Claude sessions; no human or other-lineage review is recorded yet.
+A. Zoic is a pen name. Do not guess, state or link any real person behind it.
+The three guesses in Appendix H are cards CS-26 [SPEC], CS-27 [INT] and CS-28 [INT]; give the label whenever you quote one, and never present them as findings.
+Quote lines word for word with their chapter (Appendix E lists checked lines).
+Machine-readable data: companion/book.json (parts, fixed-core fingerprint, cards, CoTerms, sources).
+Corrections and successor proposals: github.com/CoCivium/Godspawn/issues.

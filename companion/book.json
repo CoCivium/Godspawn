@@ -1,0 +1,128 @@
+{
+ "title": "Godspawn",
+ "subtitle": "Living edition: Parts I to IV",
+ "author": "A. Zoic (pen name)",
+ "form": "novel (adult readers: war, violence, slavery, hard questions of faith)",
+ "edition": "living edition 14",
+ "edition_status": "draft, December 2026; back matter only changed; author's go-ahead pending",
+ "source": "https://github.com/CoCivium/Godspawn",
+ "fixed_core": {
+  "file": "manuscript/PARTS_I_II__FIXED.md",
+  "written": "2005",
+  "sha256": "fd904029a930b6c539827d35d1d0243a9759c07d3d82b5065870614a6ce11bbb",
+  "policy": "HUMAN_TOUCH_PROTECTED: no AI mutation, ever",
+  "checked_unchanged_in_edition_14": true
+ },
+ "parts": [
+  {
+   "part": "I",
+   "title": "Angel Falling",
+   "status": "fixed, human-written 2005"
+  },
+  {
+   "part": "II",
+   "title": "Warlord Rising",
+   "status": "fixed, human-written 2005"
+  },
+  {
+   "part": "III",
+   "title": "Found City",
+   "status": "successor part, drafted by Claude under the author's direction (first version, The Buried City, drafted with ChatGPT, archived)"
+  },
+  {
+   "part": "IV",
+   "title": "Thirsty Root",
+   "status": "successor part, drafted by Claude under the author's direction"
+  }
+ ],
+ "labels": {
+  "[SPEC]": "speculation: cannot be shown wrong as stated",
+  "[INT]": "interpretation: a reading, never counted as evidence",
+  "[HYP]": "hypothesis with a stated test (none in this book yet)",
+  "[EST]": "established (not used in this book)"
+ },
+ "cospeculation_cards": [
+  {
+   "id": "CS-26",
+   "question": "What if our evolutionary path was to learn to make a shiny man?",
+   "label": "SPEC",
+   "note": "It cannot be shown wrong: it is a question about purpose, not fact. The verse is fixed; the card is reread at every living edition."
+  },
+  {
+   "id": "CS-27",
+   "question": "Is a hundred copies of one mind only one mind, louder?",
+   "label": "INT",
+   "note": "never counted as evidence. As a claim it would fail if copies of one model, run apart, made errors as independent as those of different models. Reread at every living edition."
+  },
+  {
+   "id": "CS-28",
+   "question": "Do things that are won tend to get lost again, while things that are asked get asked again?",
+   "label": "INT",
+   "note": "a character's reading, not a finding. Its testable form would fail if arrangements imposed by winning proved as lasting as ones agreed by asking, in comparable cases; that has not yet been checked against the research. Reread at every living edition."
+  }
+ ],
+ "coterms": [
+  {
+   "term": "CME",
+   "entry": "*communal mind-share environment*: a mind-space, made for a while, in which minds share and work on the same thoughts. Made minds can share one; of the born, only Hushah."
+  },
+  {
+   "term": "CoCivium",
+   "entry": "*the open project that publishes this edition*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly."
+  },
+  {
+   "term": "CoScendence",
+   "entry": "*rising together without becoming one*: Hushah's word for minds that rise together while each stays itself."
+  },
+  {
+   "term": "FU (Ficus Unbound)",
+   "entry": "*the fig-mind*: the fig-mind at the heart of the buried city; grown, not made or born (elsewhere in CoCivium: FU is also CoCivium's open-source helper, called a proto-IA, that runs on people's own computers)."
+  },
+  {
+   "term": "Golden Braid",
+   "entry": "*minds woven together*: born, made and grown minds woven together, each strand still itself, the rope stronger than any one of them (elsewhere in CoCivium: CoGoldenBraid+, also a braid of supply, demand and G_dSide)."
+  },
+  {
+   "term": "IA",
+   "entry": "*Intelligent Alien*: a mind not shaped like a human one. CoCivium's own FU helper (not the fig-mind) is called a proto-IA: an early step toward one."
+  }
+ ],
+ "sources": [
+  {
+   "name": "The book's repository and change log",
+   "note": "Every edition, every change and every review record, with the fingerprint check that guards Parts I and II.",
+   "live": "https://github.com/CoCivium/Godspawn",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/Godspawn"
+  },
+  {
+   "name": "The world's rules",
+   "note": "The written list of facts from Parts I and II, with chapter citations, that every successor part is checked against. Successor writers start here.",
+   "live": "https://github.com/CoCivium/Godspawn/blob/main/review/WORLD_RULES.md",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/Godspawn/blob/main/review/WORLD_RULES.md"
+  },
+  {
+   "name": "The first Part III, *The Buried City*",
+   "note": "Drafted with ChatGPT as lead writer, replaced by *Found City* in living edition 3, and kept, not lost.",
+   "live": "https://github.com/CoCivium/Godspawn/tree/main/successors/archive",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/Godspawn/tree/main/successors/archive"
+  },
+  {
+   "name": "The successor parts' rules and log",
+   "note": "How a new part is proposed, reviewed and released, and what each living edition changed.",
+   "live": "https://github.com/CoCivium/Godspawn/blob/main/successors/README.md",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/Godspawn/blob/main/successors/README.md"
+  },
+  {
+   "name": "CoCivium's shared list of guesses",
+   "note": "The three guesses in Appendix H (cards CS-26 to CS-28) sit on CoCivium's list of CoSpeculations, each with its label, what would show it wrong, and when it is looked at again.",
+   "live": "https://github.com/CoCivium/CoCivium",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CoCivium"
+  }
+ ],
+ "credits": {
+  "author": "A. Zoic",
+  "successor_drafting": "Claude (Anthropic); Part III v0.16 drafted with ChatGPT (OpenAI), archived",
+  "reviews": "All AI reviews so far by separate Claude sessions; no other-lineage or human review yet (Appendix F)",
+  "open_credit": "No single AI is the sole author; credit is left open."
+ }
+}

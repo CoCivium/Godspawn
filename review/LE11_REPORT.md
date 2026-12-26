@@ -7,7 +7,7 @@
 - `repo/successors/README.md`: Living Edition 11 entry added.
 
 **New files:**
-- `/home/claude/gs/WORLD_RULES.md`
+- `WORLD_RULES.md` (now review/WORLD_RULES.md)
 - this report
 
 **Untouched:**

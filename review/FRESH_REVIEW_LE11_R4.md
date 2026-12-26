@@ -1,7 +1,7 @@
 # Godspawn LE11 candidate: fresh cold review, round 4
 
 **Reviewer:** independent fiction editor, first reading of this novel.
-**Read:** `repo/README.md`, `repo/successors/README.md`, `WORLD_RULES.md` (it is at the top of `/home/claude/gs/`; there is no `review/` folder), `repo/successors/PART_III.md` and `PART_IV.md` in full. In `repo/manuscript/PARTS_I_II__FIXED.md` I checked every Part I and II fact that Parts III and IV rely on: where Chislon was hatched, the Dome sequence in B9, Merab in Cicero's yard (B2), the Westgate army, the massacre in A12 and A13, the frozen lake, and the Temple being dug out. No earlier review or report files were opened.
+**Read:** `repo/README.md`, `repo/successors/README.md`, `WORLD_RULES.md` (it was at the top of the working folder; there was no `review/` folder), `repo/successors/PART_III.md` and `PART_IV.md` in full. In `repo/manuscript/PARTS_I_II__FIXED.md` I checked every Part I and II fact that Parts III and IV rely on: where Chislon was hatched, the Dome sequence in B9, Merab in Cicero's yard (B2), the Westgate army, the massacre in A12 and A13, the frozen lake, and the Temple being dug out. No earlier review or report files were opened.
 **Verdict: SHIP.** No critical or major issues. There are nine minor ones, listed below. All are optional polish.
 
 ---

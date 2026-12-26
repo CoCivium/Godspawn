@@ -37,7 +37,39 @@ def part3():
 
 # The one-page Foreword comes first, so the novel's opening scene (in the fixed
 # core's front matter) runs straight on into Part I without an interruption.
+# Living edition 14 (design rule 24): one page of reading paths right after the contents page.
+PATHS = """# Reading paths
+
+*Godspawn* is long: about 210,000 words. Here are three ways in.
+
+**15 minutes.** Read the opening scene, headed *Godspawn*, and the first chapter of Part I, *A1: Deadly Gods* (about 2,500 words together). Then turn to Appendix A and read *Shiny Man*, a short verse from 2005. You will have met Azoic, the android storyteller who cannot remember his past, standing alone before an army that worships machines as gods. And you will have the question the whole book asks: what if our path was to learn to make a shiny man?
+
+**An evening.** The opening and the first four chapters of Part I, to the end of *A4: New Life* (about 22,000 words). By then you know Azoic, Chislon and Neariah, the desert and the seedships, and whether this book is for you. The Characters appendix (C) helps you keep the names straight without giving the story away.
+
+**All of it.** Parts I and II are the novel as written in 2005, unchanged. Parts III and IV are later successor parts, written with AI under the author's direction. Read them in order: each part stands on everything before it.
+"""
+
+SKIP = {
+    "# Part III: Found City": "*Skip if you want only the 2005 novel. Parts I and II end the original story; Part III and after were written later, with AI, under the author's direction.*",
+    "# Part IV: Thirsty Root": "*Skip if you are reading for the author's story alone. From here, successor writers carry it on (the note below says how).*",
+    "# Appendix C. Characters": "*Skip if you are still reading Part I. Some entries give away what happens later.*",
+    "# Appendix D. Glossary": "*Skip if you would rather meet the words in the story first.*",
+    "# Appendix E. Lines Worth Carrying": "*Skip if you have not finished Parts III and IV. These lines are quoted from them.*",
+    "# Appendix F. How this book was made": "*Skip if you only want the story. This is the record of who wrote what, and who has checked it.*",
+    "# Appendix H. For reading groups": "*Skip if you have not finished the book. The questions give away the whole story.*",
+    "# Appendix I. Living sources": "*Skip if you are here for the story. This is a list of where to check the book's history.*",
+}
+
+
+def skip_lines(t):
+    for h, line in SKIP.items():
+        assert t.count("\n" + h + "\n") == 1, h
+        t = t.replace("\n" + h + "\n", "\n" + h + "\n\n" + line + "\n", 1)
+    return t
+
+
 parts = [
+    PATHS,
     rd("manuscript/00_ABOUT_THIS_EDITION.md"),
     "# Godspawn\n\n" + front.strip() + "\n",
     body,
@@ -62,5 +94,5 @@ cover-image: cover/cover.jpg
 book = "\n\n".join(p.strip() + "\n" for p in parts)
 # every heading needs a blank line before it, or it is read as ordinary text
 book = re.sub(r"([^\n])\n(#{1,6} )", r"\1\n\n\2", book)
-out.write_text(meta + book, encoding="utf-8")
+out.write_text(meta + skip_lines(book), encoding="utf-8")
 print(out, len(out.read_text(encoding="utf-8")), "chars")
