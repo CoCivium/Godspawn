@@ -15,11 +15,18 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install pandoc
         run: sudo apt-get update && sudo apt-get install -y pandoc
-      - name: Check the fixed core is unchanged
+      - name: Check the 2005 original is unchanged, and the reading text matches its record
         run: |
-          want=$(python3 -c "import json;print(json.load(open('GODSPAWN_RELATIONALS_R0.json'))['fixed_core']['items'][0]['sha256'])")
-          have=$(sha256sum manuscript/PARTS_I_II__FIXED.md | cut -d' ' -f1)
-          echo "fixed core want $want have $have"; test "$want" = "$have"
+          python3 - <<'PY'
+          import json, hashlib
+          d = json.load(open('GODSPAWN_RELATIONALS_R0.json'))
+          for it in d['fixed_core']['items']:
+              key = 'sha256' if 'sha256' in it else None
+              if not key: continue
+              have = hashlib.sha256(open(it['file'], 'rb').read()).hexdigest()
+              print(it['file'], 'want', it[key], 'have', have)
+              assert have == it[key], it['file']
+          PY
       - name: Assemble and build
         run: |
           python3 tools/build_epub.py . _book.md

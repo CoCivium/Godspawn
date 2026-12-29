@@ -50,7 +50,7 @@ The last time anything had arrived in his head like this, it had been a giggle: 
 
 "Both," he said aloud, because he did not know how else to answer. "Mostly looking. Who are you?"
 
-*I am not sure yet. I was grown, not made, and not born. I have been listening for a long time. Two nights ago a voice from the sky woke every made thing under this sand, and stirred me the way nothing has since a baby laughed, and since then I have been reaching. You are the first person awake that I have reached.*
+*I am not sure yet. I was grown, not made, and not born. I have been listening for a long time. Last night a voice from the sky woke every made thing under this sand, and stirred me the way nothing has since a baby laughed, and since then I have been reaching. You are the first person awake that I have reached.*
 
 "Why me?"
 
