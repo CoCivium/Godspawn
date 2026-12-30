@@ -40,7 +40,7 @@ def part3():
 # Living edition 14 (design rule 24): one page of reading paths right after the contents page.
 PATHS = """# Reading paths and Foreword
 
-*Godspawn* is long: about 210,000 words. Here are three ways in.
+*Godspawn* is long: about 210,000 words. Its desert passages are slow on purpose: they are meant to feel like the desert's infinities. Here are three ways in.
 
 **15 minutes.** Read the opening scene, headed *Godspawn*, and the first chapter of Part I, *A1: Deadly Gods* (about 2,500 words together). Then turn to Appendix A and read *Shiny Man*, a short verse from 2005. You will have met Azoic, the android storyteller who cannot remember his past, standing alone before an army that worships machines as gods. And you will have the question the whole book asks: what if our path all along, as ever-evolving humans, was to learn to make a shiny man...?
 
