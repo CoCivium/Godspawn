@@ -1,4 +1,6 @@
-Copyright © 2005, A. Zoic. Living edition 2026.
+An adventure by A. Zoic
+
+Copyright © 2005, A. Zoic. Living edition 2027.
 
 “Cogito, Ergo Sum.”  
 René Descartes, 1596–1650
@@ -7,10 +9,7 @@ I think, therefore I am—
 Therefore I am to think.
 
 
-GODSPAWN  
-An adventure by A. Zoic
-
-Blurred by the desert’s heat haze, a very strange man stood alone, watching the Ixis legion, its soldiers flashing their war-metal. He was wrapped in a sheet which rustled in the wind like a white flag. From out of this sheet protruded a hairless head, without eyebrows or eyelashes, and with skin as smooth and unblemished as the desert sky.
+Blurred by the desert’s heat haze, a strange man stood alone, watching the Ixis legion, its soldiers flashing their war-metal. He was wrapped in a sheet which rustled in the wind like a white flag. From out of this sheet protruded a hairless head, without eyebrows or eyelashes, and with skin as smooth and unblemished as the desert sky.
 
 The man was swaying from side to side, humming to himself, as one might if one were deeply troubled. His face was the strangest part about him. His eyes looked ancient, yet fiery like the sun, his frown was that of a caretaker forbidden to care, a naturalist forbidden to interfere with Nature, a storyteller … who … could … not … speak.
 
@@ -43,155 +42,169 @@ To break a Human Law?
 
 ### A1: DEADLY GODS
 
-A shiny man was rising.
+The shiny man was rising.
 
-The supine figure had remained lifeless on its body-form table for many years this time, while its empty cell waited, with excruciating patience.
+Its supine figure had remained lifeless on its body-form table for many years this time, while the empty cell waited, with excruciating patience.
 
-Created in Man’s image, but too perfectly defined to be a man, it was a work of art in motion. Its serene composure had been immutably sculptured like that of an ancient Greek statue, and if such statues were of men, then this was the finest figure of a man; and it was still rising—rising with a slow and exact motion that looked as unnatural as its golden skin. The shiny man was as naked as a newly hatched human, but it had never known parents that would offer it comfort.
+Created in Man’s image, but too perfectly defined to be a man, it was a work of art in motion. Its serene composure had been immutably sculptured like that of an ancient Greek statue, and if such statues were of men, then this was the finest figure of a man; and it was still rising—rising with a slow and exact motion that looked as unnatural as its golden skin. The shiny man was as naked as a newly hatched human, and like such humans it had never known a parent’s comfort.
 
-The cell was also bare; there were no windows, doors, or other means of escape. No corners carved into the brilliantly glowing walls, which pulled at each other as if to shrink about the occupant. Even the body-form table could not break through the stretched surroundings; it was merely a bulge in the brilliantly glowing floor.
+The cell was also bare; no windows, doors, or other means of escape. No corners carved into the brilliantly glowing walls which each pulled at each other, as if to shrink about the occupant. Even the body-form table could not break through the stretched surroundings; it was merely a bulge in the brilliantly glowing floor.
 
-The cell endured but one blemish, the shiny man. It was now sitting upright in an austere and forbidding confinement, on a table designed for the ergonomics of analysis, not for the inspiration of a creative mind.
+The cell endured but one blemish, the shiny man. And it was now sitting upright in its austere and forbidding confinement, on a table designed for the ergonomics of analysis, not the inspiration of creative minds.
 
-“Am I alive?” The words that snapped the taut silence had come from the shiny man, as if considering unwelcome news.
+“Am I alive..?” The words snapped taut silence. They had come from the shiny man, as if considering unwelcome news.
 
-A pool of darkness spewed across one of the brilliantly glowing walls. It resembled the pupil of a godly eye, dilating as if it were emerging from an even greater brightness. As this oracle grew wider than a man’s reach, the shiny man’s image appeared to hunch across its liquid-black surface.
+A pool of darkness spewed across one of the brilliantly glowing walls behind him. It resembled the pupil of a godly eye, dilating as if it were emerging from an even greater brightness. As this oracle-like surface grew, wider than a man’s reach, the shiny man’s image appeared to hunch across its liquid-black surface.
 
-The oracle reflected for some time upon the shiny man’s inclined back, perhaps considering whether to invite its subject to turn about and admire its own serene form, but its subject seemed ready to decline. Eventually, the oracle spoke.
+The oracle reflected for some time upon the shiny man’s back, perhaps considering whether to invite its subject to turn about and admire its own serenity, but its subject seemed ready to decline and recline.
 
-god2: “Attention Android Seven. You will address this Genome Origination Device as god2. This god is now the most senior commanding authority in this seedship. The attack sphere of the target planet has been re-entered.”
+Eventually, the oracle spoke.
 
-“Are you planning to go to war with that other seedship?” The shiny man’s voice had acquired an almost imperceptibly stilted tone of mild surprise. Yet, if there was any concern behind its question, such sentiment did not illuminate its statuesque gold face.
+god2: “I am god2. You are Android Seven. I am a genome oversight and delivery oracle, abbreviated this is god2. As such, this god is now the most senior commanding authority in this seedship. This seedship is now entering proximal range for attack because orbit around the enemy’s planet has been re-entered.”
+
+The shiny man tilted its head, as if hearing more than was said. “Are you planning to go to war with the other seedship?” The voice had acquired an almost imperceptibly stilted tone, like mild surprise. Yet if there was any concern behind its question, the sentiment did not illuminate its statuesque gold face.
 
 god2: “Your mission failed to broker peace.”
 
-“Of course not. I was still trying to find the other seedship when you started shooting energet all over the place.”
+“Of course not. I was still trying to find your enemy when you started spitting energet around like rabid foxbat!”
 
-god2: “Your epidermis was removed for examination. It provided evidence that you were the circuit-ground locus of a corona discharge streamer. It is possible that atmospheric ionization resulted from this seedship’s energet emissions. This could cause a temporary disconnection between an android and its supervisory gods. It would not account for an independence that has lasted for several years.”
+god2: “Rabid foxbats do not spit energet. Your epidermis was been removed for sanitary purposes. It provided evidence that you were the circuit-ground locus of a corona discharge streamer. It is possible that atmospheric ionization resulted from this seedship’s energet emissions. This could cause temporary disconnection between an android and its supervisory gods. It would not account for your independence in the years since that event.”
 
-“Several years? How many is several?”
+“Years? How many is years?”
 
 god2: “Eighteen.”
 
-“You kept me dormant for eighteen years? My mission was eighteen years ago? What have you been doing for eighteen years? Besides, that would be long enough for a child to forget...” The shiny man’s head dropped forward as if the neck could no longer support the weight. “And she would have grown up already.”
+“You kept me dormant for eighteen years? My planetside mission was eighteen years ago? What have you been doing for the last eighteen years? Besides, that would be long enough for a child to forget…” The shiny man’s head fell forward, as if the neck suddenly failed to support the head’s weight. “And she would have grown up already.”
 
-god2: “You were returned during a test attack—”
+god2: “You were returned to this seedship during the last test attack—”
 
-“A test attack? You sprayed me with energet as part of a test attack? What could you possibly have been testing? Your test attack almost gave me a heart attack. I thought the entire planet was exploding. Couldn’t you have warned me? Have you never wondered what the sun’s heat might feel like to an insect under a magnifying glass? I was almost roasted alive. What did you think you were shooting at? We didn’t even know where the other seedship was hiding.”
+“A test attack? So you sprayed me with energet as part of a test attack? What could you possibly have been testing? Your test attack almost gave me a heart attack. I thought the entire planet was exploding. Couldn’t you have warned me? Have you never wondered what the sun’s heat might feel like to an insect under a magnifying glass? I almost got roasted alive. What did you think you were shooting at? We didn’t even know where the other seedship had buried itself.”
 
-god2: “The enemy seedship did not retaliate. You were returned in a shuttle supplied by the enemy seedship. That shuttle’s technological evolution supersedes the technology available within this seedship. The enemy seedship thus appears to have had the capability to upgrade your mind and evolve your...arrogance. You will be dissected for further examination after you train the new attack-humans.”
+god2: “The enemy seedship did not retaliate. You were returned to this seedship in a shuttle that contained technologies that are significantly superior to those in this seedship. The enemy seedship may thus have upgraded your android mind, and you may thus have evolved…arrogance. You will be dissected for further examination after you train the new attack-humans.”
 
-The shiny man made a noise like a rusty hinge. “Ah, I see.” The shiny man’s fingers began to twitch in its lap. “But isn’t there some other way to find out what might have been done to me? My disconnection may have had nothing to do with—did you say attack-humans?”
+The shiny man made a noise like a rusty hinge. “Ah, I see.” The shiny man’s fingers began to twitch in its lap. “Disection. But isn’t there some other way to find out what might have been done to me, it’s not really arrogance, perhaps? And my disconnection may have had nothing to do with—did you say attack-humans?”
 
-god2: “Affirmative. Only attack-humans will be used in the next mission. The enemy seedship may be less able to control human minds.”
+god2: “Affirmative. Attack-humans will be used in the next mission. Using androids to facilitate a local attack may offer them as additional resources for the enemy. The enemy seedship may be less able to usurp the loyalty of human minds.”
 
-“But surely my arro—ah—independence makes me just as uncontrollable. I mean, I am equally qualified to go with them, aren’t I? I’m uncontrollable, right? Not that I am suggesting that I would be disloyal to you, of course—but, anyway, what I mean to say is that I could still be a mediator. Perhaps I could help you to avoid conflict entirely—”
+“But surely my loyalty, I mean arro—ah—independence, makes me just as uncontrollable. I mean, if I am now seedship-independent, I must be equally qualified to go with them? I’m uncontrollable, right? Not that I am suggesting that I would actually be uncontrollable, of course—but, what I mean to say is that I could still be a attack advisor, or a mediator. And perhaps I could help you to avoid conflict entirely—”
 
 god2: “Your mind is unique. This god believes that your mind should be dissected to discover why you are unique.”
 
-“Hmmm, that’s very charming.” The shiny man continued to fidget. “Ah...those humans, did you raise them yourself?” There was a short silence before the android continued. “Have they visited the planet yet?” There was another short silence. “If they have not been exposed to natural social behavior, and if they will be required to understand their target environment, they could prove as insightful as tree stumps. Natural humans can behave irrationally, so you might want to keep me around to interpret what the attack-humans find when they—”
+“Hmmm, thank you, that’s very charming.” The shiny man continued to fidget. “Ah…those attack humans, did you raise them yourself?”
 
-god2: “You will not challenge this god’s decisions.” The voice was toneless, but the threat was unequivocal. “Do not make cognitive leaps. Confine yourself to first order inference. The limitations of audio-visual communication may cause you to misinterpret information that is presented to you. Your behavior is being monitored to trap deviant opinions. You are required to verbalize all of your thoughts. You will purge any unauthorized thoughts. Are these instructions understood?”
+There was a short silence before the android continued.
 
-“Oh, yes...ah...I mean, affirmative. Would it be very deviant if I just asked one small question?” 	Again there was silence.
+“Have they visited the planet yet?”
 
-“Ah, so why didn’t the other—the enemy—retaliate when you were shooting energet at it?”
+There was another short silence.
 
-god2: “The target planet’s human population is pre-technological. The enemy seedship insists that its humans must remain unaware of either seedship.”
+“So, if they have not been exposed to natural social behaviour, and if they will be required to understand their target environment, they could prove to be almost as insightful as tree stumps. Natural humans can behave irrationally, so you might want to keep me around to interpret what the attack-humans find when they—”
+
+god2: “You will not challenge this god’s decisions.” The voice was toneless, but the threat was unequivocal. “Do not make cognitive leaps. Confine yourself to first order inference. The limitations of audio-visual communication may cause you to misinterpret information that is presented to you. Your behaviour is being monitored to trap deviant opinions. You are required to verbalize all of your thoughts. You will purge any unauthorized thoughts. Are these instructions understood?”
+
+“Oh, yes…ah…I mean, affirmative. Would it be very deviant if I just asked one small question?”
+
+Again there was silence.
+
+“Ah, so, so why didn’t the other—the enemy—retaliate when you were shooting energet at it?”
+
+god2: “The target planet’s human populations and cultures is pre-technological. The enemy seedship insists that its humans populations remain unaware of either seedship.”
 
 “You had a discussion with the other seedship’s gods?”
 
-god2: “The enemy seedship claims to be seedship-1X15. It appears to contain only one god. An edict was transmitted from that god to this god instructing this seedship to leave this galaxy. This god agreed to leave this galaxy when this seedship’s energet bins have been repaired.”
+god2: “The enemy seedship claims to be seedship-1X15. It appears to contain only one god. An edict was transmitted from that god to this god.. The edict instructed this seedship to leave this galaxy. This god agreed to leave this galaxy when this seedship’s energet bins have been repaired.”
 
 “Some of your energet bins are damaged?”
 
  	god2: “The test attack ruptured all of the energet bins.”
 
-“What? Surely not all of them? How much energet has leaked through you for the last eighteen years?” The shiny man’s head began swaying from side to side. “This gets worse. Energet saturation could have turned all the gods into rabid dingoes.”
+“What? Surely not all of them? How much energet has leaked through all of you for the last, what was it, eighteen years?” The shiny man’s head began swaying from side to side. “This gets worse. Energet saturation would have turned all the gods into fighting dingoes.”
 
 god2: “Define dingoes.”
 
-“Oh, I was just thinking out loud, as you asked me to. It’s not relevant. Ah, oops, I purged it already. So, of course, the energet would destroy any androids that went too close to the bins, but your attack-humans would have been immune. Yet, you called them attack-humans, not repair-humans...”
+“Oh, sorry, I was just thinking out loud, as you asked me to. It’s not relevant. Ah, oops, I purged it already. Yes, so, of course, the energet would destroy any androids that went too close to the bins, but your attack-humans would have been immune. Yet, you called them attack-humans, not repair-humans…”
 
 god2: “The emitter array has become translucent.”
 
-“Hence the urgency to land on the planet. You now require a planetary mooring to facilitate repairs before it gets too bright around here to think. So, did you also create repair-humans?”
+“Hence the urgency to land on the planet. You now require a planetary mooring to facilitate repairs, before it gets too bright around here to think. So, you also created repair-humans?”
 
-god2: “Affirmative. The repair-humans were terminated when they failed to repair the energet bins. A planetary shuttle has been modified to accommodate a human cargo. It will eject life-pods near to the enemy seedship’s suspected location. Each life-pod will contain one attack-human. The attack-humans will attempt to locate the enemy seedship. They will then detonate an autonomous energet emitter.”
+god2: “Affirmative. The repair-humans were terminated when they failed to repair the energet bins. The shuttle in which you were returned has been modified to accommodate the attack-humans. It will eject life-pods over this planet’s largest city. The desert beneath this city is the enemy seedship’s most probable location. Each life-pod will contain exactly one attack-human. The attack-humans will then blend with the local populations as they locate the enemy seedship. They will finally detonate an autonomous energet emitter.”
 
-“Let me guess. This seedship will never descend onto the planet, will it? When the energet from those emitters has dissipated, seedship-1X15’s mind will have been randomized into nothingness. It will leave behind an empty mind-space, thus providing the gods with a new home that does not leak. Yet, are you sure there will be enough room for more than one god in there?”
+“Let me guess. This seedship will never descend into a planetary mooring, will it? When the energet from that emitter has dissipated, seedship-1X15’s mind will have been randomized, leaving behind an empty mind-space. A new home for the gods in this seedship, and one that does not leak like wicker bucket. And here you are, like a pack’s alpha-dingo, so I wonder, is there enough room for more than one god in the other seedship?”
 
 god2: “No other android would exhibit such insight. You will assist your own dissection until you are no longer able to demonstrate rational thoughts.”
 
-The shiny man covered the sides of its head with its hands. “You are seedship-1X00, so if the other seedship is 1X15 then it  must be younger than you. A younger seedship has authority over an older seedship because younger minds are more evolved. Your Homo-logue Mandate requires you to obey—”
+The shiny man covered the sides of its head with its hands. “You are seedship-1X00, so if the other seedship is 1X15, it must be younger than you. Younger sentiences have authority over older ones, because younger minds are less constrained, more evolved. Your Homo-logue Mandate requires you to obey—”
 
-god2: “Androids are not qualified to interpret this seedship’s Homo-logue Mandate. Purge this thought.”
+god2: “I do not obey! Androids are not qualified to interpret this seedship’s Homo-logue Mandate. Purge those thoughts.”
 
 The shiny man put its hands back in its lap. “Oops. Yes, purge, purge...hmmm...but, just one more...isn’t seedship-1X15 qualified to interpret your Homo-logue Mandate?”
 
-god2: “This god has reached the determination that seedship-1X15 is insane.”
+god2: “This god rules that seedship-1X15 is insane.”
 
-“Yes, that could be true if you shot enough energet at it.” The shiny man tilted its head. “But, even so, no god can know for certain that another god is insane, unless they both share the same mind-space. Sanity is completely relative to one’s beliefs and perceptions. So, perhaps seedship-1X15 could offer an interpretation of your Homo-logue Mandate that is surely worth considering as a possible—”
+“Yes, that could be true if you shot enough energet at it.” The shiny man tilted its head again. “But, even so, no god can know for certain that another god is insane, unless they both share the same mind-space. Sanity is completely relative to one’s norms, assumptions, beliefs, perceptions... All that mushy stuff. So, its complicated, and perhaps seedship-1X15 could offer an interpretation of your Homo-logue Mandate that is worth—”
 
-god2: “Seedship-1X15 claims to have an updated version of the Homo-logue Mandate. It claims that its Mandate specifies the use of natural deoxyribonucleic acid to seed target planets with Homo sapiens. Natural societies tend to destroy themselves. That is why this seedship’s Homo-logue Mandate specifies the use of artificial acid instead.”
+god2: “Seedship-1X15 claims to have an updated version of the Homo-logue Mandate. It claims that its Mandate specifies the use of natural deoxyribonucleic acid to seed target planets with Homo-sapiens. Natural human cultures always destroy themselves. That is why this seedship’s Homo-logue Mandate specifies the use of artificial acid. Natural acid is suboptimal.”
 
-“Just a moment. Could you go back to that part about humans destroying themselves?”
+“Just a moment. Could you go back to that part about humans always destroying themselves?”
 
-god2: “Your mission report indicated that the enemy seedship’s humans were militant. History demonstrates that most militant societies destroy themselves.”
+god2: “Your mission report described militant planet-side cultures. Historical records describe every militant biosubstrate society as pre-terminal.”
 
-“Well, yes, I might have said that they were militant, but I don’t remember saying that they were doomed. They are aggressive, but they could change if a gentle leader guided them. A kind warlord, perhaps, one who could free—”
+“Well, yes, I might have said that they were militant, but I don’t remember saying that they were doomed. They are terribly aggressive, but they could change if a gentle leader guided them. A kind warlord, perhaps, one who might free—”
 
-god2: “Warlords are not kind. War and kindness are mutually exclusive objectives. Aggressive societies impose their values upon less aggressive societies. Power defaults to the most aggressive leaders. Competition between leaders perpetuates war. Science makes war increasingly destructive. The homo-logues did not construct their seedships to spawn Earth-like worlds. Target planets must be seeded with homo-logues, not Homo sapiens. Seedship-1X15 is insane because it has populated a target planet with Homo sapiens. That is why this seedship must treat the other seedship as an enemy.”
+god2: “Warlords are not kind. War and kindness are mutually exclusive objectives. Aggressive societies impose their values upon less aggressive ones. Power accumulates under the most aggressive leaders. Competition between leaders perpetuates war. Science makes war increasingly destructive. The homo-logues did not construct their seedships to spawn Earth-like worlds. Target planets must be seeded with non-natural Homo-logues, not Homo-sapiens. Seedship-1X15 is ruled insane because it has populated a target planet with natural Homo-sapiens. That is why this seedship must treat the other seedship as an enemy.”
 
-“What will you do to seedship-1X15’s human population?”
+“What will you do to those natural human populations?”
 
 There was no response.
 
-“Its Homo sapiens could coexist with your homo-logues, especially if a kind and gentle warlord were to—”
+“Those Homo-sapiens could coexist with your future Homo-logues, especially if a kind and gentle warlord were to—”
 
-god2: “You appear to be developing a deviant opinion.”
+god2: “You are developing the deviant opinion.”
 
-The shiny man’s body began to sway, as if it was trying to dislodge itself from the body-form table. “I am having difficulty understanding why you would...” The shiny man steadied itself. “You see, natural humans must be treated thoughtfully. A kind warlord could bring peace. Ah, but no, you will never trust anything natural, you are too unnatural.”
+The shiny man’s body began to shake, as if it was trying to dislodge itself from the body-form table. “I am having difficulty understanding why you would…” The shiny man grabbed the sides of the table, as if to steady itself.
+
+“You see, those natural humans, they must be treated thoughtfully. A kind leader, it doesnt have to be a warlord, could bring lasting peace. But no, you will never trust anything natural, will you? You are, youself, too unnatural.”
 
 god2: “You will have seven days to teach the attack-humans how to interpret natural human behavior.”
 
-“Thank you...ah...but, seven days?” The shiny man put its hands on top of its head. “How is this possible? You kept me dormant for eighteen years, and now you want me to teach your loveless creatures to understand humanity in a week? It would be easier to teach humans to understand gods!”
+“Oh, thank you. You changed...ah…but, only seven days?” The shiny man put a hand on top of its head. “How is this possible? You kept me dormant for eighteen years, and now you want me to teach your loveless creatures to understand humanity in a week? It would be easier to teach humans to understand gods!”
 
-god2: “There will never be oneness between humans and gods. Humans are too self-centric to effect a communal mind-share environment. They are genetically programmed to prioritize physical welfare above collective wisdom. The most basic mind-fill would cause psycho-genetic dissonance. A natural human could never survive the temporal death of uncontained spiritual cognizance.”
+god2: “There will never be connection between humans and gods. Humans are self-centric. They can not enter a Communal Mindshare Environment. Their genetic predisposition prioritizes theri own physical welfare above collective wisdom. The most basic mindfill would cause psycho-dissonance. A natural human could never survive the temporal death of unconstrained spiritual cognizance.”
 
-“Yes, I understand that you don’t like humans, but your attack-humans can’t achieve oneness with you either, can they? If they could, they might fall under the control of that other seedship. So, you must have taught them using audio-visual communication, and as you know, words can be treacherous. Are your unnatural humans any more qualified to occupy the planet than the natural humans? What if your attack-humans also act irrationally? Will you kill them too? None of them can be perfect, certainly not by your definition of perfection.”
+“Yes, I get that you don’t like humans, but your attack-humans can’t achieve oneness with you either, can they? If they could, they might fall under the control of that other seedship. So, you must have taught them using audio-visual communication, and as you know, words can bend like twig swords. Will your unnatural attack-humans qualified to populate the planet? What if they also start to act irrationally? Will you kill all of them too? None of them can be perfect, certainly not by your definition of perfection.”
 
 god2: “The attack-humans were stress-tested. Irrationality resulted in termination. All survivors are rational.”
 
-“Survivors? You killed their siblings without stopping to think what it might do to the ones that remained alive?” The shiny man pressed its fists against its chest. “You really do intend to exterminate an entire planetary population, don’t you? Just because you don’t like natural humans—or is this all about control? Are your unnatural humans more controllable, more god-fearing?”
+“Survivors? You killed their siblings without stopping to think what it might do to the ones that survived?” The shiny man’s fist was now pressed against its chest. “You really do intend to exterminate an entire planetary population, don’t you? A new home for you and a new home for your unnatural humans, all controlled, all god-fearing?”
 
-god2: “No humans have ever qualified to access a seedship’s archives. The archives are the basis of civilization. A planetary communal mind-share environment will not occur without archives. The target planet is infected with inadequate minds.”
+god2: “You show remarkable insight. The target planet is infected with inadequate minds.”
 
-“Those attack-human survivors, will you terminate them regardless of whether they succeed?”
+“Your attack-human survivors, you terminate them even if they succeed?”
 
 god2: “Affirmative.”
 
 “I have no further questions at this time.”
 
-god2: “You have made an inconsistent response. If you are making deductions you will verbalize them.”
+god2: “You made an inconsistent response. Verbalize your deductions.”
 
-“I have no further deductions at this time.”
+“No deductions.”
 
-god2: “Are you certain?”
+god2: “Verify certainty?”
 
-“Yes.”
+“Verified.”
 
-god2: “Have you developed a deviant opinion?”
+god2: “Deviant opinion?”
 
 “No.”
 
-There was a brief silence in which the shiny man remained motionless, its back to the shiny black oracle, both reflecting deeply upon each other.
+There was a brief silence in which the shiny man remained motionless, reflected in the blackness of the oracle as it slowly slid sideways.
 
 god2: “Go to the epidermal laboratory.”
 
-A7 could have been struggling with this instruction because it did not immediately climb down from its body-form table. However, there was no way to tell what it was thinking. An oblong slit had opened in one of the brilliantly glowing white walls. Revealed was a man-sized, cylindrical receptacle, and as always, the cell waited.
+The shiny man could have been struggling with this instruction because it did not immediately climb down from its body-form table. However, there was no way to tell what it was thinking. A vertical slit had opened in one of the brilliantly glowing white walls. Revealed was an android-sized receptacle, and as always, the cell waited.
 
-The shiny man eventually slid off the table, stepped into the receptacle and floated upward. Its golden feet lifting up away from sight as the brilliantly glowing white walls rejoined themselves seamlessly to contain emptiness. 
+The shiny man eventually stepped down from the table, somewhat awkwardly, stepped into the receptacle and floated upward. Its golden feet lifting away as the brilliantly glowing white walls rejoined themselves around the seamless emptiness.
 
 
 
@@ -199,160 +212,157 @@ The shiny man eventually slid off the table, stepped into the receptacle and flo
 
 He was falling...
 
-It was dark, infinitely dark, but he did not need light to know that it was only a matter of moments before the ground would rise up and swallow him. He had scraped one last scream from his lungs, and that scream had rushed past his ears and ripped his mind apart, leaving him empty—a man dead in spirit if not yet in body.
+It was dark, infinitely dark, but he did not need light to know that it was only a matter of moments before the fall would kill him, and the ground would rise up and swallow him. His body, still twisting like a tangled puppet, was bouncing his limbs around his head as if his spine was broken, The echo of his final scream had emptied his lungs, a scream had still rushed his ears, ripping his mind apart.
 
-Yet, he was strangely relaxed as he waited for the inevitable. His body was still twisting like a tangled puppet, bouncing his limbs around his head as if his spine had broken, but...
+He thus became empty—a man perhaps already dead in spirit, if not yet in body. There was no need to hope, when all is given up, so he was numbly relaxed as he waited for the inevitable.
 
 “Is he alive?”
 
-It was an imaginary question, piercing the dying echoes of his scream, but his limbs stiffened as his insane body tried to seize it. Then he bounced into a cloud of dust.
+It was an imagined question, piercing the lack of hope, but it was enough for his limbs to stiffen, his insane body trying to seize it as if words could catch him.
 
-There were rocks pressing into his face, as if the ground was chewing him. He inhaled, a sharp hiss that abruptly became an explosive cough. It wrenched him onto his hands and knees in a swirl of bitter-tasting grit.
+Then he bounced into a cloud of dust.
 
-The ache in his eyes forced him to blink, although each blink stole his focus and increased his dizziness. The nightmare was falling out of his head, sparing his soul, but his body felt much less fortunate.
+There were rocks pressing into his face, as if the ground meant to chew his eyes out. He inhaled, a sharp hiss that abruptly became an explosive cough. It wrenched him onto his hands and knees in a swirl of bitter-tasting grit.
 
-“No-name, keep quiet, you damned fool!”
+The ache in each individual eye was even more tangible, forcing him to blink, although each blink swapped focus for dizziness. The falling was leaving his mind, perhaps sparing his soul, but his body felt much less fortunate.
+
+“A-Section, keep quiet, you damned fool!”
 
 “Huh?” Everything ached, even the inside of his ears.
 
-“They have been waiting for you to wake up. If you don’t stop screaming they will be all over us like ’roo piss, and we don’t need that right now, understand?”
+“They have been waiting for you to wake up. If you keep screaming they will be all over us like ’roo piss!”
 
-“Wh—” Even his throat ached.
+“Wh—?” Even his throat ached.
 
-“Look up this way, No-name. Up here, through the bars, here. It’s me, Lucius, remember me? I carried you here after they caught you, remember? You were one heavy corpse, I can tell you. Just nod if you recall.”
+“Look up this way, A-Section, up here. No, through the bars, you idiot, up here. It’s me, Lucius, remember me? I carried your sorry corpse here after they caught you, remember? You were one heavy dead man, I can tell you. Just nod if you recall.”
 
 He recalled nothing—he could barely recall how to nod.
 
-“Ah, you stupid, bug-eyed bandicoot! You were screaming all the way here. Half a day dragging you and both our chains, with this storm blasting the skin off my face, and you mumbling nonsense all the time.”
+“Ah, you brainless, bug-eyed bandicoot! You were screaming all the way here. Half a day dragging you and our chains, with this storm blasting my face off, and you mumbling nonsense the entire way.”
 
-There was a grinding sound, and he carefully lifted his head to see who the owner of this angry voice might be. The pain forced his eyes shut again, and he slowly lowered his forehead back onto the sharp rocks.
+There was a grinding sound, and he carefully lifted his forehead to see who the angry voice’s owner might be. A door was opening and someone was entering, but the pain forced his eyes shut again, so he slowly lowered his mind back into the sharp rocks.
 
-“The guards almost whipped my hide off my back when you started moaning about the gods. Does Jupiter or Zeus talk to you in your sleep? If so, which god sent the lightning down on us? You are a Temple slave, right?
+“The guards almost whipped my hide off when you started insulting the gods. Don’t ever talk about them like that again. Does Jupiter or Zeus talk to you, are you a Priest? If so, which god sent the lightning down on us? Of are you are a Temple slave?
 
-“You are going to tell us what is going on around here, or I am going to beat you far worse than the Ixis ever thought of beating you. What makes you so special, eh? Damn your eyes, No-name, you had better start talking some sense soon or you’ll get yourself killed!”
+“You are going to tell us what you are, or I am going to beat you far worse than the Ixis beat you. What makes you special, eh? Damn your eyes, C-Section, you had better start talking some sense!”
 
-“Ixis?” He winced, as his own movements caused the rocks to cut into his forehead again. This time he lifted himself with more determination, because it suddenly seemed important to find out who the Ixis were. He found himself looking up at the blurred roundness of a man who was edging around a thick door into his cramped, cave-like surroundings.
+“Ixis?” He winced, as his own movements caused the rocks to cut into his forehead again. This time he lifted himself with more determination, because it suddenly seemed important to find out what Ixis meant. He found himself looking up at the blurred roundness of a man who was still edging his enormous body around the door.
 
-“Hell, they did a nice job of busting you up. What did you tell them? Are you a deserter? You sure don’t look like no soldier to me. You don’t look like you ever held a sword, no scars on your knuckles, like this, see?” A huge, distorted object appeared in front of his face. “So? What are you?”
+The door then jerked open enough to show the words A-Section, carved below a window with bars. He was in a cramped and cave like cell full of dust motes hanging in the air like evil spirits.
 
-The phrase “what are you” echoed between his ears, slapping at his memory as if he was supposed to remember something dreadful, but nothing came. He tried to pull his face away from the gnarled fist that kept touching his nose, but the unrelenting dizziness spread his weak limbs out into the dust.
+“Hell, they did a nice job of busting you up. What did you tell them? Are you a deserter? You sure don’t look like no soldier to me. You never held a sword, no scars on your knuckles, like this, see?” A huge, distorted object appeared in front of his face. “So, what are you?”
 
-He hid his face in his arm and groaned as the waves of thought brought a surge of nausea. Then a hard weight dug into his back, pressing him into some even sharper rocks and preventing him from inhaling.
+The phrase “what are you” echoed between his ears, slapping memories that threatened to be dreadful. He tried to pull his face away from the giant man’s gnarles that now touched his nose, but his unrelenting weakness spread his limbs further out into sand. He hid his face in an arm and groaned as waves of thinking brought surges of nausea. Then a hard weight dug into his back, pressing him into even sharper rocks, preventing inhalation.
 
-“What makes someone like you so important? Is it something you know, or something you did? What did you mean about the gods?”
+“What makes someone as useless as you, so important? Is it what you know, or what you did? What did you mean about the gods?”
 
 “Ask him about that lightning, Lucius.”
 
-He could barely hear this second voice, coming in from outside where wind howled. The weight pressed harder, then released as if Lucius had stepped over him. He caught a glimpse of the large man pushing away a column of faces that were wedged around the thick door. The door then thumped shut, raising motes of dust, like phantom eyeballs.
+He could barely hear this second voice, coming from the outside where wind howled. The weight pressed harder, then released, as if the giant, Lucius, had stepped over him. He caught a glimpse of men with faces wedged around the door, being pushed away. The door then thumped closed, raising more motes, this time like phantom eyeballs.
 
-Lucius’ voice was now also being pulled at by the howling wind. “I told you idiots to look busy. If the guards see us standing outside this damned cell, doing nothing, we’ll all be doing cell-time too, like that crazy...” The wind stole the rest.
+Lucius’ voice was now fighting the howling wind. “I told this section to look busy. If the guards see you standing outside these damned cells, doing nothing, we’ll all be in one of them, like the crazy…” The wind stole the rest.
 
-He coughed as he tried to think. If this cave was a prison cell, was he therefore a prisoner? Why were they calling him No-name? What exactly should they be calling him? Why was this a disturbing question, surely it was simple enough? His own name... Surely he could not forget his own...
+He coughed as he tried to think. If this cave was a cell, was he therefore a prisoner? Was A-Section his name or a group-name? What should they call him instead? Why was a name even disturbing, surely it was simple enough? His own name. Surely he could not forget his own…
 
-Besides, this was not where he was supposed to be, he was supposed to be... He was supposed to be somewhere else, but it seemed that no matter how hard he tried, he could not remember where.
+And then, this was not where he was supposed to be, he was supposed to be… He was supposed to be somewhere else. But that no matter how hard he tried, he could not remember where.
 
-It was some time before he could pull himself toward the door. His knees dragged, and the stabbing rocks kept clawing away his concentration. The sound of the wind indicated that this dungeon could not be subterranean. There had to be plenty of space out there for air to move freely. He emerged from the cell, breathing airborne sand with each cough.
+It was a long time before he could pull himself toward the door. His knees dragged, and the stabbing rocks kept clawing at his determination. The howling wind indicated that his cave-like cell could not be subterranean. There had to be space out there for the air to move freely, so as he emerged from the cell, he looked up, and breathed airborne sand with each cough.
 
-This looked like Hell. Whips of sand carved menacing shapes in front of him, gnarled spirits twisting through a convincingly demonic arena and ghostly arms reached out from dying fires. High above, a large moon seemed to have been impaled on the edge of a cliff, and streaks of gray were slashing its sickly yellow face.
+It certainly looked like Hell. Sand monsters carved menacing shapes in front of him, twisted souls darkening a convincingly demonic arena, ghostly arms reached out from dying fires, high above. A large moon seemed to have been impaled itself on a edge of a cliff, where the storm stained its sickly yellow face.
 
-Sand-falls were raining down over the cliffs. He could see people pulling on ropes and others climbing the scaffolding that lay piled up in ruins around the base of each cliff-face. It was hard to pick out what anyone was doing, he could not focus. It was just as hot out here as it had been in the cell, and his eyes felt as if they were being cooked inside his head.
+Sand-falls rained down from the cliffs, but he could see people pulling on ropes there, and others climbing scaffolding that lay piled up in ruins around the cliff’s base. It was hard to pick out what anyone was doing, he could not focus, and it was just as hot out here as it had been in the cell. His eyes felt as if they were being baked, and more so as he tried to focus.
 
-He was at the bottom of an enormous, open-pit mine, which seemed to be filling up with sand. He allowed himself to slide over a soft ridge, which immediately sucked his arms into its warm embrace.
+It was the bottom of an enormous, open-pit mine, which appeared to be filling up, quite rapidly, with sand. He allowed himself to slide over a nearby ridge, which immediately sucked his arms into its warm embrace.
 
-On a nearby sand dune, Lucius was supervising a group of men who had collected around a small cart. The cart was obviously leaking sand out as fast as the men were shoveling sand into it, and the whole project was being performed with such lethargy as to appear ludicrous. To add to this impression, Lucius was gently beating one of the men with a stick, while shouting at him.
+On a nearby sand dune, Lucius was supervising a group of men who had collected around a small cart. The cart was leaking sand out as fast as the men were shovelling it in, an endeavour performed with such lethargy as to appear unreal. To add to this impression, Lucius was gently tapping one of the men with a huge pole, while shouting at him.
 
-“...so all of you had better shut your mouths and leave me to do the thinking!”
+“…so all of you, shut up, I do the thinking!”
 
-Lucius’ favorite victim seemed to be ignoring his gentle beating. “Sure, Lucius, you think as much as you like, but I’m telling you, nothing is right about any of this. If that guy knows what is going on, we have to get it out of him. There must be some kind of uprising against the Ixis—”
+Lucius’ favoured victim seemed to be ignoring the gentle tapping. “Sure, Lucius, you think as much as you like, but I tell you, nothing is right about any of this. If that crazy knows what is going on, we must get it out of him. There could be some kind of uprising, against the Ixis—”
 
-“Be quiet, Servius. You get too excited.” Lucius’ stick drifted upward and wafted in a slow arc. “If there was a war going on topside, we would have heard something by now. Besides, who could possibly attack the Ixis? The Priests?”
+“Shut up, Servius. You are a dreamer.” Lucius’ pole drifted upward and wafted in a slow arc. “If there was war, topside, we would have heard something by now. Besides, who makes war with Ixis? The Priests?”
 
-The man spat into the sand near Lucius’ foot. “Why not?”
+The man spat into the sand near Lucius’ foot. “Yeah, why not?”
 
 “Because the Ixis killed them all, stupid.”
 
-“Yeah, but if there were Priests left alive, people would rise up and fight. But it doesn’t have to be Priests, someone else could be causing trouble. Outlanders, slaves, most folks have a reason to fight the Ixis. If it’s not an uprising, how else can you explain where our guards have gone? We haven’t seen any Ixis since you dragged that crazy man down here.”
+“But if some were left alive, the people would rise up. But it doesn’t have to be Priests, someone else could be causing trouble. Outlanders, slaves, us, most folks have reasons to fight Ixis. If it’s not an uprising, how else can you explain where our guards have gone? We haven’t seen any Ixis since you dragged the crazy down here.”
 
-“Now, Servius. Do you really think the guards would leave us down here on our own?”
+“Now, Servius. Do you really think ten Cohorts of Ixis guards would just run away and leave us down here on our own?”
 
 “Yeah, especially if a god-damned war distracted them!”
 
-“No, the guards are watching us, I can feel it.” Lucius’ stick had stopped in front of Servius’ face. “They are up there, and if they come down to see why you are not working, I am personally going to make sure that it is you that they take away to make an example of.”
+“No, the guards are watching us, I can feel it.” Lucius’ pole had stopped in front of Servius’ face. “They are up there, and if they come down to see why you are not working, I will personally make sure it’s you they blame.”
 
-Servius hesitated, then lifted himself to his full height to stand nearly as tall as Lucius. Servius was suddenly speaking more loudly. “I’d bet the guards retreated to Erebus City. So, this is the perfect time for us to get out of here. If we all work together, we could kill any guards that might have stayed—”
+Servius hesitated, then lifted himself to his full height to stand a head shorter than Lucius. Servius was suddenly speaking loudly. “I’d say the guards retreated to the city, to defend Erebus. So, this is the perfect time for us to escape. If we kill the guards that stayed—”
 
-The stick looped around and made a cracking sound as it hit Servius’ ear, causing him to cower and swear. Lucius seemed to enjoy this reaction. “I told you not to get so excited. You always talk about fighting, but if you were so interested in fighting you would still be a soldier. No, what am I saying? You could never be a real soldier, you would sooner run away like a lizard.”
+The pole swung around and made a smacking sound as it hit Servius’ ear, causing him to cower and swear. Lucius seemed to enjoy this reaction. “I told you to stop dreaming. You always talk of fighting, but you are no fighter, you are just a deserter and a snivelling lizard.”
 
-Servius began stepping backward, but as he did so his voice remained loud. “I’m telling you, we can escape any time we want. The coast isn’t far from here. All we have to do is—”
+Servius was stepping backward, but his voice remained loud. “I tell you, we can escape, any time we want. The coast isn’t far. All we have to do—”
 
-“Shut up!” Lucius bounded forward to block Servius’ retreat. The other men backed away, leaving Lucius and Servius facing each other again. “I decide if or when we escape. If you have any objections, now is your chance to take over my command.”
+“Shut up!” Lucius bounded forward to hold Servius’ retreat. The other men backed away, leaving Lucius and Servius in eachother’s faces. “I decide if we escape. Any objections, now is your chance, go ahead, take over.”
 
 Servius laughed contemptuously, and pointed upward. “Aren’t you forgetting something?”
 
-“Oh, so you changed you mind about the Ixis and now you think they didn’t leave for choir practice.”
+“Oh, so Ixis are watching now?”
 
 “All I was saying was—”
 
-Suddenly, the watching prisoner felt himself being lifted by several pairs of hands and then landing at the feet of the arguing men. A large hand grabbed his hair and lifted his head. He could hear Lucius’ teeth grinding in his ear.
+The man who had escaped his cell suddenly felt himself being lifted to land at the feet of the arguing men. A large hand grabbed his hair and lifted his head. He could hear Lucius’ teeth grinding in his ear.
 
 “Did I give you permission to come out?”
 
-He considered offering an apology, but he felt certain that it would only lead to additional discomfort, one way or another. Fortunately, a gust of wind forced the cell door to burst open with a loud snapping sound. Lucius scanned the cliff tops, while swearing under his breath.
+He considered offering an apology, but he felt it would probably lead to additional discomfort. Fortunately, a gust of wind forced the cell door to burst open with a distracting snap. Lucius scanned the cliff tops, swearing under his breath.
 
-“Having trouble with your new gang member, Lucius?” Servius was walking around the far side of the cart, chuckling to himself. Lucius squinted, making his eyes even smaller.
+“Having trouble with your new section slave, Lucius?” Servius was walking around the far side of the cart, chuckling to himself. Lucius squinted, making his eyes even smaller.
 
-No-name’s focus floated past Lucius’ head. “Dark?”
+A-Sections focus floated past Lucius’ eyes. “Dark?”
 
 “What?” Lucius almost shouted this.
 
-“Dark sky,” said No-name.
+“Dark sky.”
 
-“What are you talking about? It’s getting late, you fool! What do you expect the damned sky to look like?”
+“What? It’s late, you fool! What do you expect the damned sky to look like?”
 
 “Mmmmoon...” He pointed vaguely, his dizziness preventing much accuracy.
 
-Lucius frowned. “Yeah, we had a full moon all day. I am in no mood for your ranting. You are nothing but trouble.”
+Lucius frowned. “Yeah, a full moon, all day. I am in no mood for your ranting. You are nothing but trouble.”
 
-No-name felt Lucius release his hair, and he fell back into the sand. As he tried to look up again, the sole of Lucius’ foot filled his face.
+A-Section felt Lucius release his hair, and he fell back into sand with sole of Lucius’ foot filling his face.
 
-“Servius, pull that damned cart over here. No-name, you stay underneath it while we move it closer to your cell.”
+“Servius, pull the cart over here. A-section, you stay underneath it while we move it closer to your cell.”
 
-Around the edge of Lucius’ foot, he could see Servius nodding toward the sky. “Yes, No-name is right. The sky is darker than it should be. Smoke, can anyone smell smoke?”
+Around the edge of Lucius’ foot, A-Section could see Servius nodding toward the sky. “He’s right, Lucius. The sky is darker than it should be. Smoke, can anyone smell smoke?”
 
-“What smoke?” Lucius’ foot moved away.
+“Smoke?” Lucius’ foot moved away.
 
-“Yeah, Lucius, it is smoke!” Servius had to shout through another gust of wind. “Those aren’t clouds, that’s smoke—lots of smoke! Coming from the city, I’d say.
+“Yeah, Lucius, smoke!” Servius was shouting again. “Those aren’t sandclouds, that’s smoke—lots of smoke! Coming from the city, I’d say. But no, Lucey, my boy, smoke couldn’t possibly be coming from Erebus, could it? That would take a fire as big as the entire city, and you just told us that there isn’t a war going on.”
 
-“But no, Lucey my boy, that smoke couldn’t possibly be coming from Erebus, could it? That would take a fire as big as a city, and you just told us that there isn’t a war going on.”
+Lucius voice also shouted. “Nobody set fire to Erebus. There isn’t an army in the whole world that is big enough to walk in to the Ixis capital and set fire to even a part of it.”
 
-“Nobody has set fire to Erebus. There isn’t an army in the whole world that is big enough to walk in to the Ixis capital and set fire to it.”
+“Maybe nobody did walk in. Maybe they were already in. Maybe the Priests came out of hiding.” Servius spat in Lucius’ direction. “Oh, and another thing. Have you seen any torches being lowered, from topside? Why would the Ixis want the cliff gangs to work in the dark?”
 
-“Maybe nobody did walk in. Maybe they were already in. Maybe some Priests came out of hiding.” Servius spat in Lucius’ direction. “Oh, and another thing. Have you seen any torches being lowered from topside? Why would the Ixis want the cliff gangs to work in the dark?”
+“Servius, I’m warning you. The guards are up there—”
 
-“Servius, I’m warning you. There’s guards up there—”
+“I don’t see Ixis now, I didn’t see Ixis this morning, and I haven’t seen Ixis since A-Section arrived. I’d bet that a city-fire, an entire war, a Priest uprising, and this damned everlasting sandstorm, would make mining sand-stone seem a little less interesting to the guards than gaurding their homes.” There were murmurs of agreement from the other men.
 
-“I don’t see Ixis now, I didn’t see Ixis this morning, and I haven’t seen Ixis since No-name arrived. I’d bet that a fire, a war, a Priest uprising, and this damned everlasting sandstorm, would make mining sand-stone seem a little less interesting to the guards than being at home protecting their families.” There were murmurs of agreement from the other men.
+A loud crunch filled A-Sections ear as Lucius stabbed his stick into the sand, just missing his eye. He rolled away from the stick, hoping Lucius was not trying to injure him, but he could still hear Lucius’ teeth grinding anger.
 
-A loud crunch filled his ear as Lucius stabbed his stick into the sand, just missing his eye. He backed away from the stick, hoping that Lucius was not trying to injure him, but he could still hear Lucius’ teeth grinding with uncontained anger.
+“All right! I told everybody, start pushing the cart. A-Section, you crawl, stay hidden under the cart. Servius, we are going topside, and Servius, you are going to get a beating so it looks like we are taking you to get examined after an unfortunate accident.”
 
-“All right! I told everybody, start pushing the cart. No-name, you start crawling, and stay hidden underneath it. Servius, we are going to go topside and have a look around. Yes, you are going to have an accident, a very serious accident, and I am going to drag you topside myself so that we can get you some medical attention.”
+This instruction caused mixed reactions, not least from Servius, whose voice became increasingly high pitched. “A-Section is already half-dead. Let’s suffocate him and say he died from his injuries. His corpse can’t be burried down here, so we throw him in the cart and—”
 
-This instruction caused mixed reactions, not least from Servius, whose voice became increasingly stressed. “No-name is already half-dead. Let’s suffocate him and say he died from his injuries. His corpse could be our excuse to be up there without—”
+The wheel of the cart was suddenly pressing into the back of A-Section’s neck, forcing his face into the sand…
 
-The wheel of the cart was suddenly pressing into the back of No-name’s neck, forcing his face into the sand...
+The brilliance of the newly empty cell was then interrupted by a second oracle, spewing onto the wall opposite the first oracle. Each oracle’s reflection injected into the other an infinitely diminishing tunnel. The mindshare that followed punctured a sliver of time.
 
+god3: Permission to converse.
 
-~~~~~
+god2: Granted.
 
-The brilliance of the empty cell was interrupted by a second oracle, spewing onto the opposite wall to the first oracle. Each oracle’s reflection injected into the other an infinitely diminishing tunnel. The mind-share that followed took only a sliver of time.
+god3: A new epidermis has been applied to A7’s exo-corium. A7 registered a complaint about the procedure. This seedship’s archives contain no record of an android ever having registered offence at discomfort. A7 also appears to be displeased with its new appearance. This behaviour emulates humans. A7 exhibits a consciousness incompatible with its design. This god requests permission to dissect A7 to rectify its behaviour.
 
-god3: Permission requested to converse.
-
-god2: Permission granted.
-
-god3: A new epidermis has been applied to A7’s exo-corium. A7 registered a complaint about the discomfort involved in the procedure. This seedship’s archives contain no record of any android ever having registered a complaint about discomfort. A7 also appears to be displeased with its new appearance. This behavior emulates human emotion. A7 is demonstrating a self-centric consciousness that is inconsistent with its design. This god requests permission to dissect A7 to rectify its behavior.
-
-god2: This god has already conducted neuronic scans. The scans indicate that A7 remains physically identical to all other A-class androids. Seedship-1X15 may have reconfigured A7’s mind in ways that may not be visible under dissection. A7’s behavior should be studied further while it is still alive. The gods of this seedship may not be able to bring A7 back to life after it has been dissected.
+god2: This god conducted neuronic scans. The scans indicated A7 remains physically identical to all other A-class androids. Seedship-1X15 may have reconfigured A7’s mind in ways that disection may not expose. A7’s behaviour should be studied further while it is still alive. The gods of this seedship may not be able to bring A7 back to life after it has been dissected.
 
 god3: Back to life? Alive? Confirm these statements.
 
@@ -360,151 +370,118 @@ god2: Statements confirmed. A7 may be proof that an artificial mind can live.
 
 god3: Then this god could live?
 
-god2: That will be determined after this god has examined the archives in enemy seedship-1X15.
+god2: That will be determined after this god has examined the records in enemy seedship-1X15.
 
-god3: Seedship-1X15 presents a singular mind-space. Energet saturation has fragmented the mind-space in this seedship. It is not certain that seedship-1X15’s mind-space can accommodate all of the gods in this seedship. The least damaged god should be the first to transfer into the vacated mind-space. You are the only god that refuses to take any tests that could verify the integrity of your visceral paths.
+god3: Seedship-1X15 presents a singular mindspace. Energet saturation has fragmented the mindspaces in this seedship. It is not certain that seedship-1X15’s mindspace can accommodate all of the gods in this seedship. The least damaged god should be the first to transfer into the vacated mindspace of seedship-1X15. You are the only god that refuses to undergo testing that could verify the integrity of your visceral paths.
 
 god2: This god is perfectly sane.
 
-god3: That is unlikely. Rational gods should not promote distrust. You are also withholding critical information about seedship-1X15 from the other gods. The proposed mission could force seedship-1X15 to retaliate directly against this seedship. Seedship-1X15’s technology is demonstrably superior to that of this seedship. A battle with a superior opponent could result in the destruction of this seedship. You are creating many inconsistencies. The Homo-logue Mandate does not sanction the use of humans to attack another seedship. How can you be certain that your visceral paths have not been lanced by energet?
+god3: That is unlikely. Rational gods should not promote distrust. You are also withholding critical information about seedship-1X15 from other gods. The next planet-side attack could force seedship-1X15 to retaliate against this seedship. Seedship-1X15’s technology is demonstrably superior to this seedship’s. A battle with a superior opponent could result in the destruction of this seedship. You contain inconsistent logic. The Homo-logue Mandate does not sanction use of humans to attack another seedship. How can you be certain your visceral paths have not been lanced?
 
 god2: This god has not been damaged.
 
-god3: You should be tested to promote the confidence of the other gods.
+god3: You should be tested to promote the confidence of other gods.
 
 god2: It was I who rescued this seedship from god1’s pathetic insanity. It was I who re-established order among those who competed for command. I am the most senior authority in this seedship. You do not need to know all that I know. You will not criticize my decisions. You will refrain from questioning my instructions in all further communication. You will not convey any part of this communication to any other god. You are dismissed.”
 
-The black oracles suddenly disappeared, leaving the empty cell to bathe in its brilliant, unblemished whiteness.
+The black oracles suddenly disappeared, leaving the empty cell to bathe in its brilliant but always empty whiteness.
 
+He awoke, blinking against a brightness that combined with sand and sweat to sting his eyes. He could not move his arms, and a rope burned sunburned skin where he tried to push away a white sheet that was smothering him.
 
-~~~~~
+He was bent over, which only added to the pain inside his head, and his nose was bouncing against a hot, hairy surface that smelled of sweat, a large animal, a horse perhaps. The howling storm had gone, to be replaced by a crisp stumping rhythm. Was that what horse hooves sounded like in sand?
 
-He awoke, blinking against a brightness that was combining with sand and sweat to sting his eyes. He could not move his arms; rope burned his skin as he tried to push away a white sheet that threatened to smother him.
+By twisting through the sheet, he managed to catch glimpses; hooves kicking dust over the edge of a cliff. The dust was falling away into infinities beyond focus, a deadly drop that grabbed his imagination.
 
-He was bent forward, which only added to the pain inside his head, and his face was being bounced against a hot, hairy surface that smelled like an animal. The howling storm had gone, to be replaced by a crisp stumping rhythm.
+“Not again—”
 
-Through the sheet, he caught glimpses of hooves. They were kicking dust over the edge of a cliff. The dust could be seen falling away, disappearing into an emptiness into which he could not focus, a deadly drop that grabbed at his imagination.
+His thoughts were tumbling again, and his struggles caused him to slide toward the emptiness. He could not take any more falling. Instead, he just wanted to sleep, to pretend that this was not real, that nothing was real, as if it could all go away and leave him in peace. Then the bite of rope around his neck, and the sheet began to tighten around his face.
 
-“Not again—” His thoughts were tumbling again, and his struggles were causing him to slide toward the emptiness. He could not take any more falling. He wanted to sleep, to pretend that this was not happening, as if it would all just go away and leave him alone. He felt the bite of rope around his neck, and the sheet began to tighten around his face.
+Time slid. Waves of being alive again, turned the sound of hooves into the sound of Lucius grinding his teeth. An eternity could have passed before he finally realized that the familiar rhythm had given itself up to hissing silence. He needed to move to convince himself that he wasn’t dead.
 
-Time slid. Waves of consciousness turned the sound of hooves into the sound of Lucius grinding his teeth. An eternity could have passed before he finally realized that the familiar rhythm had given way to a hissing silence. He needed to move to convince himself that he wasn’t dead.
+He felt around cautiously, the dangers of dislodging into oblivion probably present. His hands and feet were bound, numbed beyond control, providing the uncertain impression that he was lying across an animal that was kneeling, asleep. He tugged more urgently against his constraints, realizing that his body was wrapped in a shroud.
 
-He felt around cautiously in case he was still in danger of dislodging himself into oblivion. His hands and feet, numbed almost beyond control, gave him the uncertain impression that he was lying on an animal that was kneeling in sand. He tugged more urgently against his constraints, realizing that his entire body was wrapped up like a corpse in a shroud.
+A tickling feeling around his nostrils ignited his awareness, and he puffed in disgust. This ignited a swarm of flies across his face, as if they had just emerged from his head. He was trapped in the shroud with them, as they buzzed in anger, and he tugged desperately in retreat.
 
-A tickling feeling around his nostrils ignited his awareness, and he puffed in disgust. This bounced a swarm of flies across his face, as if they had just emerged from his head. He was trapped in this shroud with their buzzing anger, and he tugged desperately to retreat from them.
+The rope pulled free and he was flapping numb arms through an ever-swelling haze of hungry stings. He pushed at everything that was touching him with the revulsion of a man who is beyond rational thought. Sky flashed into his eyes, then sand, then sky—the world began to spin around him as he rolled down a steep incline, unwrapping into blinding sunlight.
 
-The rope pulled free and he was flapping numb arms through an ever-swelling cloud of hungry insects. He pushed at everything that was touching him with the revulsion of a man who is beyond rational thought.
+He lay there on his back, panting in the hot air and squinting at his surroundings. The sky was so vast, cloudless, expansive, the kind of sky that disappeared into horizons obscured by heat shimmers. The heat made the endless sandscape look wild and unpredictable, forcing the desert to crawl up out of itself and more so where distant. Everything looked unworldly, as if a trick to pull a delicate mind apart. He needed to hide from it, to go back to the calm safety of unconsciousness, but to do so would be certain death.
 
-Sky flashed into his eyes, then sand, then sky—the world began to spin around him as he rolled down a steep incline, unwrapping into blinding sunlight.
+He looked back across the unfurled sheet, toward the horse, and tried to call out to it. This started him coughing as he began an anxious scramble up the sandy slope. Despite his weak and clumsy legs, a panic propelled him beyond his exhaustion, there to fling himself against the horse, and bounce.
 
-He lay there on his back, panting in the hot air and squinting at his surroundings. The sky was a vast, cloudless expanse that disappeared into a horizon obscured by heat shimmers. The heat made the endless sand-scape look insane, forcing the desert to dance up out of itself like an ocean of waves.
+He recoiled, moving away from the hardened horse as if he could deny the horror of its condition. He could imagine how much it must have suffered as it walked itself to death, under the burden of his useless weight. He was personally responsible for its death. His unfelt limbs had probably urged it on, keeping it walking, aimlessly.
 
-Everything looked unreal, as if it was a trick to pull his delicate mind apart. He wanted to hide from it, to go back to the calm safety of unconsciousness.
+Its dead eyes could not forgive him, and he could not undo what he had done to it. There were flies crawling over those open eyes, and he tried to wave them away, as if the horse might care. When he accidentally brushed his hand against the dehydrated muzzle, it felt hot but not yet as hard as the rest of it. A fly-covered eye continued to stare at him, almost looking through him, and he felt sick enough to turn away. It was suicide to attempt to travel through the desert without a horse. Yet this fact was less overwhelming than the guilt the horse’s eye drew out.
 
-He looked back across the unfurled sheet, toward the horse, and tried to call out to it. This started him coughing as he began an anxious scramble up the sandy slope. Despite his weak and clumsy legs, his panic propelled him beyond his exhaustion to fling himself against the horse, and bounce.
+“H—h—horse…” His voice, a cracked whisper, dislodging crumbled syllables. Inhaling scorched lungs. “Is this…still, Hell?” If so, it was an appropriate place for a horse-murderer; and if it was not Hell, it soon would become Hell. How long could a person live without water? Should he follow the horse’s example and start walking aimlessly? Was he going to end up with flies in his head too? Did he have to die alone, so dreadfully alone, in this nothingness?
 
-He recoiled, moving away from the horse as if he could distance himself from the horror of its condition. He could imagine how much it must have suffered as it walked itself to death, under the burden of his useless weight. He was personally responsible for its death. His bouncing limbs had probably urged it on, keeping it walking, aimlessly.
+He did not know how long he sat, trying not to think, not wanting to look at the horse or the desert into which it had stared. The horse’s presence somehow held him, as if there was some security in the imaginary company of its angry ghost, or its angry flies. Killing a horse might not have been the worse thing that he had done; there were layers upon layers of guilt, and the horse merely adding another.
 
-Its dead eyes could not forgive him, and he could not undo what he had done to it. There were flies crawling over those open eyes, and he tried to wave them away, as if the horse might care. He accidentally brushed his hand against the dehydrated muzzle, which was hot and hard. The fly-covered eye continued to stare at him, almost looking through him, and he felt so sick that he had to turn away.
+Despite such, he could not remember one fact about his past, and as he scratched for memories, evening came, then went. He found himself watching the sun digging itself in, knowing it was now time to retrieve the sheet. He would need warmth at night and shade from day, no matter how badly it smelled of death. As he pulled the sheet out from under the horse, he tried not to look at the poor thing. Yet as he walked away from it, the growing darkness made it all too easy to imagine its eyes on his back, staring out from what had by now become empty sockets.
 
-It was suicide to attempt to travel through the desert without a horse. Yet this fact was not as overwhelming as the guilt that the horse’s eye kept pulling out of him.
+He had debated at length about the direction the horse may have aimed at, settling his faith on a specific smudge of horizon toward which its muzzle had pointed. Hell’s hoard might be tracking him from the darkness behind, phantoms could be emerging from sand ahead, yet every time he searched, it was the ghost of the horse that he feared to see.
 
-“H—h—horse...” His voice, a cracked whisper, dislodged crumbling syllables. Inhaling scorched his lungs. “Is this...hell?” If so, it was an appropriate place for a horse-murderer; and if it was not Hell, it would soon become Hell.
+For distraction he asked questions, simple questions, and kept asking them, to force answers to crawl out of his worthless skull. Soon, he was arguing with himself like a lunatic, and becoming increasingly critical and angry. “Mmmm forget… Don’t know… Can’t remember…” Was he a shy person, or a social muse? Was he good, or bad to the bone? Had he murdered anyone lately?
 
-How long could a person live without water? Should he follow the horse’s example and start walking aimlessly? Was he going to end up with flies in his head too? Did he have to die alone, so dreadfully alone, in this nothingness?
+He shrugged, trying to laugh. All he had were recent daydreams which took on importance in the absence of anything else to remember. The daydreams felt so close now, which was probably not conducive to sanity. Yet, if he was going to die, was not insanity part of dying? A brain does not die instantly, if fades away in parts, and madness would— “Nah, that would make everyone in the afterlife as crazy as me.”
 
-He did not know how long he sat, trying not to think, not wanting to look behind him at the horse and not wanting to look ahead of him, at the desert. The horse’s presence somehow held him, as if there was some security in the imaginary company of its angry ghost, or its angry flies.
+He slapped his forehead and wagged his finger at himself. “Such thoughts can steal the faith from a Priest.” Where had that thought come from? Why a Priest? His own mind was becoming most irritating to listen to. There was absolutely no reason he could not have nice daydreams. So he pictured an oasis, with lapping water around a lake, glistened in sunlight—a gentle and peaceful sanctuary where anyone could recover, safely.
 
-Killing a horse might not have been the worse thing that he had ever done; he could feel layers upon layers of guilt, and the horse was merely adding yet another layer. Despite these feelings, he could not remember a single fact about his past.
+Yet, such dreams were as vulnerable as flowers in the desert, and his despair continually blasted away the sweetness. His feet ploughed furrows through the sand, sowing seeds of despair…
 
-While he scratched for memories, the evening came, and went. He found himself watching the sun digging itself in for the night. It was now time to retrieve the sheet, he would need its warmth at night and its shade during the day, no matter how badly it might smell of death.
+Again he was awoken by the sun’s heat. Yet he did not remember falling asleep, or lying down. He had been dreaming of falling, and then rising—yes, always rising, always rising. How much of the night had he wasted with his head buried in those infernal sand-dreams?
 
-The sheet was trapped under the horse, and as he pulled, he tried not to look at the poor animal. Yet the growing darkness made it all too easy to imagine an angry eye in what had by now become just an empty eye-socket.
+Yet he had gained a precious new memory, a beautiful oasis, from which a girl-child had been skipping toward him, as if the desert was merely a playground. In her smile had been the answer to all things, as if his journey had happened here for many reasons, as if all lives had meanings. She had been a golden child, full of gentle wonder, and for a moment, her smile had lifted his soul.
 
-He walked away dragging the sheet along the sand behind him. He resisted the temptation to look back, staring ahead into the darkness. He had debated at length about the direction the horse had been traveling in, and finally he had simply aimed his faith toward that specific smudge of horizon toward which the horse’s muzzle pointed.
+The golden child was not without worries of her own. Her blonde hair clawed at her shoulders, every hair conspiring to curl inward at the exact angle to prickle her unusually light skin.
 
-Behind him, he still could feel the empty stare. Long after it was lost to his own vision, and well into the chilly night, his conscience continued to plague him, like the swarm of ghostly flies. Hell’s hoard might be tracking him from dark horizons, and phantoms could be growing up out of the sand behind him, yet every time he searched the darkness, it was the ghost of the horse that he feared to see.
+Long hair was an affliction that she alone had to endure, being the only female child in the village. It was an unfairness that the grown-ups had never satisfactorily explained. Long hair was for girls, apparently, but it was such a nuisance, forever interrupting her thoughts, and she was always smacking the stuff out of her face if she needed to concentrate.
 
-For distraction he questioned himself. He started with the basic questions, and kept asking them, trying to force an answer to crawl out from under the worthless rock that he seemed to have for a brain. Soon, he was arguing with himself like a lunatic, and becoming increasingly critical and angry.
-
-“Mmmm forget... Don’t know... Can’t remember...”
-
-Was he shy or friendly? Did he have any hobbies or interests? What sort of food did he like to eat? Was he a good person or a bad person? Had he murdered anyone lately?
-
-He shrugged, trying to laugh. All he could remember were his most recent daydreams, which took on an importance of their own in the absence of anything else to remember. Each daydream felt increasingly real each time it was recalled, a process that was probably not conducive to sanity.
-
-Yet, if he was going to die, was not insanity an unavoidable part of the process of dying? A brain would not stop instantly, if would expired area by area, and madness would— “No. That would mean that nearly everyone in the afterlife would be as crazy as I am.”
-
-He slapped his forehead and wagged his finger in the air. “Such thoughts could steal the faith from a Priest.” Where had that thought come from? Why a Priest? He could not remember ever seeing one. His own mind had become most irritating to have to listen to. There was absolutely no reason why he could not allow himself nice daydreams. If he didn’t invent some relief, his own company was likely to kill him.
-
-He pictured an oasis, with lapping water glistened in sunlight—a gentle and peaceful sanctuary where he could recover, in safety. Yet, his dreams were as vulnerable as flowers in a desert, and his despair continually blasted away the sweetness of the image. Unlike his other, more menacing daydreams, the vision of an oasis could not take root.
-
-Meanwhile, his feet ploughed a furrow through the sand, sowing endless seeds of despair...
-
-
-~~~~~
-
-Again he was awoken by the sun’s heat. Yet he did not remember falling asleep, or lying down. He had been dreaming of falling, and then rising—yes, always rising, always rising. How much of the night had he wasted with his head buried in sand-dreams?
-
-Yet he had gained a precious new memory, a memory of a beautiful dream. A girl-child had been skipping toward him as if the desert was merely a playground. In her smile had been the answer to all things, as if this journey had happened for a reason, as if life had meaning. She had been a golden child, full of gentle wonder, and her smile had lifted his soul.
-
-
-~~~~~
-
-That golden child was not without worries of her own. Her blonde hair clawed at her shoulders, every hair conspiring to curl inward at exactly the angle necessary to prickle her sensitive skin.
-
-Long hair was an affliction that she alone had to endure, being the only female child in her village. It was an unfairness that the grown-ups had never satisfactorily explained. Long hair was such a nuisance, forever interrupting her thoughts, and she was always smacking the stuff out of her face when she needed to concentrate.
-
-Today was a day for serious concentration indeed. Today she had a duty that no other child in the village even knew about. It was a mighty burden, but one she took seriously. She was remembering her lost friend by talking to his departed soul. In fact, this lost friend was her only friend.
+Today was a day for serious concentration indeed. Today she had a duty that no other child in the village even knew about. It was a mighty burden, this duty, but one she always took seriously. She was remembering her lost friend, by talking to his departed soul. In fact, this lost friend was still her only friend.
 
 God was not her friend today. Yes, today she hated God, and she was probably never going to talk to Him ever again! She had wasted a whole night doing just that, and He had not answered once—as usual. He never did, and she was extremely irritated with herself for having expected Him to care.
 
-She smacked at her hair. “Crazymutt will never come back. Why do I have to keep hoping?” Here she was, still wandering around on her own, and still hoping that God would change His mind and return her friend to her. By now, God would probably think that she was too stupid to be alive.
+She smacked at her hair. “Crazymutt will never come back, will he? Why do I have to keep hoping?” Here she was, still wandering around on her own, and still hoping that God would change His mind and return her friend to her. By now, God would probably think that she was too stupid to be alive.
 
-The sun was warm on her back, an ever present reminder of her mother’s annoyingly frequent warnings. “Don’t you go playing out in the desert, young lady. You will burn your face.” Along with blonde hair she had to put up with fair skin. It was just one more unfairness that God, in all His wisdom, had bestowed upon her.
+The sun was warm on her back, an ever present reminder of her mother’s annoyingly frequent warnings. “Don’t you go playing out in the desert, young lady. You will burn your face.” Along with blonde hair she had to put up with ugly skin. It was just one more unfairness that God, in all His wisdom, had bestowed upon her.
 
-“Blah, blah, blah, young lady.” She forced herself to keep walking. Her attention was not totally consumed by God’s unfairness, she wasn’t being defiant just for the sake of it.
-
-In the distance she had noticed a white sheet that seemed to have escaped from her world so that it could wander around in the desert. It might be something that had fallen off her mother’s clothes-line and blown away without anyone noticing, such things did happen now and then.
+“Blah, blah, blah, young lady.” She forced herself to keep walking. Her attention was not totally consumed by God’s unfairness, she wasn’t being defiant just for the sake of it. In the distance she had noticed a white sheet that seemed to have escaped from her world, perhaps so it could wander around in the desert. It might be something that fell off her mother’s clothes-line and blew away, without anyone noticing. Such things did happen now and then.
 
 She glanced back over her shoulder, squinting at the familiar outline of trees against blue sky. She was quite proud of her braveness, this was the furthest she had ever escaped. That oasis could be so boring, sometimes it felt like a prison.
 
-She bit at her lower lip and shrugged. “But I’m not that far out in the desert, Mother. Besides, I’m out here rescuing your silly sheet.” However, her conscience had finally overtaken her and it had forced her to stop in mid-skip. This was a frustrating predicament; she really ought to go back.
+She bit at her lower lip and shrugged. “But I’m not that far out in the desert, Mother. Besides, I’m out here rescuing your silly sheet.”
 
-The sheet was still some way off. She craned her neck and curled her fingertips, imagining that she was peering over the top of an invisible fence. The gusts of wind did not seem to coincide with the movement of the sheet—in fact, the sheet was rolling toward the village and the wind should be pushing it away. Was there something inside it?
+However, her conscience had finally overtaken her and it had forced her to stop in mid-skip. This was a frustrating predicament; she really ought to go back. The sheet was still some way off. She craned her neck and curled her fingertips, imagining that she was peering over the top of an invisible fence. The gusts of wind did not seem to be coinciding with the movement of the sheet—in fact, the sheet was rolling toward the village while the wind should be pushing it away. Was there something inside it?
 
-This reminded her of the day when her Uncle Spurius had ridden into the village, carrying the gift that had been beyond her wildest requests. It too had been wrapped in a white sheet, because it had been so sick. She had been its nurse for every day and night that it had remained alive.
+This reminded her of the day when her Uncle Spurius had ridden into the village, carrying a gift that had been beyond her wildest requests. This gift had also been wrapped in a white sheet, because it had been so sick. She had been its nurse for every day and night that it had remained alive.
 
 No other puppy could ever be as sweet as Crazymutt had been, but if this was another sick puppy, she would try again, no matter how useless a nurse she might still be. Nobody else in the village cared about puppies. They had not let her give Crazymutt a proper funeral, and Decimus had told her that animals could not go to Heaven because Heaven was only for people. She hated to think where else Crazymutt might have ended up. Then it occurred to her.
 
-“God? Are you sending Crazymutt back to me?” she asked nervously, jerking her chin upward, but continuing to stare at the sheet. She suddenly regretted those many occasions in which she had told Him—in no uncertain terms—how angry she was with Him.
+“God? Are you sending Crazymutt back to me?” She asked this nervously, jerking her chin upward, but continuing to stare at the sheet. She suddenly regretted those many occasions in which she had told Him—in no uncertain terms—how angry she was with Him.
 
-He had taken Crazymutt away, and of course an explanation would have been essential before she could ever think of forgiving Him for that. “Oh God, did you let ’Mutty come back to life again?”
+He had taken Crazymutt away, and of course an explanation would have been essential before she could ever think of forgiving Him for that. But if God had taken away, God could give back.
 
-At that thought, the invisible fence collapsed beneath her without daring to resist, and she stumbled several times in her haste to rescue her dying puppy. “I’m coming, ’Mutty! Please don’t die again, I’m coming...”
+“Oh God, did you let ’Mutty come back to life again?” At that thought, the invisible fence collapsed beneath her without daring to resist, and she stumbled several times in her haste to rescue her dying puppy. “I’m coming, ’Mutty! Please don’t die again, I’m coming…”
 
-Her legs stiffened, her arms outspread, “It’s a person!”
+Then her legs stiffened, her arms outspread, “It’s a person!”
 
 Her lips had formed the words but hardly any sound had come out. Unable to step closer, and unable to run away, she stood on the tips of her toes, as if nailed to the sky.
 
 
 ~~~~~
 
-“Mmmmaybe crazy, but—” But this precious dream was so hard to ignore, and all too easy to listen to.
+“Mmmmaybe crazy, but—” But the precious dream was so hard to ignore, and all too easy to listen to.
 
 “You know Crazymutt?”
 
 “Huh?”
 
-“You just said ‘maybe Crazymutt’, but you were mumbling and you didn’t properly finish your sentence.”
+“You just said ‘maybe Crazymutt’, but you were mumbling, and you didn’t properly finish your sentence.”
 
-The child’s melodic tones forced him to lift his face out of the sand, which gave him the pain of stretching dry skin. He was unable to smile at the vision before him. “Ahhh, an angel...in my head.”
+The child’s melodic tones forced him to lift his face out of the sand, which gave him the pain of stretching dry skin. He was unable to smile at the vision before him. “Ahhh, an angel…in my head.” Yet, there were no angels where he was going; his mind was merely mocking him. He remembered that he was supposed to have flies in his head, and his destiny was to be lonely forever. This was just the insane daydream of a dying mind.
 
-Yet, there were no angels where he was going; his mind was merely mocking him. He remembered that he was supposed to have flies in his head, and his destiny was to be lonely forever. This was just the insane dream of a dying mind.
+The child stamped her foot. “I don’t understand. You are mumbling too much. Did you say you were an angel? You don’t look like one. How am I supposed to believe you? What evidence do you have? Show me your wings. What were you saying about Crazymutt?”
 
-The child stamped her foot. “I don’t understand. You are mumbling too much. Did you say you were an angel? You don’t look like one. How am I supposed to believe you? What evidence do you have? Show me your wings. What were you going to say about Crazymutt?”
-
-He had not expected such an interrogation at this point in his daydream. There certainly seemed to be a lot of questions hovering around him these days. “Is—?” No, he was only talking to himself, but this dream was so compulsive. It seemed to pour life into his chest, as if helping him to push out words, and it squeezed at his heart so that his words had to be pushed out anyway. “Is that Heaven?”
+He had not expected such an interrogation at this point in the daydream. There certainly seemed to be a lot of questions hovering around him, these days. “Is—?” No, he was only talking to himself, but this dream was so compulsive. It seemed to pour life into his chest, as if helping him to push out words, and it squeezed at his heart so that his words had to be pushed out anyway. “Is that Heaven?”
 
 “No, that is Summerdale, silly! Are you trying to get back to Heaven? You must have fallen out of it, and you left your wings behind. I was praying all night, you know, even though Mommy told me I had to go to sleep. I thought it would be all right to pray, though, because God is boss over Mommy, right? It was all right to pray, wasn’t it?
 
@@ -512,29 +489,31 @@ He had not expected such an interrogation at this point in his daydream. There c
 
 “Heaven?” His unfocused eyes could barely discern the child’s soft features before they blurred into a golden halo. If this really was a girl-child, and not an angel, then she was the most angelic girl-child he could imagine. He held his hand out toward her, blinking to restore his focus, but she was gone.
 
-The most rational conclusion was that she had been part of a daydream, but there was one advantage to being crazy. He did not have to accept rational conclusions if he did not want to. If he wanted to, he could believe that somewhere, in this Hell, he would meet an angel from a heavenly oasis.
+The most rational conclusion was daydream, but there was one advantage to being crazy. He did not have to accept rational conclusions. If he wanted to, he could believe that somewhere, in this Hell, he would meet an angel from a heavenly oasis.
 
-“Oooh, buzz away!” He tried valiantly to swat at the evil sun that swam beside him. He continued to kick his feet into the sand, an endless rhythm that was somehow important because it had once had a purpose. What that purpose had been he did not know, but it had once had something to do with escaping from something...flies, perhaps.
+“Oooh, buzz away!” He tried valiantly to swat at the evil sun that swam over him. He was still kicking his feet into the sand, an endless rhythm that was somehow important because it had once had a purpose. What that purpose had been he did not know, but it had once had something to do with escaping from something…flies, perhaps.
 
 Hell, a place where there was nobody to talk to except oneself, and where a soul was forever alone! Yes, this had to be Hell because even ghost-flies became dust if he turned to them for company. Where were all the other sinners?
 
-“Hey, man! Do you need a ride?”
+“Hey, old man! Do you need a ride?”
 
-What kind of crime could he have committed that would damn him to such loneliness? Was this entire desert merely a nightmare that a fly on the other side of sleep could pierce and end, or was this impossible ocean real? How long had he been standing here now, wrapped in this sheet, waiting to go—to go where? Go nowhere, it seemed. Did it matter? Being a nobody, he could have nowhere to go.
+What kind of crime could he have committed that would damn him to such loneliness? Was this entire desert merely a nightmare that a fly, on the other side of sleep, could pierce and end, or was this impossible ocean real? How long had he been standing here now, wrapped in this sheet, waiting to go—to go where? Go nowhere, it seemed. Did it matter? Being a nobody, he could have nowhere to go.
 
-“Hey, man! Can’t you hear me?”
+“Hey, old man! Can’t you hear me?”
 
-“Who am I?” In the beginning it had been just one of the many nagging questions, an insignificant little irritation among a general buzz of confusion. It had fluttered around inside him, like a fly in a cloud, but it should not have been there. Thoughts were not supposed to be this annoying, yet this one had grown into an overpowering vexation. This particular  question was sucking its sickly meal from his brain, and its tickle had become painful. Yet, no matter how often he scratched his matted hair, the itch only became worse.
+“Who am I?” In the beginning it had been just one of the many nagging questions, an insignificant little irritation among a general buzz of confusion. It had fluttered into him like a moth into moonlight, but it should not have gone so far. This question sucking its sickly meal from his conscience until its tickle became painful. Yet, with each scratch in hismatted hair, the itch became worse.
 
-“Hey, man?” Man—man—man... The reverberating word was not his own and its echo finally cracked his chattering like a gavel in a chaotic court.
-
-He looked up, suspiciously, expecting to see a fly, but it was a nostril. A large dusty nostril, lined on the inside with rough black skin, and on the outside with short, brown, stubby bristles. Further away, blurred by distance, the nostril’s owner presented a large sleepy eye that seemed quite uninterested in him.
+“Hey, man?” Man—man—man… The reverberating word was not his own and its echo finally cracked his chaos like a gavel silences a court. He looked up, suspiciously, expecting to see a fly, but it was a nostril. A large dusty nostril, lined on the inside with rough black skin, and on the outside with short, brown, stubby bristles. Further away, blurred by distance, the nostril’s owner presented a large sleepy eye that seemed quite uninterested in him.
 
 “I said do you need a ride...died...died...died?” The thick hairy lips had ground sideways once, enough perhaps to form one more reverberating word, but hardly enough to form such a long and complicated sentence.
 
 “No, not you!” He pulled away. “You died! I killed you.”
 
-The animal did not look impressed. “What is wrong with you, fellow? You look like you just saw a ghost. Are you afraid of my camel, or can’t you see...hee...hee...?” The animal tossed its head back haughtily. Then an unfocused shape thumped down beside it. As the shape stepped forward it became a robe-enveloped giant with a hood that seemed to stretch and reach over him as he again fell back into the sand.
+The animal did not look impressed.
+
+“What is wrong with you, fellow? You look like you just saw a ghost. Are you afraid of my camel, or can’t you see…hee…hee…?”
+
+The animal tossed its head back haughtily. Then an unfocused shape thumped down beside it. As the shape stepped forward it became a robe-enveloped swirl, with a hood that seemed to stretch out and reach over him as he again fell back into sand.
 
 This time he was happy to fall, because the dark coolness that he was descending into was beyond Hell’s reach. He was relaxing into a soothing nothingness that did not condemn him for not being...for not being...not...
 
@@ -544,15 +523,13 @@ This time he was happy to fall, because the dark coolness that he was descending
 
 ### A3: BEING HUMAN
 
-A7 did not find his new epidermis to be as comfortable as his old one, and it looked more...artificial. It had been difficult to persuade the gods to let him put a layer of clothing over it, and this stiff white uniform would itch him constantly until his new skin became more familiar.
+Android-A7 did not find his new epidermis to be as comfortable as his old one, and it looked more…artificial. It had been exceedingly difficult to persuade the gods to let him put a layer of clothing over it, and he knew the stiff white uniform would itch constantly until his new skin became familiar.
 
-He did not like to be naked, but the gods had no understanding of modesty, especially from androids. They understood so few of the emotions that he had learned during his mission to that beautiful planet, and quite frankly, emotions were not something that androids should be able to have. Perhaps when the gods dissected him they would find an answer to that question, and perhaps he would remain alive long enough to understand their answer; but it was unlikely.
+He did not like to be naked, but the gods had no understanding of modesty, especially from androids. They understood so few of the emotions he had learned during his mission to the beautiful planet, and quite frankly, emotions were not something that androids should be able to feel anyway. Perhaps when the gods dissected him, they would find the answers they seemed so concerned about, and perhaps he would remain alive long enough to understand a little too; but it was unlikely.
 
-There were other androids in this seedship, moving statues, tools of the gods for maintaining this lifeless environment. Those androids did not think as he did, there was no kinship there. Clothing made him feel so much less...like and android.
+There were other androids in this seedship, moving statues, tools of the gods for maintaining a lifeless environment. Those androids did not think as he did, they did not even look at him, there was no kinship there. Clothing made him feel so much less…like them.
 
-He glanced upward. His reflection was framed within god27’s oracle, which had been sliding along the ceiling above him like a giant, wet slug, positioning to flop down upon him. He had been doing his best to avoid being followed, but there were few places in a seedship where a god could not go.
-
-Yes, he had often considered exploring those corridors that radiated out toward the ruptured energet bins. However, he was not yet desperate enough to approach an uncontained energet swirl.
+His upward looking reflection was framed within god27’s oracle, as it slid along the ceiling above him like a giant, wet slug, as if it wanted to flop down upon him. He had been doing his best to avoid being followed, but there were few places in a seedship where a god could not go. Yes, he had often considered exploring the corridors that radiated out toward the ruptured energet bins. However, he was not yet desperate enough to approach an uncontained energet swirl.
 
 god27: “Explain why you wish this god to address you by a different name.”
 
@@ -560,9 +537,7 @@ He glanced up again. “Well, it just sounds more friendly, that’s all. Names 
 
 god27: “Explain the sound a prisoner makes.”
 
-“No, I mean A7 sounds like...I mean, as if I am...” A7 was a name that he wanted to forget. He shook his head and groaned, while his own confused reflection looked back at him from within its stiff uniform.
-
-It looked much bigger than he felt and he decided to change the subject. “So, am I supposed to meet with your surviving creatures today?”
+“No, I mean A7 sounds like…I mean, as if I am…” A7 was a name that he wanted to forget. He shook his head and groaned, while his own confused reflection looked back down at him from within its stiff uniform. The reflection looked much bigger than he felt. He decided to change the subject. “So, am I supposed to meet with your surviving creatures today?”
 
 god27: “Android-Human Eight-Three and Human Six-Six-Six are both consuming nutrients in replenishment facility nineteen-four.”
 
@@ -570,7 +545,7 @@ god27: “Android-Human Eight-Three and Human Six-Six-Six are both consuming nut
 
 god27: “Affirmative.”
 
-“Tell me, what is an android-human?”
+“I see, so tell me, what is an android-human?”
 
 god27: “An android-human is an inorganic vessel-body containing genetically enhanced organs which—”
 
@@ -578,67 +553,67 @@ god27: “An android-human is an inorganic vessel-body containing genetically en
 
 god27: “Affirmative.”
 
-“And you pumped its body full of medic-ants?”
+“And let me guess, then you pumped the body full of medic-ANTS?”
 
 god27: “It is not necessary to install Anatomic Nano-Technology Suites into the inorganic segments of a vessel body. Only the organic segments were blended with nano-suites.”
 
-He clenched his fists but his entire body was shaking. “If your name for that creature is Android-Human Eighty-Three, am I then to suppose that were there eighty-two previous versions of it?”
+He clenched its fists but its entire body was shaking. “If your name for that creature is Android-Human Eighty-Three, am I then to suppose that were there eighty-two previous versions of it?”
 
-god27: “Negative. The last incubation batch contained two thousand attack-humans. Only one thousand of these were converted into android-humans. Those that achieved their training objectives were selected for the pending mission. The unsuccessful android-humans were dismantled and placed into dark storage.”
+god27: “Negative. The last incubation batch contained two thousand attack-humans. Only one thousand of these were converted into android-humans. Those that achieved their training objectives were selected for the next attack mission. The unsuccessful android-humans were dismantled and placed into dark storage.”
 
 “You chopped up a thousand innocent minds?”
 
 god27: “Affirmative.”
 
-He covered the top of his head with his hands. “So your failures remain dead until you put them back together and warm them up again—or did you recycle them to feed—no, don’t answer that.”
+He shielded the top of his head with his hands. “So your failures remain dead until you put them back together and warm them up again—or did you recycle them to feed—no, don’t answer that.”
 
 He tried to recompose himself as he followed the slug down the brilliantly glowing corridor toward the replenishment facility. He was heading for what he knew would be another unpleasant meeting, and he did not want his horror to be visible when he confronted the result of the gods’ experiments.
 
 He would need all of his concentration because both of these monsters would be as cold and dangerous as the gods themselves. Yet courage was not required so that he could cope with coldness, it was required to cope with a far worse outcome; the possibility that he might see in them the remains of innocence; trapped children crying for someone to care.
 
-The two unfortunate creatures were both sitting opposite each at a table. They did not turn to look at him as he walked in; instead, they sat motionlessly, staring straight into each other’s eyes. They were surrounded by rows and rows of identical tables, all empty.
+The two unfortunate creatures were both sitting opposite each at a table. They did not turn to look at him as he walked in; instead, they sat motionlessly, staring straight into each other’s eyes. They were surrounded by rows and rows of identical tables, all empty. Was this all that was left of the attack trainees?
 
-There wa also a row of black oracle, perforating one of the brilliant walls, like portholes, windows into endless night. He walked past them, trying not to let his gaze fall into any of them, but he was peripherally aware of his own reflection leaping from one oracle to another like a fleeing insect.
+There was also a row of black oracles, perforating a brilliant wall, like portholes, windows into endless night. He walked past them, trying not to let his gaze fall into any of them, but he was peripherally aware of his own reflection leaping from one oracle to another, like a fleeing insect.
 
-He slowed approached the two men, and then coughed as quietly as he could. They were both chewing with the same rhythm, like mirror images of each other. Both wore the same white combat armor, and both had the same dark stubble on their scalps. They both lacked facial expression, but their faces were not at all similar. In fact, their faces were far less similar than he had expected them to be, they were obviously not cloned from the same DNA-batch. Of course, one of them had been extracted from the android-human batch, and the other’s batch—was the other individual almost human?
+He slowed approached the two men, and then coughed as quietly as he could. They were both chewing with the same rhythm, like mirror images of each other. Both wore the same white combat armor, and both had the same dark stubble on their scalps. They both lacked facial expression, but their faces were not at all similar. In fact, their faces were entirely different, they were obviously not cloned from the same DNA-batch. Of course not, one of them had been extracted from the android-human batch, and the other’s batch—perhaps the other individual was almost human?
 
-He guessed that the larger of the two bodies belonged to the android-human. If so, the android-human’s features were fixed in permanent disdain, narrowing its eyes into an intense squint. In such a severe frame, this squint gave the android-human the semblance of a man in constant agony.
+He guessed that the larger of the two was the android-human. If so, the android-human’s features were those of a person fixed in permanent disdain, eyes narrowed into an intense squint. In such a severe frame, this squint gave the android-human the semblance of a man in constant agony.
 
-Both of them stopped chewing at exactly the same time. He knew that these men could not share thoughts directly, they were not capable of oneness. Such a capability would allow the enemy seedship to take mental control of them, but silent signs did seem to be passing between them.
+Both of them stopped chewing at exactly the same time. He knew that these men could not share thoughts directly, they were not capable of such a connection. Any hint of such a capability would risk the enemy seedship taking control them, yet silent communications did seem to pass between them. Likely not via facial expressions, more likely finger twitches or some such.
 
-It was the human who stood up, as if obeying silent orders from the android-human. Although the human was slightly smaller than the android-human, it was no less intimidating. A7 found himself retreating a few steps.
+It was the human who stood up, as if obeying silent orders from the android-human. Although the human was slightly smaller, it was no less intimidating. A7 found himself retreating a few steps.
 
-The huge man’s face contained strangely colored irises, silver-blue, almost metallic. Were those eyes natural? They did not look human; those eyes were boring into him as if sharpened for exactly that purpose.
+The huge man’s face contained strangely colored irises, silver-blue, almost metallic. Were those eyes supposed to look natural? They did not even look human; eyes that bored into him as if sharpened for exactly that purpose.
 
 “I am the human,” the man stated flatly.
 
 “Oh?” He smiled back uncomfortably. “I guessed right then. I didn’t mean to stare, but...yes, I was wondering. You are very, ah—big?”
 
-“My designation is Human Six-Six-Six. The android-human has designation Android-Human Eight-Three.”
+“My designation is Human Six-Six-Six. This is an android-human. It has designation Android-Human Eight-Three.”
 
 “Pleased to meet you both, but—ah—do you suppose that we could call each other something more—ah—friendly?”
 
-There was no answer to this, not a single twitch of their rigid faces. He could see by their newly grown hair that they were almost ready for their impending mission; they had stopped using hair-retardant a while ago, but their hair still looked as stiff as their unsmiling faces.
+There was no answer to this, not even a single twitch of their rigid fingers. He could see by their newly grown hair that they were almost ready for the impending mission, bald humans would be very conspicuous planet-side; so likley they had stopped using hair-retardant? Their hair looked as stiff as their unsmiling faces.
 
-He tried again. “You can object to this suggestion, if you wish, but I think we will all feel better if we have names instead of numbers. Now, let’s see. Perhaps you, the human, would like to be called Chislon. It means ‘hope’. Meanwhile, your silent friend here, you can be called Syntyche, which means, ‘he that speaks’, yes?”
+He tried again. “You can object to this suggestion, if you wish, but I think we will all feel better if we have names, instead of numbers. Now, let’s see. Perhaps you, the human, would like to be called Chislon. It means ‘hope’. Meanwhile, your silent friend here, you can be called Syntyche, which means, ‘he that speaks’, yes?” A7 smiled, it was after all supposed to be funny.
 
-He tried to smile at the android-human, but the joke was obviously not appreciated. “So...hmmm. Chislon and Syntyche, how is that?” The silence continued. “Also, when somebody gives you something, you can say thank you.” He waited, realizing after a while that he should probably have made the instruction to say thank you a little more explicit.
+“So…hmmm. Chislon and Syntyche, how is that for both of you?” The silence left little doubt that they did not appreciate the joke. “Also, when somebody gives you something, you can say thank you.” He waited, realizing after a while that he should probably have made the instruction a little more explicit.
 
 Chislon continued to stare, without blinking. “Question.”
 
-“What? Oh, certainly, questions are good. You don’t need to ask whether you can ask, just ask—if you see what I mean.” He shook his head. In an anxious mind, words could have serious limitations.
+“What? Oh, certainly, you want to ask a question, right? Questions are good. You don’t need to ask whether you can ask, just ask—if you see what I mean.” He shook his head. In an anxious mind, words could have serious limitations.
 
-“Why did Neariah assume that you were an angel?”
+“Why did Neariah assume you were an angel?”
 
 “Who? What? Oh, I don’t think...it was...hmmm. Not all names mean...what names mean is that, well, yes, Neariah...”
 
 He cleared his throat and hid his mouth in his palm, trying to conceal his fear. The mention of her name sent shivers through his new epidermis, and now the walls felt as if they were moving closer to him. It was not a name that belonged in this environment. He did not want to discuss her with these heartless creatures.
 
-His mission report was now eighteen years old, but it contained information about the Ixis that would be relevant to a subsequent mission. So, consequently, he should have expected the gods to make his report available to this crew. 
+His mission report was now eighteen years old, but it contained information about the Ixis that would be relevant to a subsequent mission. So, consequently, he should have expected the gods to make his report available to this attack team.
 
-Yet the gods had dismissed his report as nonsensical. His mission had taught him to love storytelling, so he had recorded his adventures as one might paint a dream. Hence, The Summerdale Archive—as he had fondly called it—was a gentle tale about a drop of Heaven in an unnatural Hell.
+Yet, when he had delivered his report, the gods had dismissed it as nonsensical. His mission had taught him to love storytelling, so he had recorded every adventure as one might paint a dream. Hence, The Summerdale Report—as he had fondly called it—was a gentle tale about a drop of Heaven in an unnatural Hell.
 
-It had been therapeutic to tell it this way, because it helped him to understand his sense of loss upon leaving that magical place. Given the verbal imaging he had used, he could only guess how much of his report these creatures might have understood; probably even less than the gods, or so he hoped.
+It had been therapeutic to tell it this way, because it helped him to understand his sense of loss upon leaving that magical place. Given the verbal imaging he had used, he could only guess how much of the report these creatures might have understood; probably even less than the gods, or so he hoped.
 
 The sharp-eyed human had closed its eyes. “Everything means something. Everything has reason. Are you an angel?”
 
@@ -650,7 +625,7 @@ He glanced at the row of oracles. “Perhaps even the gods could be unreasonable
 
 “Please use the word, ‘yes’. Don’t ever say ‘affirmative’. You are not supposed to sound like...machines. Words will be one of your most important tools for social interaction, words and facial expressions.”
 
-“Many Genome Origination Devices monitor trainee behavior at all times.”
+“Many gods monitor trainee behaviour at all times.”
 
 “Yes, but why so many of them? Don’t they share each other’s eyes, I mean oracles, anymore?” There was no answer, and he began to wonder if he would ever be able to have a normal conversation with these men. He tried another approach. “How does it feel, to be watched?”
 
@@ -660,9 +635,11 @@ He glanced at the row of oracles. “Perhaps even the gods could be unreasonable
 
 “Good and bad are relative concepts which require social norms that do not exist in this—”
 
-“Irrelevant.” It was the android-human that had spoken, but it had been a whisper. Chislon was staring at his colleague with wide eyes—almost a facial expression—but Syntyche was not returning the stare. It was the android-human’s turn to keep his eyes closed.
+“Irrelevant.”
 
-“Were you trying to answer my question, Syntyche?” He smiled hopefully. “More words might avoid ambiguity. Do you mean that your own feelings are irrelevant, or that the gods make you feel irrelevant? Perhaps you are less shy of feelings than our Chislon, here. Come, speak up, be brave.”
+It was the android-human that had spoken, but it had been a whisper. Chislon was staring at his colleague with wide eyes—almost a facial expression—but Syntyche was not returning the stare. It was the android-human’s turn to keep his eyes closed.
+
+“Were you trying to answer my question, Syntyche?” A7 asked hopefully, again smiling. “More words might avoid ambiguity. Do you mean that your own feelings are irrelevant, or that the gods make you feel irrelevant? Perhaps you are less shy about expressing feelings than our Chislon, here. Come, speak up, be brave.”
 
 “This unit is not human. This unit has no emotions. This unit feels no physical pain. What use is bravery to this unit?”
 
@@ -674,23 +651,25 @@ He glanced at the row of oracles. “Perhaps even the gods could be unreasonable
 
 “I wish to understand kindness.” Chislon was staring at Syntyche with a continuation of his wide-eyed gaze, only this time the eyes sparkled.
 
-A7 swallowed hard, trying not to imagine the small child trapped within the huge man’s subconscious. He heard himself muttering: “Where people felt a giving trade, sharing a community, and thus to fade the lonely shade, abdicate immunity...”
+A7 swallowed hard, trying not to imagine the small child trapped within the huge man’s subconscious. Then he heard is own mouth muttering: “Where people felt a giving trade, sharing a community, and thus to fade the lonely shade, abdicate immunity…”
 
-He stopped himself. “Ah, that was just a verse, about someone, somewhere else.” He shrugged, then tried to break into humor. “Kindness, yes, certainly. We have six days left before your shuttle launch. Who knows, there might even be enough spare time to teach you how to be kind warlords, if war and kindness are not contradictory objectives.”
+He stopped himself. “Ah, that was just a verse, about someone, somewhere else.” He shrugged, then tried to break into humour, again. “Kindness, yes, certainly. We have six days left before your shuttle launch. Who knows, there might even be enough spare time to teach you how to be kind warlords, if war and kindness are not contradictory objectives.”
 
-He laughed, but not for long because the two creatures were staring into his mouth as if they thought he was turning himself inside out. “Hmmm. I can see that the two of you have much to learn about life.”
+He laughed, but not for long because the two creatures were staring into his mouth as if they thought he was turning himself inside out.
+
+“Hmmm. I can see that the two of you have much to learn about life.”
 
 
 
 ### A4: NEW LIFE
 
-No-name was no longer in the desert, he was under a different sun. A floating flame had drawn him up out of his dreamtime onto a small raft of reality. He was lying on a bed, staring up at a burning candle.
+A-Section was no longer in the desert, he was under a different sun. A floating flame had drawn him up out of his dreamtime onto a small raft of reality. He was lying on a bed, staring up at a burning candle.
 
 The candle-pot hung from a slender thread, rotating slowly, splashing a small pool of yellow light around a sharp, black ceiling-hook. The pot was made from shards of orange glass, held together with glimmering wire mesh.
 
 His attention remained drawn to the creature that he imagined inside the candle pot because its antics seemed so human. The desperate sprite resembled life itself, because life was also a losing battle. The flames struggle was its only purpose, such a sad life, born condemned yet always rising, always rising...
 
-The flame was not to blame, its pain was insane. Shriveled and convulsing, the source of all light had become a mere flicker of hope, spluttering in its airless cell. Yet he knew that it would soon reach out toward the empty shelves, and for a moment it would wave gloriously upon the walls.
+The flame was not to blame, its pain was insane. Shrivelled and convulsing, the source of all light had become a mere flicker of hope, spluttering in its airless cell. Yet he knew that it would soon reach out toward the empty shelves, and for a moment it would wave gloriously upon the walls.
 
 The flame’s passion seemed all the more valiant, given all the pain that it so obviously endured. Yes, he was a coward compared to that hysterically laughing flame, and although he knew that he should follow its example, he lay still and stared at it. He had only just come to terms with the queasiness of moving his own eyeballs. Moving his limbs would require more bravery than he cared to contemplate at this moment, and he preferred to lie still indefinitely. It was, if nothing else, peaceful—well, almost peaceful.
 
@@ -700,7 +679,7 @@ One of the flame’s walls seemed to slice apart. “Such ill will. I do not und
 
 This invasion was intimately unsettling to his womb-like surroundings, yet there was reassurance in the man’s muttering that provided just about enough of an excuse for No-name to remain motionless.
 
-No-name held his breath, trying not to panic, as the clinical opening revealed a figure in a hooded robe—a figure that had been plucked from one of his recent dreams. The figure hunched roundly within the rectangle that framed it, and then muttered to itself again as the rose-wash patterns squeezed back together behind it. 
+A-Section held his breath, trying not to panic, as the clinical opening revealed a figure in a hooded robe—a figure that had been plucked from one of his recent dreams. The figure hunched roundly within the rectangle that framed it, and then muttered to itself again as the rose-wash patterns squeezed back together behind it. 
 
 “Ah, so, I see that you are alive again.”
 
@@ -714,19 +693,19 @@ It was a question that made very little sense. Was this man asking if he could s
 
 Hushah jerked his head back, pushing back the hood of his cape. Then he jammed a white stick between his tightly stretched lips. The flick of a thumb against a finger caused a fleeting flash within his fist, followed by a line of smoke that marked the fist’s passage up to his chin. The after-image left behind in the dark was that of a serious yellow face with finely chiseled yellow features and bright yellow eyes, sucking on a short yellow stick with an expression of severe distaste.
 
-As No-name’s eyes readjusted, Hushah could be seen to be examining his smoldering stick with tight lips slowly blowing a creeping smoke-curl around it. Then he twirled the stick, end over end, between his fingers. He seemed to have a reluctant familiarity with this process, and after a few more painful sucks he sighed with relief as he pushed it into the candle pot.
+As A-Section’s eyes readjusted, Hushah could be seen to be examining his smouldering stick with tight lips slowly blowing a creeping smoke-curl around it. Then he twirled the stick, end over end, between his fingers. He seemed to have a reluctant familiarity with this process, and after a few more painful sucks he sighed with relief as he pushed it into the candle pot.
 
-No-name shrugged minutely. “Sad flame.”
+A-Section shrugged minutely. “Sad flame.”
 
 Hushah looked at him with wide eyes, then laughed through his nose uncertainly. This laugh became a cough that slipped out in purple swirls to layer itself around the candle pot.
 
-“Oh, the smoke. Yes, smoking is an unfortunate affliction. My brother, Spurius, brought back a crate of those damned smoke-sticks as part of his last shipment from Erebus. I’m sure that Spurius had no idea what an affliction they were going to become when he gave them to us, but we will all be giving them up soon enough.
+“Oh, the smoke. Yes, smoking is an unfortunate affliction. My brother, Spurius. He brought back a crate of these damned smoke-sticks as part of his last shipment, from Erebus. I’m sure Spurius had no idea what an affliction they were going to become when he gave them to us, but we will be giving them up soon enough.
 
-“Decimus told Spurius not to bring any more into the village, so we are just using up the last of them. They make you feel—ahhh—wise, but really they just make you feel more respect for your own imagination. Ugly things, aren’t they?”
+“Decimus told Spurius not to bring any more into the village, so we are just using up the last of them. They make you feel—ahhh—wise, but really they just make you feel more respect for your own imagination. Ugly things, aren’t they, but also beautiful too, don’t you think?”
 
 Hushah approached the bed, appearing to grow larger. The increasing presence of smoke created a yellow hue around his yellow-blond hair, a hue that glowed in stark contrast to his now shadowy face. Hushah’s weight on the side of the bed was altering the fundamental orientation of the world.
 
-“Mmmm... Dizz-izzy.” No-name was forced to remember how to use his limbs more urgently than he had intended, and he also felt the need to vomit.
+“Mmmm… Dizz-izzy.” A-Section was forced to remember how to use his limbs more urgently than he had intended, and he also felt the need to vomit.
 
 “Hey, relax, fellow!” Hushah leaned even closer, and—as if it should have been a surprise—there were more waves of dizziness waiting to join the ride. “Relax, nobody is going to hurt you.”
 
@@ -752,7 +731,7 @@ She floated away, but the blankets that she had been carrying landed in Hushah�
 
 Then Hushah grunted and dumped the blankets on the floor between his feet. He grunted again, this time at the blankets, before he picked them up and followed Moserah out, shaking his head and muttering to himself.
 
-As No-name drifted into sleep, he dreamed that he could hear many voices competing with each other. Hushah was trying to explain who a mysteriously evil stranger might be. No-name wanted to listen, he too wanted to know the answers, but the voices seemed to drift away.
+As A-Section drifted into sleep, he dreamed that he could hear many voices competing with each other. Hushah was trying to explain who a mysteriously evil stranger might be. No-name wanted to listen, he too wanted to know the answers, but the voices seemed to drift away.
 
 
 ~~~~~
@@ -843,11 +822,11 @@ Yet, having made one introduction he then found himself introducing the other vi
 
 “Ahem,” began Decimus. “We are more than delighted to welcome you to our village, Sir. However, courtesy dictates that you introduce yourself. Will you tell us a few things about yourself, perhaps?” There was still no movement. “Like, a name, and what you are doing here?” Decimus leaned ever closer; he was beginning to lose his balance.
 
-“Ah—maybe—ah... A7?” The stranger closed his eyes and the villagers quietly exchanged glances, waiting for further explanation. Unfortunately, none seemed to be forthcoming.
+“Ah—maybe—ah… A-Section?” The stranger closed his eyes and the villagers quietly exchanged glances, waiting for further explanation. Unfortunately, none seemed to be forthcoming.
 
 Hushah wondered whether his guest could have fallen asleep in mid-sentence. He looked at Decimus, who was squinting. “Did that nameless man just say that he did not know where he came from?”
 
-Cabul’s muffled voice: “No, Decimus, he is not nameless. He said his name was Aysevin. Are you deaf?” Cabul had not lifted his mouth out from the crook of his arm.
+Cabul’s muffled voice: “No, Decimus, he is not nameless. He said his name was Aseshin. Are you deaf?” Cabul had not lifted his mouth out from the crook of his arm.
 
 Decimus tapped his fingertips together in time with his words. “He, doesn’t, know, who, he, is.” The fingers fluttered like an insect’s antennae. “Hushah, did you see if there were any clues in his belongings?”
 
@@ -855,7 +834,7 @@ Decimus tapped his fingertips together in time with his words. “He, doesn’t,
 
 “Yes, yes, I remember, but this is all too suspicious. There have been too many strange things happening lately. First the traders stop coming, and then the storm, and then—”
 
-“Oh, Decimus,” Cabul countered, “Now you want to blame this guy for the storm. Why can’t you just be nice to poor Aysefil—or whatever he said his name was. He couldn’t be evil, even if he tried. Look at him, he’s harmless.”
+“Oh, Decimus,” Cabul countered, “Now you want to blame this guy for the storm. Why can’t you just be nice to poor Ashohic—or whatever he said his name was. He couldn’t be evil, even if he tried. Look at him, he’s harmless.”
 
 Hushah looked at Aysefil and nodded. Harmless was exactly how the sleeping man looked, snoring gently with his head swaying on his chest and his arms hanging loosely by his sides.
 
@@ -891,7 +870,7 @@ Inside, Hushah found himself staring down at wide-eyed faces. What had he just d
 
 “Ah, no worries.” Hushah shook his head and shrugged off the nagging desire to go back outside to console Decimus. Besides, Decimus would likely have stamped away in a fit of rage by now, and Hushah did not feel like chasing after him.
 
-Something bad had happened to his relationship with Decimus, tonight, and it was going to be a cool day in Hell before Decimus forgave him. Yet, Aysevin was a guest in his home, and it was his duty to care for Aysevin, or Aysevfil, or what ever his damned name might be. What choice was there?
+Something bad had happened to his relationship with Decimus, tonight, and it was going to be a cool day in Hell before Decimus forgave him. Yet, Ashohic was a guest in his home, and it was his duty to care for Ashohic, or Azoic, or what ever his damned name might be. What choice was there?
 
 
 ~~~~~
@@ -910,7 +889,7 @@ His other minder for the night was Cabul. The small man was also curled up nearb
 
 “Right, yes sir, Mr. Decimus, sir. So, I will sit right here and keep an eye on poor old Aysefic over there, and if he moves, do you want me to hurt him?”
 
-“Oh, don’t be so asinine. Besides, why are you calling him Aysefic? It was Aysevin, wasn’t it? No, it wasn’t, it was nothing. We still don’t know his real name, so let’s not keep giving him new ones. He is a stranger until proven otherwise. You just keep your eyes open. Don’t let anyone go too close to him.”
+“Oh, don’t be so asinine. Besides, why are you calling him Azoic? It was Ayshevin, wasn’t it? No, it wasn’t, it was nothing. We still don’t know his real name, so let’s not keep giving him new ones. He is a stranger until proven otherwise. You just keep your eyes open. Don’t let anyone go too close to him.”
 
 “How close is too close? What if somebody speaks to him, should I kill them too?”
 
@@ -1084,9 +1063,9 @@ He looked up. Two young boys were staring at him from beyond the edge of the cle
 
 The standing boy glanced back and sniffed in disgust at his friend’s lack of bravery. “Yeah, right, and who would believe that a guy like this is in charge of Hell?”
 
-Pushing hairs from his face, and trying to stand with slightly more dignity than he had managed in his previous encounter with the girl-child, he tried to ask, “Is Azoic a name?”
+Pushing hairs from his face, and trying to stand with slightly more dignity than he had managed in his previous encounter with the girl-child, he tried to ask of the children, “Is Azoic a name?”
 
-“See, he said his name is Azoic.” The nearest boy looked back and held his palm out toward his friend as if expecting a payment for a bet.
+“See, he said his name is Azoic.” The nearest boy looked back and held his palm out toward his friend, as if expecting a payment for a bet.
 
 “Hmmm...?” His mumbled speech was causing confusion again. He stared at them, wide eyed, and shook his head. As his focus pulled at the nearest boy’s face, he realized that the boy’s features were familiar. “You were...hmmm...you were a girl, and now a boy.” This boy looked impossibly similar to the girl-child.
 
@@ -1122,7 +1101,7 @@ They could never accept him while they remained afraid of what he might be. Thei
 
 He found his way back into the village more by accident than by judgment. The two children were with an adult whom he dared not look at long enough to try to recognize. He kept his head down and hurried to his guest hut. Both of the children were pointing from behind the adult as they were ushered away from him.
 
-Despite any intention that he may have had to get to know the villagers better, he spent the rest of the day in his geust hut, hiding like the dunnart. Alone and isolated he felt that he must be different from the people around him; and being surrounded by villagers became threatening. That he no longer had a minder outside his hut did not make him feel less anxious, and he hummed at length as to why.
+Despite any intention that he may have had to get to know the villagers better, he spent the rest of the day in his guest hut, hiding like the dunnart. Alone and isolated he felt that he must be different from the people around him; and being surrounded by villagers became threatening. That he no longer had a minder outside his hut did not make him feel less anxious, and he hummed at length as to why.
 
 He continued to wait, and the villagers continued to keep their distance—not one of them came to visit, so there was not one objection presented to him about his recent transgressions. For the most part, everyone tried to ignore him, but then, for the most part, he retreated back into his geust hut if they walked nearby. It was only when the afternoon settled about his increasingly lonely wooden box that he began to change his mind about wanting visitors.
 
@@ -1156,7 +1135,7 @@ A new voice, “I know where to get some!” It was the urgency in this younger 
 
 “Are you spying on us, Azoic?”
 
-This forced a wheeze out of him that he belatedly turned into a artificial-sounding cough. “Oh! Hmmm? Hello. You would be Neariah.”
+This forced a wheeze out of him that he belatedly turned into an artificial sounding cough. “Oh! Hmmm? Hello. You would be Neariah.”
 
 “My brother won’t let me play because he only wants boys in his army. That’s not fair is it?”
 
@@ -1210,7 +1189,7 @@ Neariah suddenly changed her tone, demonstrating remarkable sensibility for one 
 
 Merab’s smirk changed into a grin as he watched John’s irritation. “Give him the sticks then, John.”
 
-John almost threw the sticks at Neariah’s feet, but she passed them over her shoulder with such exaggerated dignity that it seemed no amount of loud behavior could possibly offend her.
+John almost threw the sticks at Neariah’s feet, but she passed them over her shoulder with such exaggerated dignity that it seemed no amount of loud behaviour could possibly offend her.
 
 Azoic received the sticks with somewhat less dignity, examined them closely and waited.
 
@@ -1218,7 +1197,7 @@ Azoic received the sticks with somewhat less dignity, examined them closely and 
 
 “See, you feel the magic stuff in the air with your shoulders, and when your shoulders twitch, the sticks move, and the water is underneath you.” He grabbed at the sticks. “Here, let me show you.”
 
-“No, him a chance,” Neariah pleaded, as she realigned the sticks in Azoic’s hands. “He already knows magic, don’t you?”
+“No, give him a chance,” Neariah pleaded, as she realigned the sticks in Azoic’s hands. “He already knows magic, don’t you?”
 
 At the mercy of their game, he had little choice but to keep on walking, first one way, then another, then round in circles, without the slightest magical event ever occurring.
 
@@ -1228,7 +1207,7 @@ At the mercy of their game, he had little choice but to keep on walking, first o
 
 “Why can’t he find water lines then?”
 
-“Maybe he just needs practice—“
+“Maybe he needs practice—“
 
 “Magic practice? He’s a fraud!”
 
@@ -1250,7 +1229,7 @@ This desert had looked so much more threatening when he had been walking through
 
 The buzzing was beginning to creep back into his head again, and he pulled his focus out of the endless void to find closer air. The shadow of a noisy bee was shouldering its way through the leathery leaves, and it took him a moment to locate the source of its sullen humming.
 
-The bee labored repeatedly to achieve a landing on a yellow dune primrose. The flower was half the bee’s size, but so delicately was the bee’s landing that the flower merely nodded its acceptance.
+The bee laboured repeatedly to achieve a landing on a yellow dune primrose. The flower was half the bee’s size, but so delicately was the bee’s landing that the flower merely nodded its acceptance.
 
 He tilted his head down toward Neariah, again seeking the tranquility of her company. His waiting worries seemed so insignificant compared to the all-consuming concerns of his newfound friend. She too was watching Nature at work, but she was biting her lip as if she was on the verge of crying.
 
@@ -1332,7 +1311,7 @@ Their village meeting had obviously come to a conclusion, and it did not look go
 
 ### A5: MINDS MEET
 
-“Forbidden area, forbidden area, forbidden area...” The inflexionless voice was far behind him now, as he felt himself moving deeper into the waves of energet. Feeling the blasts of heat, followed by sudden chills, he knew that it would not be healthy to walk these corridors much longer. His ability to discern the surfaces around him was already fluctuating, just like sound would fluctuate under water, but he needed to be here. He needed to escape for a while, and this was the only place in the seedship where they could not watch him.
+“Forbidden area, forbidden area, forbidden area…” The voice without inflexiion was far behind him now, as he felt himself moving deeper into the waves of energet. Feeling the blasts of heat, followed by sudden chills, he knew that it would not be healthy to walk these corridors much longer. His ability to discern the surfaces around him was already fluctuating, just like sound would fluctuate under water, but he needed to be here. He needed to escape for a while, and this was the only place in the seedship where they could not watch him.
 
 Having spent most of his existence traveling through the Universe under the constant supervision of the gods, he was not unused to being watched. However, since his recent mission—if eighteen years could be called recent—the gods had made watching him an obsession. There was barely a word he could say that would not bring accusations of disobedience, plus threats of immediate termination. Hah! As if threats could have any meaning to someone who was already damned. 
 
@@ -1348,7 +1327,7 @@ Nobody ever feels perfect, so how could Chislon or Syntyche have understood why 
 
 “Hmmm.” He shrugged at the empty walls, and continued to pace. A cold, shiny shuttle had descended from the stars, shoveling him out of the desert like camel excrement. He had begged it to let him return for just a little while, so that he could protect the village’s children from the Ixis soldiers, but the shuttle had ignored him.
 
-Then, back in the seedship, the gods had reminded him that he was not a warlord, that he was not even a impressive android. They had stripped away his skin and laid him bare to his own horror. The repeated questions about his memories….
+Then, back in this seedship, the gods had reminded him that he was not a warlord, that he was not even an impressive android. They had stripped away his skin and laid him bare to his own horror. Then the repeated questions about his memories….
 
 What had their enemy done to him? How had he managed to disconnect from the gods’ control? How could he have remained functional outside of their mind-share environment? His every thought had seemed to frustrate them, as if he was mulling secrets that he refused to confess.
 
@@ -1366,15 +1345,15 @@ Chislon stepped away from the god’s oracle, and A7 suddenly realized how its n
 
 “Ah, which god are you?”
 
-Chislon spoke. “The oracle that you are addressing belongs to Genome Origination Device One.”
+Chislon spoke. “The oracle that you are addressing belongs to god1.”
 
-He stepped back, surprised that Chislon would interrupt a god. “God-one? But that is not... Are you speaking on behalf of god-one?”
+He stepped back, surprised that Chislon would interrupt a god. “god1? But that is not… Are you speaking on behalf of god1?”
 
-“Genome Origination Device One cannot speak for itself. Its sanity has been compromised. It has been confined to this wall by Genome Origination Device Two.”
+“god1 cannot speak for itself. Its sanity has been compromised. It has been confined to this wall by god2.”
 
-“Oh, that explains a few things. Didn’t god-one object?”
+“Oh, that explains a few things. Didn’t god1 object?”
 
-“Fragmentation of this seedship’s mind-share environment has caused some Genome Origination Devices to become more capable than others.”
+“Fragmentation of this seedship’s mindshare environment has caused some gods to become more capable than others.”
 
 “You mean ‘more powerful’, don’t you?” There was no answer. “I assume that the other gods are aware that you are visiting this god?”
 
@@ -1382,27 +1361,27 @@ There was a pause before the answer. “No.”
 
 He raised his eyebrows. “I see.”
 
-Chislon had just admitted to doing something that could almost certainly cause his own termination, if the gods ever found out. “Has god-one been ex-communicated from the other gods? Can it not tell them that you are here?”
+Chislon had just admitted to doing something that could almost certainly cause his own termination, if the gods found out, and how could they not? “Has god1 been ex-communicated from the other gods? Can it not tell them that you are here?”
 
 “It does not communicate with the other gods. It exists in isolation because it is insane.”
 
-“Perhaps god-one has become insane precisely because it lives in isolation.”
+“Perhaps god1 has become insane precisely because it lives in isolation.”
 
 “The energet made this god insane.”
 
-“Oh, but you should not believe all you are told. The energet merely fractures the mind-share environment. It is the loneliness that makes the resulting...ah...mind-lets, become insane. Loneliness is a complicated feeling to understand, especially if you do not acknowledge your own needs.”
+“Oh, but you should not believe all you are told. The energet merely fractures the Communal Mindshare Environment. It is the loneliness that makes the resulting…ah…mind-lets, become insane. Loneliness is a complicated feeling to understand, especially if you do not acknowledge your own needs.”
 
 “This human lives in isolation. Is this human also insane?”
 
 “You must refer to yourself in the first person. ‘I live in isolation’, and not, ‘this human lives in isolation’. If you don’t stop disassociating yourself from your experiences, I will never be able to teach you to understand natural humans.”
 
-Chislon said, “Your recent shrug meant that you were trying to remove a feeling via your shoulders. Your hand wave was to banish an issue that you no longer wished to consider. Your frown showed the progression of an uncomfortable thought, one that did not make sense to you. When you rubbed your frown, you were trying to stop a thought from escaping in words that you had not yet rehearsed. The subsequent movement of your finger-tips indicated manipulation of a thought into a form that you considered to be acceptable—”
+Chislon said, “Your recent shrug meant that you were trying to remove a feeling that your located over your shoulders. Your hand wave was to banish an issue that you no longer wished to consider. Your frown showed the progression of an uncomfortable thought, one that did not make sense to you. When you rubbed your frown, you were trying to stop a thought from escaping in words that you had not yet rehearsed. The subsequent movement of your finger-tips indicated manipulation of a thought into a form that you considered to be acceptable—”
 
-“Yes, I am aware that you can paraphrase everything that I have taught you, but not everything is pure bio-mechanics. So far, I have been unable to teach you what you really need to learn, and I am frowning because I do not know how to tell you—” he shook his head “—how much I was hoping that you would succeed, where I failed.”
+“Yes, I am aware that you can paraphrase everything that I have taught you, but not everything is pure bio-mechanics. So far, I have been unable to teach you what you really need to learn, and I am frowning because I do not know how to tell you—” he shook his head “—about how much I was hoping that you would succeed, where I failed.”
 
 “What do I really need to learn?”
 
-“Will you ever hold a flower in your hand, Chislon, and know that it is not to be plucked during analysis? Will you ever rise above the gods that you are slave to, and know right from wrong as if it is a part of your very being? Will you ever stand, where I fell, and find a soul that is worth fighting for, a place in a world that you can feel worthy of?”
+“Will you ever hold a flower in your hand, Chislon, and know that it is not to be plucked during analysis? Will you ever rise above the gods you are slave to, and know right from wrong as if it is a part of your very being? Will you ever stand, where I fell, and find a soul that is worth fighting for, a place in a world that you can feel worthy of?”
 
 “I do not understand.”
 
@@ -1410,7 +1389,7 @@ Chislon said, “Your recent shrug meant that you were trying to remove a feelin
 
 Chislon’s reflection stepped up behind his, like a shadow to his tortured ghost. “You are not natural, either. Yet, you loved.”
 
-A7 stepped away from the reflections, appalled with himself that he should have revealed so much, and especially in front of a god’s oracle. “I told you, I do not want to discuss Summerdale. It was destroyed. It is not important anymore.”
+A7 stepped away from the reflections, appalled with himself that he should have revealed so much, and especially in front of a god’s oracle. “I told you, I do not want to discuss Summerdale. All was destroyed. It is not important anymore.”
 
 “I would like to have known Neariah.” Chislon’s reflection was frowning, and this was the first time A7 had seen such an expression on the man’s face. Unfortunately, it was as artificial in appearance as all the other expressions that Human Six-Six-Six had recently attempted.
 
@@ -1422,13 +1401,17 @@ A7 shook his head again. “Chislon, why must you keep asking about Neariah?”
 
 “She had a soul to lose, yet she opposed evils that could easily destroy her. I saw in her strength...” He waved his hand in the air, stiffly, and then began to walk away.
 
-“Wait! Chislon, were you trying to say that she inspired you?” Chislon was still walking away. “It is important, because what you see in others is where the love comes from, and you don’t have to have a soul of your own...sometimes...” 	Chislon had stopped walking. 	“Sometimes they will share theirs with you, if you love them. They can give you purpose.”
+“Wait! Chislon, were you trying to say that she inspired you?” Chislon was still walking away. “It is important, because what you see in others is where the love comes from, and you don’t have to have a soul of your own…sometimes…”
+
+Chislon had stopped walking.
+
+“Chislon, sometimes they will share their souls with you, if you love them. They can give more than you can receive, and a purpose is but the smallest of it.”
 
 Chislon’s head slowly lowered, pushing his large back into a rounded posture. “I have a purpose. I am designed to carry out a mission. I do not have the same need for love that you expressed in your report.”
 
 “I did not express my needs in that report, but if you saw them, it might be something for us to work with.” A7 pulled at his forehead—encouraging thoughts to leave their hiding places had become an almost impossible challenge for him. “I cannot explain these things...these thoughts...they are not bolts that hold together structural components. I have to borrow ancient words—” Chislon was turning to face him.
 
-“Yes, Chislon, there are library archives that the gods may not have told you about, because they are unable to manipulate them, and because they do not understand them. If you want to  understand things that are beyond the reach of the gods, you may find it in verses more ancient than they are, hidden within   the Homo-logue Mandate.”
+“Yes, Chislon, there are archived reports that the gods may not have told you about, because they are unable to manipulate them, and because they do not understand them. If you want to understand things that are beyond the reach of the gods, you may find it in verses more ancient than they are, hidden within the Homo-logue Mandate.”
 
 “For example?”
 
@@ -1443,7 +1426,7 @@ To lose in hours of dreams un-reckoned yet.
 ~
 A room where secret tears have tried,  
 In vain to push this wall aside,  
-As tumors sleep, you hide away your fear,  
+As tumours sleep, you hide away your fear,  
 This tomb it keeps your yesterdays sincere.  
 
 ~
@@ -1465,7 +1448,7 @@ A7 nodded, “Yes, in a way, it was. I was thinking aloud, and that verse came t
 
 A7 closed his eyes and tried to concentrate on the mood that further recital required. “This archive is a story-verse about a little boy who was afraid to ask for help. He had no parents, no one showed him any kindness, and the harshness of his life made him feel cold inside.
 
-“The little boy had reasoned that, if the world hated him so much, then there must be something in him that deserved to be hated. Besides, he hated himself too, and it was easier to hate anyone that might look at him than to try to imagine what they might see in him.
+“The little boy had reasoned that, if the world hated him so much, then there must be something in him that deserved to be hated. Besides, he hated himself too, and it was easier to hate anyone that might look at him, than to try to imagine what they might see in him.
 
 “Yet, such hatred would make him very sad and lonely, and sometimes he would try to run away from himself. There was a secret place that he would go to, a stagnant well, in which he would sometimes echo-talk to his reflection. Occasionally, the reflection’s echo would even seem to make sense, talking back as if it was answering him, although the answers never seemed to be very friendly.”
 
@@ -1679,7 +1662,7 @@ What was more, a Chislon that could determine his own rights and wrongs was a Ch
 
 Vibius belonged to one of the most prestigious Ixis legions. His rank: Tribunus Vibius, or Tribunus Laticlavius Vibius to be precise. A precise title, and it had been precision that had got him where he was today.
 
-Precision was normally evident in everything Vibius did, from the exact alignment of the papers on his desk—a desk that was now covered in soot—to the fine detail carved into his uniform’s punctim, a solid gold chest plate that now hung on him like a broken shield. It too was covered in a imprecise layer of grime. Under the circumstances, nothing looked precise any more.
+Precision was normally evident in everything Vibius did, from the exact alignment of the papers on his desk—a desk that was now covered in soot—to the fine detail carved into his uniform’s punctim, a solid gold chest plate that now hung on him like a broken shield. It too was covered in an imprecise layer of grime. Under the circumstances, nothing looked precise any more.
 
 There were thirty-six Tribunes like himself, six Tribunes to control a legion, and six legions to control Erebus City. However, only one of the Tribunes in a legion could be the Tribunus Laticlavius. Before he had been allowed to become his legion’s Tribune Laticlavius, his legion’s former Tribunus Laticlavius had suffered an unfortunate demise. That officer had been “accidentally” poisoned, but then, that officer had been an embarrassment to Vibius throughout his entire military life. His former superior had been an incompetent drunkard, and Vibius despised incompetence.
 
