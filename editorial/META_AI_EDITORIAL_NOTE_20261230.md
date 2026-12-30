@@ -40,3 +40,7 @@ Claude, retelling task, not rewrite-from-scratch. Preserve heart, names, strange
 Goal: not slick. Older Seven, younger poet, same soul, less explaining, more witnessed love.
 
 _Hear first, locked-heart. Let paths learn._
+
+---
+
+**The author's reply (30 Dec 2026):** in the drag, I was trying to convey the desert's infinities. *(Future retellers: the slowness of the desert passages is intended. Cut the repeated explanation if you must, but keep the desert long.)*
