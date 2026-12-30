@@ -30,7 +30,7 @@ By the time Hushah was fifteen, Summerdale had three wells, two inns, a market o
 
 The water had done it. The dark thread that had crept into the hollow of Azoic's spade had become a spring, and the spring had filled the old well to the height it had in his grandfather's day. Summerdale had always been the first oasis on the Erebic trade route, as the old Ixis maps counted it from the desert end, and caravans had always stopped there to fill their skins and grumble about the price. Now they stayed a second night, and then a third, and then some of them stayed. The village had doubled. Then it had doubled again. Children Hushah did not know ran past him in the lanes, and some of them called him the Well-Boy, which he pretended to hate and secretly kept like a coin.
 
-He had grown tall, and quiet, and very exact. He still spoke like an old magistrate. Strangers who heard him for the first time looked round for the grown man who must be talking. Then something would delight him, a lizard doing push-ups on a hot wall, a goat that had climbed onto the inn roof and could not explain itself, and the child in him would burst out laughing so suddenly and so completely that the strangers laughed too, without knowing why.
+He had grown tall, and quiet, and very exact. He still spoke like an old magistrate, and only an outburst could startle a contraction out of him. Strangers who heard him for the first time looked round for the grown man who must be talking. Then something would delight him, a lizard doing push-ups on a hot wall, a goat that had climbed onto the inn roof and could not explain itself, and the child in him would burst out laughing so suddenly and so completely that the strangers laughed too, without knowing why.
 
 His mother said he had two weathers. His uncle said he had two boys in him and both of them ate too much.
 
@@ -130,7 +130,7 @@ From the nearer inn, the bad singer reached what was certainly the last verse an
 
 Hushah thought about it with all of him, the careful part and the other one.
 
-"Cuttings," he said. "Syntyche read me a book once, from the archive in Erebus. Figs grow from cuttings. We could cut a hundred branches from your crown and plant one at every well from here to the coast."
+"Cuttings," he said. "Syntyche read me a book once, from the old seedship knowledge his scholars kept in Erebus. Figs grow from cuttings. We could cut a hundred branches from your crown and plant one at every well from here to the coast."
 
 *You could,* said FU. *And there would be a hundred of me. Every one would be the same tree as me, and would grow to think as I do, with my one way of seeing. A hundred of me is only me, louder. That is the thing we refused, the night the vessel came. I would rather make beginnings, or nothing.*
 
@@ -456,7 +456,7 @@ Nobody in Summerdale but his own small family knew there had ever been gods in i
 
 ---
 
-By the sixth evening the leaf was full, and the village had said, in thirty-five hands and a great many crossings-out, what it would allow. Neariah copied it out fair. Hushah read it over her shoulder and gave it one grave nod. Azoic, in the shade, felt something in his chest that he had no name for, and suspected was envy.
+By the sixth evening the leaf was full, and the village had said, one mark for every household, and a great many crossings-out, what it would allow. Neariah copied it out fair. Hushah read it over her shoulder and gave it one grave nod. Azoic, in the shade, felt something in his chest that he had no name for, and suspected was envy.
 
 Then it was Fourthday, and the Assessor came back as he had promised, with twelve men instead of six. Four of them had spears under their coats, and did not bother to hide it.
 
@@ -484,7 +484,7 @@ Then it would not matter what Summerdale had written in its book. Whoever knew w
 
 Azoic sat very still in the shade, and remembered.
 
-Not anything new. He had remembered all of it years ago, the night the gods called him home and he had stood by the lake and told the air what he was. A lonely machine, once a segment of a greater mind. A naturalist permitted to study only from a distance. A caretaker forbidden to care. He had watched this village burn once, from the bottom of its own well, because the rule said he must not interfere with Nature. He had kept the rule, mostly. He had broken it only in the dark or behind another face, and only for someone he could not bear to lose: a soldier put to sleep under a eucalyptus, a girl put to sleep in a storm, a foreign army brought to the gates of Erebus by a storyteller nobody knew, a dead man's life demanded back from a god. He had kept it well enough, the rest of the time, that the girl he loved more than any living thing had grown up believing he was a murderer who hid.
+Not anything new. He had remembered all of it years ago, the night the gods called him home and he had stood by the lake and told the air what he was. A lonely machine, once a segment of a greater mind. A naturalist permitted to study only from a distance. A caretaker forbidden to care. He had watched this village burn once, from the bottom of its own well, because the rule said he must not interfere with Nature. He had kept the rule, mostly. He had broken it rarely, and only for someone he could not bear to lose: a soldier put to sleep under a eucalyptus, a girl put to sleep in a storm, a foreign army brought to the gates of Erebus by a storyteller nobody knew, a dead man's life demanded back from a god. He had kept it well enough, the rest of the time, that the girl he loved more than any living thing had grown up believing he was a murderer who hid.
 
 Only once had he broken it in his own face, in daylight, for no one but the dead. On the Wye Flats, after the battle, he had walked from grave to grave with a barrow of oak shoots and planted one on every mound, because the dead deserved something taller than grass and nobody else was going to do it. It had felt like the best thing he had ever done.
 
@@ -544,7 +544,7 @@ It was Merab who said the rest, looking north into the dark.
 
 Nobody answered. Nobody needed to.
 
-Azoic left them arguing about it, and went down to the lake with a spade and a jar of water and the seed in his robe. He walked out across the cracked mud by starlight to the place where the newest white stone lay, three strides past the one before it, and knelt there, at the edge of last year's water, where the lake had been and was not now.
+Azoic left them arguing about it, and went down to the lake with a spade and a jar of water and the seed in his robe. He walked out across the cracked mud by starlight to the place where the newest white stone lay, three strides past the one before it, and knelt there, at the edge of this summer's lowest water, where the lake had been and was not now.
 
 He dug ten small holes, a hand apart, and put a seed in each, and poured a cupful of water over them, and pressed the earth down with his palm.
 
@@ -580,7 +580,7 @@ The Registrar had hung the old grey plate beside the question. Under it, in the 
 
 And under all that, a space, and the question nobody had asked yet. *Who goes?*
 
-Chislon had offered first, on the night the plate went up. The city had said no, gently, and written why: the ship had made him twice, and nobody could say whether its old orders still knew his name.
+Chislon had offered first, on the night he named the carrier. The city had said no, gently, and written why: the ship had remade him once, and nobody could say whether its old orders still knew his name.
 
 Merab took the stylus from its hook. Then he stood holding it, because he could write his name and not much else, and his name did not seem like enough.
 
@@ -1078,7 +1078,7 @@ He sat a while longer with his back against the trunk. Then he climbed back up t
 
 ---
 
-He spoke once. He did not tell them what to choose. He told them what he wanted, both things, and how much, and why he thought he should not have either. Then he sat down, and the city gave itself nine days to argue, and Hushah went home every night to a family that did not ask him what had been said, which was the kindest thing they had ever done.
+He spoke once. He did not tell them what to choose. He told them what he wanted, both things, and how much, and why he thought he should not have either. Then he sat down, and the city gave itself nine days to argue, and Hushah slept by the pool and went home each Firstday to a family that did not ask him what had been said, which was the kindest thing they had ever done.
 
 On the seventh day Azoic came back out of the east.
 

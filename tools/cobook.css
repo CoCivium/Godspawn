@@ -4,8 +4,8 @@ p { margin: 0 0 0.7em 0; text-indent: 0; widows: 2; orphans: 2; }
 h1 { page-break-before: always; margin: 1.6em 0 0.9em; line-height: 1.25; }
 h2, h3, h4 { page-break-after: avoid; margin: 1.4em 0 0.6em; line-height: 1.3; }
 /* Verse: no paragraph indent; a long line that wraps hangs under itself, so no lost orphan words. */
-div.stanza { margin: 0 0 1em 0; text-align: left; }
-div.stanza div.vl { margin: 0; padding-left: 1.2em; text-indent: -1.2em; text-align: left; -webkit-hyphens: none; hyphens: none; }
+div.stanza { margin: 0 0 1em 0; text-align: center; }
+div.stanza div.vl { margin: 0; padding-left: 0; text-indent: 0; text-align: center; -webkit-hyphens: none; hyphens: none; }
 .verse { margin: 1em 0 !important; }
 .verse div.stanza, .line-block { margin: 0 0 1em 0 !important; }
 blockquote { margin: 0.8em 0 0.8em 0.8em; padding-left: 0.6em; border-left: 2px solid #ccc; }
