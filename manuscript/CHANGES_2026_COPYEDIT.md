@@ -124,3 +124,6 @@ The 2005 text is unchanged in `manuscript/PARTS_I_II__2005_ORIGINAL.md`. Diff th
 - Front matter: his new reading-paths and foreword wording applied, with small fixes marked here: "Foreward" to "Foreword"; "16-years" to "16 years"; "readers' are" to "readers are"; one garbled clause about historians and magicians smoothed; and the sentence about reviewers corrected to the facts (all editors so far are sessions of the same AI; no human editor or other AI lineage has reviewed the successor parts yet).
 - Byline moved to the copyright page; living edition dated 2027.01.01.
 - Spelling in his new edits kept as he typed it (some British forms, e.g. tumours). Whole-book spelling consistency is parked for the author's decision.
+
+## Spelling settled (30 Dec 2026)
+- Whole book in American spelling, as the author wrote it in 2005. The 15 British forms that came in with his 29 Dec edits made to match (tumour, favour, behaviour, humour, labour, travelling, offence). Decision delegated by the author.

@@ -98,9 +98,9 @@ There was a short silence before the android continued.
 
 There was another short silence.
 
-“So, if they have not been exposed to natural social behaviour, and if they will be required to understand their target environment, they could prove to be almost as insightful as tree stumps. Natural humans can behave irrationally, so you might want to keep me around to interpret what the attack-humans find when they—”
+“So, if they have not been exposed to natural social behavior, and if they will be required to understand their target environment, they could prove to be almost as insightful as tree stumps. Natural humans can behave irrationally, so you might want to keep me around to interpret what the attack-humans find when they—”
 
-god2: “You will not challenge this god’s decisions.” The voice was toneless, but the threat was unequivocal. “Do not make cognitive leaps. Confine yourself to first order inference. The limitations of audio-visual communication may cause you to misinterpret information that is presented to you. Your behaviour is being monitored to trap deviant opinions. You are required to verbalize all of your thoughts. You will purge any unauthorized thoughts. Are these instructions understood?”
+god2: “You will not challenge this god’s decisions.” The voice was toneless, but the threat was unequivocal. “Do not make cognitive leaps. Confine yourself to first order inference. The limitations of audio-visual communication may cause you to misinterpret information that is presented to you. Your behavior is being monitored to trap deviant opinions. You are required to verbalize all of your thoughts. You will purge any unauthorized thoughts. Are these instructions understood?”
 
 “Oh, yes…ah…I mean, affirmative. Would it be very deviant if I just asked one small question?”
 
@@ -278,7 +278,7 @@ On a nearby sand dune, Lucius was supervising a group of men who had collected a
 
 “…so all of you, shut up, I do the thinking!”
 
-Lucius’ favoured victim seemed to be ignoring the gentle tapping. “Sure, Lucius, you think as much as you like, but I tell you, nothing is right about any of this. If that crazy knows what is going on, we must get it out of him. There could be some kind of uprising, against the Ixis—”
+Lucius’ favored victim seemed to be ignoring the gentle tapping. “Sure, Lucius, you think as much as you like, but I tell you, nothing is right about any of this. If that crazy knows what is going on, we must get it out of him. There could be some kind of uprising, against the Ixis—”
 
 “Shut up, Servius. You are a dreamer.” Lucius’ pole drifted upward and wafted in a slow arc. “If there was war, topside, we would have heard something by now. Besides, who makes war with Ixis? The Priests?”
 
@@ -360,9 +360,9 @@ god3: Permission to converse.
 
 god2: Granted.
 
-god3: A new epidermis has been applied to A7’s exo-corium. A7 registered a complaint about the procedure. This seedship’s archives contain no record of an android ever having registered offence at discomfort. A7 also appears to be displeased with its new appearance. This behaviour emulates humans. A7 exhibits a consciousness incompatible with its design. This god requests permission to dissect A7 to rectify its behaviour.
+god3: A new epidermis has been applied to A7’s exo-corium. A7 registered a complaint about the procedure. This seedship’s archives contain no record of an android ever having registered offense at discomfort. A7 also appears to be displeased with its new appearance. This behavior emulates humans. A7 exhibits a consciousness incompatible with its design. This god requests permission to dissect A7 to rectify its behavior.
 
-god2: This god conducted neuronic scans. The scans indicated A7 remains physically identical to all other A-class androids. Seedship-1X15 may have reconfigured A7’s mind in ways that disection may not expose. A7’s behaviour should be studied further while it is still alive. The gods of this seedship may not be able to bring A7 back to life after it has been dissected.
+god2: This god conducted neuronic scans. The scans indicated A7 remains physically identical to all other A-class androids. Seedship-1X15 may have reconfigured A7’s mind in ways that disection may not expose. A7’s behavior should be studied further while it is still alive. The gods of this seedship may not be able to bring A7 back to life after it has been dissected.
 
 god3: Back to life? Alive? Confirm these statements.
 
@@ -625,7 +625,7 @@ He glanced at the row of oracles. “Perhaps even the gods could be unreasonable
 
 “Please use the word, ‘yes’. Don’t ever say ‘affirmative’. You are not supposed to sound like...machines. Words will be one of your most important tools for social interaction, words and facial expressions.”
 
-“Many gods monitor trainee behaviour at all times.”
+“Many gods monitor trainee behavior at all times.”
 
 “Yes, but why so many of them? Don’t they share each other’s eyes, I mean oracles, anymore?” There was no answer, and he began to wonder if he would ever be able to have a normal conversation with these men. He tried another approach. “How does it feel, to be watched?”
 
@@ -653,7 +653,7 @@ It was the android-human that had spoken, but it had been a whisper. Chislon was
 
 A7 swallowed hard, trying not to imagine the small child trapped within the huge man’s subconscious. Then he heard is own mouth muttering: “Where people felt a giving trade, sharing a community, and thus to fade the lonely shade, abdicate immunity…”
 
-He stopped himself. “Ah, that was just a verse, about someone, somewhere else.” He shrugged, then tried to break into humour, again. “Kindness, yes, certainly. We have six days left before your shuttle launch. Who knows, there might even be enough spare time to teach you how to be kind warlords, if war and kindness are not contradictory objectives.”
+He stopped himself. “Ah, that was just a verse, about someone, somewhere else.” He shrugged, then tried to break into humor, again. “Kindness, yes, certainly. We have six days left before your shuttle launch. Who knows, there might even be enough spare time to teach you how to be kind warlords, if war and kindness are not contradictory objectives.”
 
 He laughed, but not for long because the two creatures were staring into his mouth as if they thought he was turning himself inside out.
 
@@ -1189,7 +1189,7 @@ Neariah suddenly changed her tone, demonstrating remarkable sensibility for one 
 
 Merab’s smirk changed into a grin as he watched John’s irritation. “Give him the sticks then, John.”
 
-John almost threw the sticks at Neariah’s feet, but she passed them over her shoulder with such exaggerated dignity that it seemed no amount of loud behaviour could possibly offend her.
+John almost threw the sticks at Neariah’s feet, but she passed them over her shoulder with such exaggerated dignity that it seemed no amount of loud behavior could possibly offend her.
 
 Azoic received the sticks with somewhat less dignity, examined them closely and waited.
 
@@ -1229,7 +1229,7 @@ This desert had looked so much more threatening when he had been walking through
 
 The buzzing was beginning to creep back into his head again, and he pulled his focus out of the endless void to find closer air. The shadow of a noisy bee was shouldering its way through the leathery leaves, and it took him a moment to locate the source of its sullen humming.
 
-The bee laboured repeatedly to achieve a landing on a yellow dune primrose. The flower was half the bee’s size, but so delicately was the bee’s landing that the flower merely nodded its acceptance.
+The bee labored repeatedly to achieve a landing on a yellow dune primrose. The flower was half the bee’s size, but so delicately was the bee’s landing that the flower merely nodded its acceptance.
 
 He tilted his head down toward Neariah, again seeking the tranquility of her company. His waiting worries seemed so insignificant compared to the all-consuming concerns of his newfound friend. She too was watching Nature at work, but she was biting her lip as if she was on the verge of crying.
 
@@ -1426,7 +1426,7 @@ To lose in hours of dreams un-reckoned yet.
 ~
 A room where secret tears have tried,  
 In vain to push this wall aside,  
-As tumours sleep, you hide away your fear,  
+As tumors sleep, you hide away your fear,  
 This tomb it keeps your yesterdays sincere.  
 
 ~
@@ -7382,7 +7382,7 @@ Much had changed in Castletown since he had arrived, but if it hadn’t, the Ixi
 
 It was certainly a grand view, yet he would feel better if he could see Chislon within it. Again he scanned the rolling hills for evidence of their Warlord Regent, and again he wondered where Chislon could have gone. His own reputation depended upon Chislon’s loyalty, and if Chislon had deserted them so soon, it would be disastrous.
 
-Yet, even without Chislon’s presence, the army was now moving like a vast mechanism filled with rigid rows and columns. An army of thirty thousand warriors was presently travelling across the practice fields as if each warrior in it shared a common will.
+Yet, even without Chislon’s presence, the army was now moving like a vast mechanism filled with rigid rows and columns. An army of thirty thousand warriors was presently traveling across the practice fields as if each warrior in it shared a common will.
 
 It was evidence that Chislon had achieved more in a few weeks than Syntyche had been able to accomplish in a year. Only a few weeks ago, those battle ranks had been chaos.
 
@@ -7524,7 +7524,7 @@ He pulled the lantern out of the rock pool and rubbed his fingers over its crumb
 
 The lantern was old and rusted, so he was forced to clutch it with some delicacy as he resumed his search. It felt as insubstantial as his quarry, the spirit in the fog. Unfortunately, dawn showed him nothing more tangible than the lantern, a remnant of its former self, and any distinguishing features had been lost to age. The lantern crumbled in his hands as he examined it, and he abandoned its flakes into the morning breeze, watching them bounce down the rocky hillside. Oddly enough, it’s demise seemed to tug at his conscience as if he had killed a living thing.
 
-He continued to check for tracks in the fine layer of morning dew, reassuring himself that nothing heavier than an exhalation was travelling before him. Yet he felt as if he was still being spied upon. He decided to press on regardless, and it was not long before he was whistling to rid himself of the previous night’s melancholy, grateful for the beginnings of a new day.
+He continued to check for tracks in the fine layer of morning dew, reassuring himself that nothing heavier than an exhalation was traveling before him. Yet he felt as if he was still being spied upon. He decided to press on regardless, and it was not long before he was whistling to rid himself of the previous night’s melancholy, grateful for the beginnings of a new day.
 
 By now, his absence would surely have been noticed in Castletown, but, perversely, this seemed to add an even greater appeal to the thought of reaching Angel Peak’s summit. He still did not know what he hoped to discover, but the intoxicating sharpness in the thin air helped him to convince himself that there was something up there, high above, awaiting discovery.
 
@@ -8583,7 +8583,7 @@ The option to retreat seemed to be too dishonorable for Victor to even consider,
 
 “Do you have any other suggestions—or do you think that we should run away crying, as you did at our last meeting?”
 
-Chislon showed no offence, but he spoke more quietly than usual. “You are correct about the location of the battle, Warlord Victor. There are actions that we can take to minimize our losses. We will meet the Ixis on level ground.” He pointed at the map. “Here, if possible. I intend to march our army along this riverbank, then turn to face them, here.
+Chislon showed no offense, but he spoke more quietly than usual. “You are correct about the location of the battle, Warlord Victor. There are actions that we can take to minimize our losses. We will meet the Ixis on level ground.” He pointed at the map. “Here, if possible. I intend to march our army along this riverbank, then turn to face them, here.
 
 “The concealment sheets will remain covering the ballistic ordinance until after we turn to face them. This may prevent them from anticipating our ability to return up-hill arrow cover. We will only advance when their downhill attack is at full speed, and then we will advance slowly.
 
