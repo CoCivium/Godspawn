@@ -111,3 +111,9 @@ The 2005 text is unchanged in `manuscript/PARTS_I_II__2005_ORIGINAL.md`. Diff th
 | appendices/APPENDIX_6_HOW_THIS_BOOK_WAS_MADE.md | disclosure | were written by A. Zoic in 2005 and appear here exactly as written. Every build of the ebo | were written by A. Zoic in 2005. In edition 15 (December 2026) the author had Parts I and  | 1 |
 | manuscript/PARTS_I_II__FIXED.md | format: new speaker, new paragraph (god2 / A7; two crowd voices) | single line break | blank line | 2 |
 | manuscript/PARTS_I_II__FIXED.md | format: title block, epigraph and opening lines kept on separate lines | single line break | line break | 3 |
+
+## LE15 final pass (29 Dec 2026)
+- Spelling kept as the author wrote it in 2005 (American, about 300 instances); the few outliers made consistent: travelled to traveled, centre to center, behaviour to behavior.
+- Verses centre-justified throughout, no hanging indent (author's direction).
+- Book language tag en-US to match the spelling.
+- Parts I-II remain the author's human work: changes are copy-edits only, each logged here. No rewriting.

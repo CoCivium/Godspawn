@@ -1651,7 +1651,7 @@ Not wanting to enter the scene but needing to steady himself, A7 sat down as wel
 
 He pulled his gaze out of their miniature world and prepared himself for the impending discussion. It would almost certainly be intense, although with a meeting as unprecedented as this one, the intensity preceded the threatened conversation.
 
-Chislon pointed into the green heart of their vista. “Question. Demonstrate how stories manipulate human behaviour.” His eyes were alight with reflections, but his face did not otherwise acknowledge the magnificence below them.
+Chislon pointed into the green heart of their vista. “Question. Demonstrate how stories manipulate human behavior.” His eyes were alight with reflections, but his face did not otherwise acknowledge the magnificence below them.
 
 He was staring straight at the oasis and frowning, as if unaware that he was exhibiting such an angry facial expression. This surely had to indicate a challenging complexity of issues, because Chislon was unlikely to be grappling with emotions...
 
@@ -5773,7 +5773,7 @@ The peat floor seemed oddly incapable of dampening the voices of those gathered 
 
 The table was a huge circle of thick wood, yet it groaned under the heavy-set man who stood in its center. The table was ten paces in diameter, but hardly a step high. So, those seated around it had little room to fold their legs beneath it. 
 
-“Is this your stranger, Pea?” asked the man in the centre.
+“Is this your stranger, Pea?” asked the man in the center.
 
 “Yes, this is he.” Pea ran ahead and hopped up between two of the seated woodsfolk, causing the table to squeak. “And John, you won’t believe this, but he runs like a Woodsman!” This last statement seemed to strike the caverns’ nerves because the last syllable barked off the ceiling.
 
@@ -6366,7 +6366,7 @@ She looked up quickly, “You mean Jaalam?”
 
 “He was tortured to death because he said that he had seen a wolf-god cutting iron with a string of light. You Ixis are very afraid of wolf-gods, aren’t you? Two of them are supposed to own Erebus, and one day they are supposed to come back to reclaim it. Romulus and Remus I think you call them, right?”
 
-Rumors about his emitter could have travelled anywhere by now, due to the slaves that he had set free near the port-town of Ostia. Syntyche could already know that he was alive.
+Rumors about his emitter could have traveled anywhere by now, due to the slaves that he had set free near the port-town of Ostia. Syntyche could already know that he was alive.
 
 She was shaking her head at him. “So, are you not going to apologize for Jaalam’s death, as well?”
 
@@ -7847,7 +7847,7 @@ Erchless was suddenly waving his long arms as if he wanted to answer the questio
 
 Victor stormed toward Erchless as if he were going to trample him into the floor. “Where is this Center Field?” The violent echoes demonstrated that Victor was in no humor for this, and Erchless retreated until his face was again partially hidden behind the door.
 
-“It’s the one in the centre. You can’t miss it, everybody is standing on it, except you, of course.”
+“It’s the one in the center. You can’t miss it, everybody is standing on it, except you, of course.”
 
 Victor halted in front of Erchless and for a moment they faced each other, while the multiple retorts of stamping feet died away. Then Victor pushed Erchless backward as he charged out.
 
