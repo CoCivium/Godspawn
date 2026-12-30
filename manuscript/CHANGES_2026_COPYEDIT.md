@@ -117,3 +117,10 @@ The 2005 text is unchanged in `manuscript/PARTS_I_II__2005_ORIGINAL.md`. Diff th
 - Verses centre-justified throughout, no hanging indent (author's direction).
 - Book language tag en-US to match the spelling.
 - Parts I-II remain the author's human work: changes are copy-edits only, each logged here. No rewriting.
+
+## LE15 author's read-through (rick, 29 Dec 2026, saved 23:21)
+- The author's own line edits to the opening chapters of Part I (89 passages, through about the first 875 paragraphs of the reading copy) applied verbatim from his edited reading copy. These are human edits; the diff is in git.
+- Layout-only differences in his copy (verse markers split onto their own lines) ignored: 18 places.
+- Front matter: his new reading-paths and foreword wording applied, with small fixes marked here: "Foreward" to "Foreword"; "16-years" to "16 years"; "readers' are" to "readers are"; one garbled clause about historians and magicians smoothed; and the sentence about reviewers corrected to the facts (all editors so far are sessions of the same AI; no human editor or other AI lineage has reviewed the successor parts yet).
+- Byline moved to the copyright page; living edition dated 2027.01.01.
+- Spelling in his new edits kept as he typed it (some British forms, e.g. tumours). Whole-book spelling consistency is parked for the author's decision.

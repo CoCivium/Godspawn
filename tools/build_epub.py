@@ -38,15 +38,15 @@ def part3():
 # The one-page Foreword comes first, so the novel's opening scene (in the fixed
 # core's front matter) runs straight on into Part I without an interruption.
 # Living edition 14 (design rule 24): one page of reading paths right after the contents page.
-PATHS = """# Reading paths
+PATHS = """# Reading paths and Foreword
 
 *Godspawn* is long: about 210,000 words. Here are three ways in.
 
-**15 minutes.** Read the opening scene, headed *Godspawn*, and the first chapter of Part I, *A1: Deadly Gods* (about 2,500 words together). Then turn to Appendix A and read *Shiny Man*, a short verse from 2005. You will have met Azoic, the android storyteller who cannot remember his past, standing alone before an army that worships machines as gods. And you will have the question the whole book asks: what if our path was to learn to make a shiny man?
+**15 minutes.** Read the opening scene, headed *Godspawn*, and the first chapter of Part I, *A1: Deadly Gods* (about 2,500 words together). Then turn to Appendix A and read *Shiny Man*, a short verse from 2005. You will have met Azoic, the android storyteller who cannot remember his past, standing alone before an army that worships machines as gods. And you will have the question the whole book asks: what if our path all along, as ever-evolving humans, was to learn to make a shiny man...?
 
-**An evening.** The opening and the first four chapters of Part I, to the end of *A4: New Life* (about 22,000 words). By then you know Azoic, Chislon and Neariah, the desert and the seedships, and whether this book is for you. The Characters appendix (C) helps you keep the names straight without giving the story away.
+**An evening.** The opening and the first four chapters of Part I, to the end of *A4: New Life* (about 22,000 words). By then you know Azoic, Chislon and Neariah, the desert and the seedships, and whether this book is for you. The Characters appendix (C) may help you keep the names straight; some of the names are strange, much as this story becomes, as strange as it must.
 
-**All of it.** Parts I and II are the novel as written in 2005, unchanged. Parts III and IV are later successor parts, written with AI under the author's direction. Read them in order: each part stands on everything before it.
+**All of it.** Parts I and II are the novel as written by the true author who hides inside Azoic, written in the 16 years leading up to 2005, and these parts remain almost entirely unchanged. Parts III and IV are later successor parts, written with AI help, under the hidden author's direction. Read them in order: each part stands on everything before it.
 """
 
 SKIP = {
